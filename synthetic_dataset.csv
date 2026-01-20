@@ -1,0 +1,1001 @@
+Product_Name,Price,Brand,Category,Description,Description_Score,Rating,Review_Count,Style_Attributes,Total_Sizes,Available_Sizes,Available_Sizes_Count,Size_Availability_Ratio,Color,Season,Time_Period_Highest_Purchase,Customer_Reviews,Social_Media_Comments,feedback,Fashion_Magazines,Fashion_Influencers,User_ID,User_Age,User_Gender,User_Past_Purchases,User_Clicks,User_Session_Time_s,Impressions,Purchase_Probability,Purchase_Flag,Sales_Volume,Purchase_History
+P0000,49.27,Nike,Bottoms,Average,2,1.403,53,Casual,4,"L,XL,M,XXL",4,1.0,Blue,Spring,Weekday,Mixed,Mixed,Other,Marie Claire,Gigi Hadid,U000,37,Male,6,9,40.7,201,0.4559,0,0,Average
+P0001,29.65,Zara,Footwear,Not Good,1,4.364,41,Vintage,5,"XL,S,XS,M",4,0.8,Red,Autumn,Weekday,Negative,Negative,Other,Vogue,Multiple,U001,38,Female,1,12,110.6,164,0.5798,0,0,Average
+P0002,55.6,Ralph Lauren,Outerwear,Bad,1,2.608,57,Streetwear,5,L,1,0.2,Brown,Summer,Weekend,Negative,Neutral,Other,None,Multiple,U002,47,Male,2,9,71.8,212,0.1091,0,0,Low
+P0003,111.99,Adidas,Bottoms,Average,2,3.902,41,Formal,6,"XS,S,XXL,L,M",5,0.8333333333333334,Brown,All-season,Daytime,Negative,Positive,Return,Glamour,None,U003,59,Female,7,12,65.9,234,0.8174,1,1,Above Average
+P0004,27.46,Jigsaw,Bottoms,Bad,1,2.208,44,Athleisure,3,"XS,XXL,L,S,XL,M",6,2.0,Green,Autumn,Weekend,Negative,Negative,Other,None,Chiara Ferragni,U004,37,Female,4,12,10.1,211,0.3434,0,0,Low
+P0005,27.46,H&M,Footwear,Good,3,3.791,53,Streetwear,4,"XL,XS,L,XXL,S",5,1.25,Gray,Summer,Weekend,Positive,Positive,Complaint,Elle,Multiple,U005,25,Female,2,15,3.4,207,0.8983,1,1,Above Average
+P0006,117.14,Jigsaw,Outerwear,Average,2,2.591,54,Streetwear,2,"M,S,XXL,XS",4,2.0,Brown,Summer,Daytime,Positive,Negative,Other,Glamour,Leandra Medine,U006,35,Female,6,9,42.8,219,0.3696,1,3,Above Average
+P0007,61.19,Jigsaw,Accessories,Very Bad,0,2.785,58,Casual,3,L,1,0.3333333333333333,Brown,Winter,Weekend,Negative,Mixed,Other,Harper's Bazaar,Chiara Ferragni,U007,35,Female,4,7,4.5,226,0.3104,0,0,Low
+P0008,22.75,Uniqlo,Outerwear,Average,2,3.942,49,Vintage,2,"S,XL,XS,M",4,2.0,White,Winter,Weekend,Positive,Neutral,Praise,Elle,None,U008,35,Female,4,13,27.2,208,0.9528,1,3,Above Average
+P0009,51.11,Ralph Lauren,Tops,Very Bad,0,3.07,42,Casual,1,"XXL,XL,XS,M",4,4.0,Red,All-season,Nighttime,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U009,19,Male,2,7,1.6,219,0.0183,0,0,Low
+P0010,22.86,Uniqlo,Accessories,Not Good,1,3.88,60,Vintage,5,"XL,XXL",2,0.4,Red,Winter,Daytime,Mixed,Negative,Other,Vogue,None,U010,29,Male,3,11,11.7,222,0.9243,0,0,Above Average
+P0011,22.81,Ralph Lauren,Bottoms,Good,3,3.309,54,Casual,1,"S,XL",2,2.0,Red,All-season,Daytime,Positive,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U011,49,Female,4,12,7.0,189,0.9403,1,1,Above Average
+P0012,40.19,Nike,Accessories,Bad,1,3.567,54,Streetwear,5,"L,XL,XXL,XS",4,0.8,Red,Spring,Weekend,Positive,Neutral,Complaint,None,Gigi Hadid,U012,59,Female,5,14,96.9,192,0.9855,1,2,Above Average
+P0013,7.17,Nike,Bottoms,Good,3,3.945,35,Formal,6,S,1,0.16666666666666666,Black,Spring,Weekend,Negative,Neutral,Complaint,Glamour,Leandra Medine,U013,25,Male,4,2,25.5,237,0.0591,0,0,Low
+P0014,8.33,Adidas,Bottoms,Very Bad,0,3.15,44,Vintage,3,XXL,1,0.3333333333333333,Red,Winter,Daytime,Negative,Negative,Other,Harper's Bazaar,Gigi Hadid,U014,27,Male,3,11,4.9,190,0.5814,0,0,Average
+P0015,21.12,Ralph Lauren,Accessories,Not Good,1,2.504,38,Athleisure,2,"XXL,XL,S,M,L,XS",6,3.0,Gray,Spring,Daytime,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U015,28,Male,3,10,18.5,218,0.0721,0,0,Low
+P0016,14.73,Ted Baker,Bottoms,Good,3,2.968,46,Athleisure,6,"XXL,XL,M",3,0.5,Beige,Autumn,Weekday,Unknown,Mixed,Return,Vogue,Leandra Medine,U016,31,Female,1,17,68.9,194,0.6135,1,2,Above Average
+P0017,42.58,Zara,Bottoms,Average,2,4.695,61,Streetwear,2,"XXL,S,XS,M,L,XL",6,3.0,Green,Autumn,Daytime,Positive,Negative,Praise,Harper's Bazaar,Multiple,U017,43,Female,5,10,82.1,208,0.993,1,2,Above Average
+P0018,16.02,Adidas,Tops,Bad,1,3.616,50,Casual,3,"S,XXL",2,0.6666666666666666,Beige,Autumn,Weekday,Positive,Neutral,Other,None,Multiple,U018,64,Female,1,11,7.7,206,0.3232,1,2,Above Average
+P0019,10.7,Adidas,Outerwear,Average,2,2.655,46,Casual,4,"S,L,M,XL,XS",5,1.25,Gray,Spring,Weekend,Negative,Negative,Complaint,Glamour,Gigi Hadid,U019,47,Female,2,11,90.5,215,0.1808,0,0,Low
+P0020,106.97,Ted Baker,Outerwear,Not Good,1,3.902,43,Streetwear,1,"XS,S,M",3,3.0,Green,Autumn,Nighttime,Negative,Neutral,Other,Harper's Bazaar,Gigi Hadid,U020,59,Female,0,11,27.8,222,0.0098,0,0,Low
+P0021,27.64,Zara,Tops,Good,3,3.968,51,Athleisure,1,"L,M,XXL,XS,XL",5,5.0,Black,All-season,Nighttime,Mixed,Negative,Other,Vogue,None,U021,21,Male,5,8,68.3,186,0.932,0,0,Above Average
+P0022,34.95,Uniqlo,Accessories,Average,2,4.02,51,Athleisure,2,"M,XS,XXL,XL,S,L",6,3.0,Red,Summer,Weekday,Unknown,Positive,Other,None,Multiple,U022,56,Female,1,12,66.8,190,0.6057,1,1,Average
+P0023,10.59,Zara,Footwear,Good,3,2.522,43,Casual,2,"S,XS,L,XXL,M",5,2.5,Blue,Winter,Weekend,Unknown,Neutral,Other,Harper's Bazaar,Leandra Medine,U023,28,Female,5,7,94.7,231,0.28,1,1,Average
+P0024,21.42,Uniqlo,Footwear,Good,3,2.818,62,Vintage,2,"L,XS",2,1.0,Beige,All-season,Weekend,Positive,Negative,Other,Glamour,Gigi Hadid,U024,41,Other,4,10,71.7,203,0.9059,1,2,Above Average
+P0025,36.19,Nike,Footwear,Average,2,2.823,47,Formal,3,XS,1,0.3333333333333333,Red,Autumn,Weekend,Positive,Neutral,Praise,Vogue,Gigi Hadid,U025,39,Male,2,11,2.4,221,0.0995,0,0,Low
+P0026,13.19,Jigsaw,Tops,Very Good,4,3.139,47,Vintage,4,"XL,M",2,0.5,Green,Summer,Daytime,Negative,Negative,Other,Marie Claire,None,U026,20,Male,1,13,44.0,181,0.4342,0,0,Average
+P0027,44.73,Nike,Tops,Average,2,4.039,55,Athleisure,1,"XS,XL,S,M",4,4.0,Beige,Winter,Weekend,Positive,Negative,Other,Marie Claire,None,U027,54,Male,3,11,10.9,199,0.8595,1,3,Above Average
+P0028,20.48,Nike,Bottoms,Very Good,4,3.796,60,Vintage,6,"XXL,M,S,XS,XL,L",6,1.0,White,All-season,Daytime,Positive,Neutral,Other,Elle,None,U028,19,Female,4,7,210.3,210,0.8851,1,1,Above Average
+P0029,26.22,Jigsaw,Footwear,Bad,1,3.875,45,Formal,5,"XXL,S,XL,XS,L",5,1.0,Brown,Winter,Weekday,Negative,Neutral,Complaint,Harper's Bazaar,Chiara Ferragni,U029,29,Male,4,8,17.7,220,0.5673,1,2,Above Average
+P0030,20.46,Zara,Accessories,Average,2,4.854,44,Vintage,3,"S,XS,XXL,M",4,1.3333333333333333,White,Spring,Nighttime,Mixed,Mixed,Praise,Glamour,Leandra Medine,U030,38,Female,2,12,32.7,187,0.8512,1,3,Above Average
+P0031,145.74,Adidas,Accessories,Average,2,4.189,62,Vintage,1,"XS,XL,M,L,S",5,5.0,Blue,Autumn,Weekday,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U031,22,Female,3,9,13.1,197,0.3777,1,3,Above Average
+P0032,32.76,Zara,Footwear,Average,2,3.358,47,Vintage,4,"L,S,M,XXL,XS",5,1.25,Red,All-season,Weekend,Positive,Negative,Other,Vogue,Gigi Hadid,U032,24,Male,5,12,8.7,207,0.9001,1,3,Above Average
+P0033,14.21,Uniqlo,Footwear,Average,2,2.316,49,Vintage,3,"XL,L,XS",3,1.0,Black,All-season,Weekend,Negative,Negative,Other,Elle,None,U033,21,Female,5,15,55.1,219,0.9054,1,2,Above Average
+P0034,63.95,Ted Baker,Footwear,Good,3,2.785,47,Streetwear,6,"M,S,L,XS,XXL",5,0.8333333333333334,Red,Summer,Weekday,Mixed,Mixed,Other,Glamour,None,U034,60,Female,1,9,40.8,225,0.0118,0,0,Low
+P0035,12.47,Uniqlo,Tops,Very Bad,0,3.238,51,Athleisure,1,"XL,M,XS,XXL,L",5,5.0,Blue,Summer,Daytime,Positive,Negative,Other,Harper's Bazaar,None,U035,58,Female,2,10,28.2,180,0.5318,1,1,Average
+P0036,39.14,Ted Baker,Tops,Not Good,1,4.329,57,Formal,3,"XXL,XL",2,0.6666666666666666,Blue,Summer,Daytime,Positive,Neutral,Other,Glamour,Multiple,U036,53,Male,5,11,5.4,210,0.9851,1,2,Above Average
+P0037,6.91,Nike,Tops,Good,3,3.473,49,Athleisure,1,"M,S",2,2.0,Brown,Winter,Daytime,Mixed,Mixed,Return,Vogue,Leandra Medine,U037,39,Male,3,13,79.9,217,0.853,1,2,Above Average
+P0038,11.44,Jigsaw,Outerwear,Average,2,2.844,47,Streetwear,1,"S,L,XXL,M,XL",5,5.0,Blue,Autumn,Nighttime,Unknown,Negative,Other,Elle,Chiara Ferragni,U038,46,Female,1,19,0.4,200,0.7208,1,2,Above Average
+P0039,38.76,Nike,Accessories,Very Good,4,2.767,64,Streetwear,4,"XS,S,L,M",4,1.0,White,Winter,Nighttime,Unknown,Negative,Other,Glamour,Leandra Medine,U039,26,Male,3,12,36.7,194,0.8551,1,2,Above Average
+P0040,59.79,Ralph Lauren,Accessories,Good,3,3.43,55,Streetwear,5,"XXL,XL,L,S,M,XS",6,1.2,Brown,Autumn,Weekend,Positive,Positive,Other,Vogue,None,U040,43,Female,4,9,60.1,196,0.737,1,4,Above Average
+P0041,37.98,Zara,Bottoms,Very Good,4,4.39,58,Streetwear,4,"XS,XL,M,S,L,XXL",6,1.5,Red,All-season,Weekday,Negative,Neutral,Return,Marie Claire,Gigi Hadid,U041,29,Other,3,16,33.8,222,0.984,1,2,Above Average
+P0042,30.19,Ted Baker,Tops,Good,3,5.0,34,Vintage,1,"S,XXL,XL,XS,L",5,5.0,Beige,Winter,Weekday,Negative,Negative,Other,Glamour,Multiple,U042,18,Female,2,10,8.1,227,0.3109,0,0,Low
+P0043,26.03,Uniqlo,Outerwear,Not Good,1,3.294,54,Athleisure,3,"XS,S",2,0.6666666666666666,Red,Winter,Weekend,Negative,Neutral,Other,Elle,Leandra Medine,U043,25,Male,2,9,90.4,216,0.3319,0,0,Low
+P0044,10.15,Jigsaw,Outerwear,Bad,1,3.455,55,Casual,6,"XL,XS,L,XXL,S",5,0.8333333333333334,Black,Winter,Daytime,Mixed,Neutral,Complaint,None,Gigi Hadid,U044,50,Male,2,4,23.5,198,0.1975,0,0,Low
+P0045,18.62,Ted Baker,Accessories,Good,3,2.286,53,Formal,4,"M,L",2,0.5,Blue,Spring,Nighttime,Positive,Positive,Other,None,None,U045,21,Female,2,6,8.7,222,0.0341,0,0,Low
+P0046,22.91,Uniqlo,Tops,Average,2,5.0,55,Streetwear,5,XXL,1,0.2,Blue,Autumn,Weekday,Negative,Neutral,Other,Glamour,None,U046,31,Female,4,13,47.9,204,0.9941,1,2,Above Average
+P0047,77.15,Zara,Bottoms,Very Bad,0,2.099,43,Athleisure,1,"XXL,M,S,XL",4,4.0,Green,Autumn,Weekend,Positive,Neutral,Other,Glamour,None,U047,46,Male,3,13,1.2,199,0.0688,0,0,Low
+P0048,43.59,Nike,Tops,Average,2,4.672,55,Streetwear,6,"S,XL,M",3,0.5,Brown,Winter,Daytime,Positive,Neutral,Praise,Vogue,None,U048,31,Male,4,7,23.5,193,0.9261,1,2,Above Average
+P0049,8.08,Zara,Footwear,Very Good,4,3.135,48,Streetwear,4,"L,S,XXL,M,XL,XS",6,1.5,Green,Spring,Daytime,Negative,Neutral,Other,Harper's Bazaar,Multiple,U049,26,Female,1,17,83.3,225,0.5773,0,0,Average
+P0050,42.92,H&M,Tops,Average,2,2.901,61,Streetwear,4,"XL,XS,S,L,M",5,1.25,Brown,Winter,Nighttime,Unknown,Negative,Praise,None,Multiple,U050,26,Male,4,4,146.3,216,0.3123,0,0,Low
+P0051,24.34,Ralph Lauren,Footwear,Average,2,2.39,54,Streetwear,4,"M,S,XS",3,0.75,White,Autumn,Nighttime,Positive,Neutral,Other,Harper's Bazaar,Leandra Medine,U051,43,Male,1,9,53.7,246,0.0286,0,0,Low
+P0052,19.27,H&M,Footwear,Average,2,5.0,49,Streetwear,4,"XS,L",2,0.5,Brown,All-season,Weekend,Negative,Neutral,Other,None,None,U052,64,Male,4,13,14.7,204,0.9904,1,3,Above Average
+P0053,54.02,Jigsaw,Bottoms,Not Good,1,3.721,43,Formal,6,"M,S",2,0.3333333333333333,Red,Spring,Weekend,Positive,Positive,Return,Glamour,Multiple,U053,59,Male,1,15,14.9,215,0.2294,0,0,Low
+P0054,75.55,Ted Baker,Accessories,Average,2,3.521,44,Athleisure,3,"S,L,XXL,M",4,1.3333333333333333,Black,Spring,Daytime,Negative,Neutral,Other,Elle,Gigi Hadid,U054,34,Male,2,8,55.6,197,0.0575,0,0,Low
+P0055,69.76,Jigsaw,Tops,Average,2,4.387,58,Streetwear,5,"M,S,XXL",3,0.6,Beige,Winter,Daytime,Mixed,Negative,Other,Elle,Multiple,U055,58,Male,7,13,31.3,193,0.9987,1,2,Above Average
+P0056,16.92,Nike,Footwear,Bad,1,2.849,42,Streetwear,5,"XXL,L,XL",3,0.6,Brown,All-season,Weekday,Positive,Negative,Other,None,Multiple,U056,21,Male,2,4,11.7,196,0.0193,0,0,Low
+P0057,25.86,Uniqlo,Tops,Good,3,3.502,52,Streetwear,1,XL,1,1.0,Brown,Autumn,Daytime,Positive,Neutral,Complaint,None,Leandra Medine,U057,63,Female,4,8,92.9,180,0.7827,1,1,Above Average
+P0058,43.16,Zara,Accessories,Average,2,3.556,51,Streetwear,2,"M,L",2,1.0,Brown,Summer,Weekend,Mixed,Neutral,Other,Vogue,Multiple,U058,20,Female,3,10,13.4,217,0.4826,0,0,Average
+P0059,72.27,H&M,Accessories,Good,3,2.988,53,Vintage,3,XXL,1,0.3333333333333333,Black,Autumn,Nighttime,Positive,Mixed,Other,Glamour,Gigi Hadid,U059,46,Male,2,5,23.3,203,0.0277,0,0,Low
+P0060,22.57,Adidas,Outerwear,Good,3,4.7,61,Vintage,1,"XS,S,L,M,XL,XXL",6,6.0,Blue,Autumn,Weekend,Positive,Positive,Other,Glamour,None,U060,42,Female,2,7,3.8,183,0.904,0,0,Above Average
+P0061,28.54,H&M,Accessories,Not Good,1,3.281,46,Casual,1,"M,XXL,XS,S,L",5,5.0,Black,All-season,Weekday,Negative,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U061,38,Male,2,10,72.5,189,0.2794,0,0,Low
+P0062,13.67,Nike,Bottoms,Average,2,1.947,52,Streetwear,4,"L,XS,XXL,M,S,XL",6,1.5,Gray,Spring,Weekday,Mixed,Neutral,Other,Vogue,Leandra Medine,U062,29,Male,3,10,19.3,202,0.2846,0,0,Low
+P0063,12.72,H&M,Footwear,Average,2,3.199,49,Casual,2,"M,XS,XXL,XL,S",5,2.5,Gray,Autumn,Nighttime,Negative,Positive,Other,Marie Claire,Gigi Hadid,U063,18,Male,3,7,15.9,232,0.2065,0,0,Low
+P0064,63.44,Nike,Outerwear,Good,3,3.749,47,Formal,2,"XXL,XS",2,1.0,Gray,Spring,Weekend,Positive,Positive,Other,Elle,Leandra Medine,U064,18,Female,1,9,21.7,207,0.0716,0,0,Low
+P0065,98.0,Adidas,Bottoms,Not Good,1,2.607,38,Casual,3,XL,1,0.3333333333333333,Blue,All-season,Weekday,Negative,Neutral,Return,Elle,None,U065,62,Male,4,11,124.4,210,0.0483,1,4,Above Average
+P0066,31.26,Jigsaw,Tops,Average,2,2.685,58,Athleisure,2,"L,S,M,XXL,XL",5,2.5,Gray,All-season,Weekend,Mixed,Positive,Other,Glamour,Multiple,U066,63,Male,4,12,43.8,208,0.8448,1,1,Above Average
+P0067,73.91,Zara,Footwear,Average,2,2.954,48,Vintage,1,"L,S,XS,XL,M,XXL",6,6.0,Beige,Winter,Weekday,Positive,Positive,Other,Vogue,Multiple,U067,24,Female,4,8,10.3,215,0.1578,0,0,Low
+P0068,44.23,Ted Baker,Accessories,Not Good,1,4.721,54,Vintage,2,"S,M,XXL,L,XL",5,2.5,Red,Summer,Nighttime,Mixed,Neutral,Return,Marie Claire,Gigi Hadid,U068,27,Female,3,5,89.4,212,0.596,1,4,Above Average
+P0069,19.76,Uniqlo,Footwear,Bad,1,3.013,53,Streetwear,2,"XL,M,XS,S",4,2.0,Black,All-season,Weekday,Positive,Positive,Praise,Elle,None,U069,32,Female,1,11,14.0,220,0.2127,0,0,Low
+P0070,44.22,Ted Baker,Tops,Average,2,4.929,43,Streetwear,5,"XXL,S,L,XS",4,0.8,Blue,All-season,Weekend,Negative,Neutral,Complaint,Vogue,Chiara Ferragni,U070,57,Female,7,9,31.9,197,0.9923,1,2,Above Average
+P0071,113.34,Jigsaw,Outerwear,Good,3,2.885,46,Formal,1,"XS,S",2,2.0,Red,Spring,Weekend,Negative,Positive,Other,Marie Claire,Chiara Ferragni,U071,28,Female,2,6,50.4,207,0.004,0,0,Low
+P0072,32.18,Uniqlo,Outerwear,Average,2,3.825,59,Formal,6,"XL,M,XXL",3,0.5,Red,All-season,Weekday,Mixed,Neutral,Return,None,Multiple,U072,63,Male,3,19,52.7,178,0.9966,1,2,Above Average
+P0073,115.78,H&M,Outerwear,Average,2,3.054,49,Athleisure,2,XXL,1,0.5,Blue,Autumn,Daytime,Positive,Negative,Praise,Glamour,None,U073,62,Male,2,13,4.3,208,0.0806,0,0,Low
+P0074,4.07,Adidas,Accessories,Average,2,4.254,50,Streetwear,2,"S,M,XXL,XS",4,2.0,Gray,Winter,Nighttime,Positive,Negative,Other,Harper's Bazaar,None,U074,40,Other,3,8,108.8,211,0.8179,0,0,Above Average
+P0075,63.91,Adidas,Bottoms,Good,3,2.382,35,Streetwear,4,"M,XL,XS,XXL,S",5,1.25,Blue,Winter,Nighttime,Mixed,Neutral,Other,Elle,Gigi Hadid,U075,30,Female,2,14,39.2,213,0.0286,0,0,Low
+P0076,35.5,Ralph Lauren,Bottoms,Not Good,1,4.243,40,Formal,2,"L,S,M,XXL",4,2.0,White,Autumn,Weekday,Negative,Positive,Other,Elle,Chiara Ferragni,U076,44,Female,5,12,272.0,199,0.943,1,1,Above Average
+P0077,26.07,Jigsaw,Footwear,Good,3,3.614,51,Formal,2,"S,M,L,XL,XXL,XS",6,3.0,Red,All-season,Weekday,Positive,Negative,Complaint,Marie Claire,Gigi Hadid,U077,58,Male,1,13,75.8,203,0.4935,0,0,Average
+P0078,35.64,Jigsaw,Accessories,Not Good,1,2.86,52,Formal,5,"S,L,M,XL,XXL",5,1.0,Blue,Summer,Daytime,Positive,Positive,Other,Harper's Bazaar,Leandra Medine,U078,34,Male,3,10,294.1,205,0.3745,0,0,Average
+P0079,6.75,Zara,Outerwear,Average,2,3.334,47,Vintage,1,XS,1,1.0,Red,All-season,Nighttime,Positive,Positive,Other,None,None,U079,30,Male,2,14,36.3,198,0.7163,1,2,Above Average
+P0080,27.78,Ted Baker,Outerwear,Bad,1,5.0,62,Casual,3,L,1,0.3333333333333333,Gray,Winter,Daytime,Mixed,Negative,Other,Vogue,Chiara Ferragni,U080,29,Male,3,13,9.1,206,0.9937,1,4,Above Average
+P0081,44.07,Jigsaw,Tops,Bad,1,3.638,52,Casual,1,"XS,S,XL",3,3.0,Black,Summer,Nighttime,Positive,Mixed,Complaint,Glamour,Gigi Hadid,U081,46,Male,1,12,78.0,204,0.3871,1,1,Average
+P0082,108.02,Jigsaw,Tops,Average,2,2.797,53,Streetwear,4,"XXL,M,XL",3,0.75,Beige,Spring,Weekday,Mixed,Neutral,Other,Vogue,Multiple,U082,38,Male,2,9,90.2,203,0.0371,0,0,Low
+P0083,21.88,H&M,Outerwear,Not Good,1,2.295,52,Vintage,1,"XS,M,XL,XXL,L",5,5.0,Green,Spring,Nighttime,Positive,Positive,Complaint,Marie Claire,Leandra Medine,U083,37,Female,2,5,115.0,212,0.0264,0,0,Low
+P0084,17.34,H&M,Outerwear,Good,3,4.005,51,Formal,2,"M,XXL,S",3,1.5,Gray,All-season,Nighttime,Mixed,Mixed,Complaint,Elle,Gigi Hadid,U084,37,Male,3,10,21.5,181,0.8872,1,2,Above Average
+P0085,22.17,Uniqlo,Accessories,Very Bad,0,3.696,50,Streetwear,4,"M,L",2,0.5,Green,All-season,Nighttime,Positive,Positive,Other,None,Multiple,U085,48,Male,3,13,42.9,191,0.8897,1,3,Above Average
+P0086,68.88,Nike,Bottoms,Average,2,4.195,57,Vintage,1,"XXL,M",2,2.0,Brown,Summer,Daytime,Negative,Mixed,Other,Elle,Chiara Ferragni,U086,25,Male,2,10,116.9,199,0.6203,1,3,Above Average
+P0087,43.08,Nike,Tops,Average,2,2.038,38,Athleisure,4,"XL,XXL,L,S",4,1.0,Blue,Summer,Daytime,Positive,Neutral,Other,Vogue,Chiara Ferragni,U087,41,Male,3,12,120.0,187,0.0799,0,0,Low
+P0088,21.68,Ralph Lauren,Bottoms,Very Bad,0,2.328,53,Vintage,3,"XS,M,XL,S,XXL,L",6,2.0,Blue,All-season,Nighttime,Positive,Neutral,Praise,None,Leandra Medine,U088,28,Male,2,16,1.6,205,0.621,0,0,Average
+P0089,49.93,Nike,Accessories,Bad,1,4.647,45,Streetwear,1,"XS,XXL",2,2.0,Gray,Winter,Weekend,Mixed,Neutral,Return,Glamour,Multiple,U089,56,Male,1,16,66.7,189,0.8302,1,1,Above Average
+P0090,35.79,Zara,Outerwear,Average,2,3.831,47,Casual,6,M,1,0.16666666666666666,Red,Spring,Daytime,Mixed,Mixed,Praise,Marie Claire,None,U090,50,Male,4,9,55.2,197,0.7513,1,3,Above Average
+P0091,71.87,Ralph Lauren,Bottoms,Average,2,4.033,62,Formal,2,"S,XS,L,XL,M,XXL",6,3.0,Gray,Summer,Weekday,Mixed,Mixed,Other,Glamour,Chiara Ferragni,U091,59,Female,3,14,5.2,201,0.9476,1,1,Above Average
+P0092,18.88,Uniqlo,Outerwear,Average,2,2.537,46,Athleisure,4,"M,L,XS,XL",4,1.0,Brown,Winter,Weekday,Negative,Neutral,Other,Marie Claire,None,U092,32,Male,1,17,159.7,192,0.3697,0,0,Average
+P0093,25.48,H&M,Outerwear,Average,2,2.519,46,Vintage,6,"XL,L,M",3,0.5,Gray,All-season,Nighttime,Negative,Negative,Other,Glamour,None,U093,21,Female,6,17,35.4,209,0.9757,1,2,Above Average
+P0094,24.2,Nike,Footwear,Average,2,4.491,55,Streetwear,6,"XS,S,XL,L,XXL",5,0.8333333333333334,Blue,Autumn,Weekday,Positive,Neutral,Other,Vogue,Gigi Hadid,U094,18,Female,0,13,67.3,213,0.6834,1,2,Above Average
+P0095,10.27,Ted Baker,Bottoms,Very Bad,0,4.538,50,Streetwear,5,"L,S,M,XL",4,0.8,Gray,Summer,Daytime,Negative,Negative,Complaint,Harper's Bazaar,Gigi Hadid,U095,49,Female,3,11,128.6,198,0.9478,1,5,Above Average
+P0096,41.97,H&M,Bottoms,Average,2,2.412,44,Formal,4,"L,XXL,XL,XS,M",5,1.25,Red,Autumn,Weekend,Mixed,Negative,Other,None,Chiara Ferragni,U096,28,Male,3,10,8.4,193,0.1296,0,0,Low
+P0097,40.81,Adidas,Outerwear,Very Good,4,2.221,48,Streetwear,6,"M,L,S,XXL,XS",5,0.8333333333333334,Blue,Winter,Weekend,Positive,Positive,Other,Marie Claire,None,U097,47,Male,4,13,116.2,185,0.5771,0,0,Average
+P0098,33.25,Zara,Accessories,Average,2,3.391,44,Streetwear,5,"XXL,XS,S,L",4,0.8,Red,Spring,Weekend,Unknown,Neutral,Other,Vogue,Gigi Hadid,U098,54,Female,3,10,77.3,230,0.2441,1,3,Above Average
+P0099,27.45,H&M,Footwear,Average,2,2.701,50,Formal,6,"XXL,M,L,XS,XL,S",6,1.0,Gray,Winter,Weekday,Negative,Mixed,Other,Elle,Multiple,U099,36,Female,5,14,109.8,185,0.9479,1,6,Above Average
+P0100,10.67,Zara,Outerwear,Average,2,2.68,36,Athleisure,2,"XS,M,XL,XXL,S,L",6,3.0,Blue,Spring,Nighttime,Unknown,Mixed,Other,Elle,Multiple,U100,53,Female,6,14,41.0,183,0.9247,1,4,Above Average
+P0101,23.65,Zara,Tops,Good,3,2.249,40,Casual,3,"XL,M,XS",3,1.0,White,Winter,Weekday,Positive,Positive,Other,Glamour,Multiple,U101,51,Male,3,10,2.0,199,0.0978,0,0,Low
+P0102,25.17,Zara,Tops,Good,3,3.032,40,Casual,5,M,1,0.2,Beige,Summer,Nighttime,Positive,Neutral,Complaint,Elle,Multiple,U102,24,Female,5,11,66.6,210,0.6429,1,3,Above Average
+P0103,17.43,Uniqlo,Footwear,Average,2,2.345,49,Vintage,3,"S,XS",2,0.6666666666666666,Red,Summer,Weekend,Mixed,Mixed,Other,Harper's Bazaar,None,U103,62,Female,2,10,28.2,211,0.1045,0,0,Low
+P0104,29.11,Zara,Accessories,Very Good,4,2.405,45,Athleisure,4,XS,1,0.25,Beige,Autumn,Daytime,Negative,Neutral,Return,Marie Claire,Multiple,U104,37,Female,5,7,30.9,179,0.4289,1,3,Above Average
+P0105,45.75,Zara,Outerwear,Bad,1,3.798,52,Vintage,2,"M,XS,L,XXL",4,2.0,White,Winter,Weekday,Positive,Neutral,Other,Glamour,None,U105,29,Male,3,12,34.9,204,0.7856,1,3,Above Average
+P0106,149.75,Adidas,Bottoms,Very Bad,0,3.445,46,Casual,5,"XXL,L,S,M,XL",5,1.0,White,Winter,Daytime,Negative,Positive,Return,Marie Claire,Chiara Ferragni,U106,49,Male,2,9,40.7,196,0.0147,0,0,Low
+P0107,38.08,Ted Baker,Footwear,Good,3,3.985,40,Formal,4,"M,XXL,XL",3,0.75,White,Autumn,Weekend,Mixed,Mixed,Other,Marie Claire,Chiara Ferragni,U107,19,Male,3,11,65.1,179,0.6741,1,4,Above Average
+P0108,40.69,Ralph Lauren,Accessories,Good,3,1.851,39,Streetwear,6,"XS,M,XL,S,XXL",5,0.8333333333333334,White,All-season,Nighttime,Mixed,Neutral,Praise,Vogue,Multiple,U108,39,Female,1,8,77.8,227,0.0017,0,0,Low
+P0109,31.2,Jigsaw,Bottoms,Bad,1,3.51,59,Casual,1,XS,1,1.0,Black,Winter,Daytime,Negative,Positive,Return,Elle,Multiple,U109,58,Female,0,9,90.0,211,0.1727,0,0,Low
+P0110,7.13,Adidas,Tops,Not Good,1,5.0,54,Athleisure,4,"XS,XXL,XL,L,S",5,1.25,Beige,Winter,Weekday,Negative,Neutral,Other,None,Multiple,U110,57,Female,1,8,66.8,191,0.803,1,3,Above Average
+P0111,32.42,Ralph Lauren,Tops,Very Bad,0,3.128,53,Casual,3,"M,L",2,0.6666666666666666,Gray,Winter,Daytime,Positive,Mixed,Other,Marie Claire,Chiara Ferragni,U111,41,Female,5,15,97.6,190,0.9838,1,1,Above Average
+P0112,34.75,Zara,Bottoms,Not Good,1,4.325,50,Athleisure,2,"XXL,S,L,XL,XS,M",6,3.0,Brown,All-season,Daytime,Unknown,Negative,Other,Harper's Bazaar,Gigi Hadid,U112,48,Male,1,8,7.8,207,0.2539,0,0,Low
+P0113,237.6,Ted Baker,Footwear,Good,3,4.316,45,Athleisure,2,"XXL,M",2,1.0,Gray,Summer,Weekday,Mixed,Negative,Complaint,Harper's Bazaar,Chiara Ferragni,U113,21,Female,5,19,108.8,179,0.7502,0,0,Above Average
+P0114,28.39,H&M,Tops,Average,2,4.365,63,Athleisure,4,"S,XL,M,XXL",4,1.0,Gray,Autumn,Nighttime,Positive,Neutral,Other,None,Multiple,U114,41,Male,2,8,29.4,202,0.863,1,2,Above Average
+P0115,42.15,Ted Baker,Outerwear,Average,2,3.667,50,Vintage,6,"M,S",2,0.3333333333333333,Beige,All-season,Weekday,Negative,Mixed,Other,Elle,Gigi Hadid,U115,60,Female,0,14,45.1,220,0.2194,0,0,Low
+P0116,32.21,Adidas,Bottoms,Average,2,4.066,52,Formal,1,XS,1,1.0,Gray,Spring,Weekend,Unknown,Negative,Other,Elle,Gigi Hadid,U116,34,Female,5,8,34.1,201,0.93,1,4,Above Average
+P0117,13.0,Zara,Bottoms,Very Bad,0,4.199,44,Casual,3,XL,1,0.3333333333333333,Green,Spring,Nighttime,Negative,Negative,Complaint,Glamour,Leandra Medine,U117,57,Male,1,11,38.7,215,0.3465,0,0,Low
+P0118,82.62,Ted Baker,Tops,Not Good,1,4.135,58,Formal,4,"XXL,S,L",3,0.75,Black,All-season,Daytime,Negative,Mixed,Complaint,Glamour,None,U118,36,Male,1,9,20.2,175,0.3634,1,2,Above Average
+P0119,60.43,Nike,Footwear,Average,2,2.383,50,Streetwear,4,"XXL,XS,M,S,L,XL",6,1.5,Gray,All-season,Weekday,Negative,Neutral,Other,Glamour,Multiple,U119,57,Male,3,18,11.2,190,0.7565,1,2,Above Average
+P0120,62.35,Ted Baker,Outerwear,Very Good,4,1.793,47,Casual,2,"XL,XXL,S,XS,M",5,2.5,Blue,Summer,Weekend,Unknown,Negative,Other,Elle,None,U120,55,Male,8,7,6.6,207,0.5446,1,5,Above Average
+P0121,16.0,Zara,Footwear,Good,3,1.946,38,Formal,3,"S,XXL,L",3,1.0,Gray,Spring,Weekday,Positive,Mixed,Complaint,Marie Claire,Leandra Medine,U121,51,Female,0,13,36.0,195,0.013,0,0,Low
+P0122,101.72,Uniqlo,Accessories,Very Bad,0,3.23,63,Formal,1,M,1,1.0,Blue,Autumn,Nighttime,Negative,Negative,Return,Vogue,None,U122,64,Male,7,7,8.0,210,0.9127,1,2,Above Average
+P0123,10.79,Nike,Accessories,Good,3,4.094,40,Streetwear,2,"S,XXL,L,XS,XL,M",6,3.0,Brown,Winter,Weekend,Negative,Neutral,Other,None,Multiple,U123,50,Male,5,14,16.9,201,0.977,1,1,Above Average
+P0124,52.96,Ted Baker,Tops,Good,3,2.396,56,Athleisure,4,XXL,1,0.25,Green,Winter,Daytime,Positive,Positive,Other,None,Leandra Medine,U124,23,Male,2,14,8.6,189,0.444,0,0,Average
+P0125,191.02,Jigsaw,Tops,Good,3,4.424,60,Casual,2,"M,XL",2,1.0,Green,Summer,Nighttime,Mixed,Negative,Complaint,None,None,U125,53,Female,2,11,6.9,193,0.143,0,0,Low
+P0126,14.99,Jigsaw,Tops,Average,2,2.998,61,Casual,2,"XS,S,M,XL",4,2.0,Green,Summer,Weekend,Mixed,Neutral,Other,Glamour,Chiara Ferragni,U126,30,Male,1,5,128.5,205,0.1297,1,2,Above Average
+P0127,21.05,Ted Baker,Accessories,Average,2,3.007,41,Streetwear,5,M,1,0.2,White,Spring,Nighttime,Negative,Positive,Other,Vogue,Gigi Hadid,U127,64,Male,2,8,67.3,204,0.0601,0,0,Low
+P0128,35.86,Uniqlo,Footwear,Average,2,2.664,56,Athleisure,2,XS,1,0.5,Black,Autumn,Daytime,Positive,Mixed,Complaint,Harper's Bazaar,Leandra Medine,U128,26,Female,5,10,154.4,193,0.8697,1,1,Above Average
+P0129,22.14,H&M,Footwear,Bad,1,1.615,46,Casual,6,"XXL,XL,XS",3,0.5,Gray,Autumn,Weekend,Negative,Neutral,Other,Elle,Chiara Ferragni,U129,52,Male,2,14,62.0,205,0.1186,1,1,Average
+P0130,9.58,Zara,Tops,Not Good,1,3.729,56,Casual,2,S,1,0.5,Blue,All-season,Weekday,Positive,Neutral,Complaint,Harper's Bazaar,Multiple,U130,51,Male,3,13,111.5,190,0.9679,1,2,Above Average
+P0131,34.98,Jigsaw,Outerwear,Not Good,1,5.0,44,Casual,6,"XS,L,S",3,0.5,Black,Summer,Weekday,Mixed,Negative,Other,Glamour,Gigi Hadid,U131,33,Female,4,10,48.6,226,0.8959,1,3,Above Average
+P0132,14.16,H&M,Footwear,Average,2,3.437,32,Athleisure,3,"M,XS,XXL,S,L,XL",6,2.0,Black,Winter,Daytime,Negative,Neutral,Praise,Marie Claire,Leandra Medine,U132,35,Male,2,15,37.3,177,0.4939,0,0,Average
+P0133,48.37,Ted Baker,Accessories,Good,3,1.649,49,Streetwear,2,"M,XXL,S,L",4,2.0,Black,Winter,Weekend,Mixed,Positive,Other,Glamour,Gigi Hadid,U133,35,Female,0,6,45.1,198,0.0013,0,0,Low
+P0134,15.87,Adidas,Bottoms,Average,2,4.28,41,Casual,1,"XS,XL,S",3,3.0,Green,Spring,Daytime,Mixed,Neutral,Return,Vogue,Leandra Medine,U134,55,Female,3,14,23.2,201,0.8671,1,1,Above Average
+P0135,114.43,H&M,Bottoms,Bad,1,1.875,56,Formal,6,"XXL,L,S,XL",4,0.6666666666666666,Brown,Winter,Daytime,Positive,Positive,Other,Glamour,Leandra Medine,U135,60,Female,4,12,64.4,188,0.2094,0,0,Low
+P0136,17.7,Nike,Bottoms,Very Good,4,2.291,51,Athleisure,6,"XS,S,XL",3,0.5,Brown,Autumn,Nighttime,Negative,Positive,Other,None,None,U136,49,Male,1,11,136.5,186,0.1343,0,0,Low
+P0137,25.59,Ralph Lauren,Outerwear,Very Good,4,3.262,38,Vintage,4,"S,XS,XL",3,0.75,Green,Autumn,Weekday,Unknown,Positive,Other,Marie Claire,Gigi Hadid,U137,24,Female,4,8,91.5,187,0.32,0,0,Low
+P0138,63.49,Jigsaw,Tops,Good,3,3.623,62,Streetwear,3,"L,XS,M,XXL",4,1.3333333333333333,Blue,Summer,Daytime,Unknown,Positive,Return,Marie Claire,Gigi Hadid,U138,40,Female,3,12,37.2,214,0.8531,1,2,Above Average
+P0139,12.37,Ted Baker,Accessories,Very Good,4,2.491,58,Formal,2,"M,XS,XXL,S,XL,L",6,3.0,Blue,Spring,Nighttime,Negative,Neutral,Other,Elle,Chiara Ferragni,U139,40,Male,2,11,184.6,220,0.3981,1,3,Above Average
+P0140,39.72,Adidas,Outerwear,Average,2,3.223,64,Casual,1,"M,L,S,XS",4,4.0,Blue,Winter,Daytime,Positive,Neutral,Other,Elle,Multiple,U140,63,Male,5,10,253.7,204,0.9636,1,3,Above Average
+P0141,94.23,Zara,Accessories,Very Good,4,4.215,64,Vintage,4,"S,XS,XL",3,0.75,Gray,Summer,Daytime,Positive,Mixed,Other,None,Chiara Ferragni,U141,35,Male,5,14,40.8,217,0.9893,1,6,Above Average
+P0142,9.15,Adidas,Accessories,Bad,1,4.352,47,Streetwear,3,"XXL,XS,L,S",4,1.3333333333333333,Brown,All-season,Daytime,Positive,Neutral,Other,Marie Claire,None,U142,24,Female,1,7,120.0,223,0.1985,0,0,Low
+P0143,38.39,Uniqlo,Tops,Average,2,4.751,45,Athleisure,6,"S,XL,XXL",3,0.5,Gray,All-season,Weekday,Mixed,Negative,Return,None,Leandra Medine,U143,59,Female,0,11,0.3,194,0.3148,1,1,Average
+P0144,40.77,Nike,Bottoms,Not Good,1,5.0,54,Vintage,1,"L,XL,XS",3,3.0,Brown,Winter,Weekend,Positive,Neutral,Praise,Marie Claire,None,U144,57,Female,3,12,4.1,215,0.9524,1,6,Above Average
+P0145,61.9,Ted Baker,Tops,Not Good,1,4.31,63,Vintage,2,"L,XXL,S",3,1.5,Black,Winter,Weekday,Positive,Negative,Other,Vogue,None,U145,41,Female,2,10,1.4,206,0.838,1,2,Above Average
+P0146,12.31,Zara,Outerwear,Bad,1,3.283,57,Formal,5,"XS,XXL",2,0.4,Green,Winter,Nighttime,Negative,Negative,Other,Glamour,Chiara Ferragni,U146,31,Male,6,8,89.0,203,0.9642,1,5,Above Average
+P0147,11.51,Uniqlo,Outerwear,Average,2,4.359,36,Streetwear,5,"S,M,XXL,L,XS,XL",6,1.2,White,Autumn,Weekend,Positive,Neutral,Praise,Elle,Leandra Medine,U147,22,Female,4,8,5.0,196,0.6867,1,3,Above Average
+P0148,50.28,Uniqlo,Outerwear,Good,3,3.967,45,Formal,3,"M,XS,S,L",4,1.3333333333333333,Black,Winter,Nighttime,Negative,Positive,Return,Vogue,Multiple,U148,63,Other,3,7,1.0,214,0.225,0,0,Low
+P0149,42.0,Ted Baker,Tops,Average,2,4.006,47,Formal,1,"M,XL,L,XXL,S,XS",6,6.0,Red,All-season,Daytime,Unknown,Neutral,Return,Glamour,None,U149,39,Male,2,4,9.6,208,0.0819,0,0,Low
+P0150,40.46,Nike,Accessories,Bad,1,3.677,49,Casual,4,"XXL,XS,XL,M",4,1.0,Gray,Winter,Weekend,Negative,Negative,Other,Elle,Multiple,U150,39,Male,2,8,21.9,191,0.2458,1,3,Above Average
+P0151,43.69,H&M,Accessories,Good,3,2.588,44,Athleisure,1,"M,XL,L,XS,S",5,5.0,Brown,Spring,Nighttime,Negative,Neutral,Other,None,Leandra Medine,U151,27,Male,6,4,37.5,197,0.2211,0,0,Low
+P0152,19.22,H&M,Footwear,Average,2,2.472,56,Vintage,6,"L,M,S,XXL,XL,XS",6,1.0,Black,All-season,Daytime,Negative,Mixed,Other,Vogue,Leandra Medine,U152,43,Male,1,9,4.1,218,0.089,0,0,Low
+P0153,39.88,Uniqlo,Outerwear,Average,2,3.403,52,Streetwear,5,"S,M,XL",3,0.6,Green,Spring,Nighttime,Positive,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U153,32,Female,2,8,41.5,197,0.2538,1,1,Average
+P0154,41.87,H&M,Accessories,Average,2,3.649,55,Athleisure,3,"XL,S,XS,L,XXL",5,1.6666666666666667,Red,All-season,Nighttime,Positive,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U154,55,Female,5,8,17.1,204,0.903,1,1,Above Average
+P0155,18.7,Ralph Lauren,Footwear,Not Good,1,2.821,35,Athleisure,2,"XL,M",2,1.0,Beige,Summer,Weekday,Positive,Neutral,Other,Elle,Chiara Ferragni,U155,58,Male,0,13,19.2,194,0.0307,0,0,Low
+P0156,147.32,Uniqlo,Accessories,Average,2,3.923,49,Streetwear,1,"XXL,XS,M",3,3.0,Gray,All-season,Daytime,Positive,Mixed,Other,Vogue,Multiple,U156,59,Male,4,17,103.5,197,0.7784,1,4,Above Average
+P0157,48.38,Uniqlo,Outerwear,Very Good,4,5.0,47,Athleisure,5,XXL,1,0.2,Black,All-season,Weekday,Negative,Neutral,Praise,Glamour,Chiara Ferragni,U157,18,Female,2,13,260.2,223,0.8014,1,2,Above Average
+P0158,12.77,Zara,Bottoms,Not Good,1,1.756,35,Casual,4,L,1,0.25,Green,Spring,Weekend,Unknown,Negative,Other,Glamour,Leandra Medine,U158,31,Female,6,12,37.4,185,0.591,1,2,Above Average
+P0159,55.99,H&M,Outerwear,Average,2,4.082,60,Athleisure,3,"L,XS,M,XXL,XL,S",6,2.0,Green,Spring,Daytime,Unknown,Neutral,Praise,Vogue,None,U159,53,Male,0,13,23.3,169,0.6798,1,3,Above Average
+P0160,15.18,Nike,Tops,Good,3,3.434,52,Casual,2,"XXL,L,S,XL,M,XS",6,3.0,Brown,All-season,Weekday,Positive,Neutral,Other,Harper's Bazaar,Gigi Hadid,U160,48,Male,2,13,160.8,215,0.7161,0,0,Above Average
+P0161,62.16,Uniqlo,Accessories,Good,3,3.951,48,Vintage,1,"L,S,XXL,XL,M,XS",6,6.0,White,All-season,Weekday,Unknown,Negative,Other,Vogue,Leandra Medine,U161,45,Male,2,3,41.6,195,0.0448,0,0,Low
+P0162,83.67,Adidas,Accessories,Bad,1,3.069,48,Vintage,4,M,1,0.25,Black,Autumn,Weekend,Positive,Mixed,Other,Harper's Bazaar,None,U162,51,Male,3,5,78.6,170,0.0526,0,0,Low
+P0163,17.17,Nike,Tops,Bad,1,3.354,53,Formal,2,"S,XL",2,1.0,Green,Summer,Nighttime,Negative,Positive,Other,Harper's Bazaar,Multiple,U163,52,Female,3,10,32.0,179,0.8082,1,2,Above Average
+P0164,71.57,Ralph Lauren,Tops,Very Bad,0,3.63,48,Casual,6,L,1,0.16666666666666666,Gray,Summer,Nighttime,Positive,Neutral,Other,None,Multiple,U164,56,Male,6,10,13.6,197,0.8715,1,3,Above Average
+P0165,46.07,Zara,Bottoms,Average,2,3.198,61,Vintage,5,"L,M,S,XL",4,0.8,Blue,Winter,Nighttime,Positive,Negative,Other,None,Multiple,U165,40,Female,3,7,63.8,187,0.5974,1,1,Average
+P0166,63.92,Ted Baker,Accessories,Average,2,1.979,52,Athleisure,6,"XL,XS,XXL",3,0.5,Green,All-season,Weekend,Mixed,Positive,Other,Glamour,Chiara Ferragni,U166,63,Female,0,7,65.6,198,0.0028,0,0,Low
+P0167,151.02,Nike,Accessories,Bad,1,3.266,59,Streetwear,5,M,1,0.2,White,All-season,Weekday,Negative,Negative,Return,Elle,Multiple,U167,61,Male,3,6,37.0,207,0.0303,0,0,Low
+P0168,27.21,Uniqlo,Bottoms,Very Good,4,2.084,49,Streetwear,4,"XXL,XS,XL,S",4,1.0,Green,All-season,Daytime,Positive,Neutral,Other,Marie Claire,Multiple,U168,36,Male,2,7,18.9,204,0.0257,0,0,Low
+P0169,18.12,Ralph Lauren,Footwear,Average,2,4.153,38,Casual,6,"XL,L",2,0.3333333333333333,Brown,All-season,Weekend,Positive,Neutral,Other,Vogue,Chiara Ferragni,U169,35,Female,3,9,107.0,188,0.524,1,3,Above Average
+P0170,16.25,Jigsaw,Bottoms,Not Good,1,1.634,50,Formal,5,"XS,XXL,XL,S",4,0.8,Beige,Summer,Nighttime,Unknown,Negative,Other,Harper's Bazaar,None,U170,32,Female,3,8,19.3,216,0.064,0,0,Low
+P0171,17.24,Ralph Lauren,Outerwear,Average,2,4.529,51,Athleisure,3,"XS,XXL,M,L,S,XL",6,2.0,Black,Spring,Nighttime,Unknown,Neutral,Other,Vogue,Leandra Medine,U171,18,Female,3,15,64.6,210,0.9813,1,2,Above Average
+P0172,31.13,Ralph Lauren,Accessories,Average,2,3.93,60,Casual,4,"XS,S",2,0.5,Brown,Autumn,Daytime,Positive,Mixed,Other,Elle,Gigi Hadid,U172,42,Female,3,7,29.1,205,0.7553,1,5,Above Average
+P0173,43.51,Zara,Tops,Bad,1,3.933,58,Streetwear,5,"XS,L,XL,S",4,0.8,Black,Spring,Weekend,Negative,Negative,Other,Elle,Multiple,U173,43,Other,2,9,38.4,195,0.6417,1,4,Above Average
+P0174,41.32,Ted Baker,Outerwear,Not Good,1,1.336,50,Casual,1,"S,XL,XXL,M,XS",5,5.0,Red,Spring,Nighttime,Positive,Negative,Other,Marie Claire,Multiple,U174,52,Male,2,11,14.2,193,0.0387,0,0,Low
+P0175,64.18,Jigsaw,Accessories,Good,3,3.171,49,Athleisure,5,XXL,1,0.2,Black,Summer,Weekend,Mixed,Positive,Other,Marie Claire,Multiple,U175,32,Male,1,7,62.9,215,0.0152,0,0,Low
+P0176,33.46,H&M,Bottoms,Average,2,4.654,46,Vintage,6,"M,L",2,0.3333333333333333,Red,Autumn,Weekday,Mixed,Mixed,Other,Harper's Bazaar,Chiara Ferragni,U176,21,Male,3,9,15.4,200,0.7582,1,1,Above Average
+P0177,105.94,H&M,Outerwear,Average,2,2.981,41,Athleisure,3,XL,1,0.3333333333333333,Brown,All-season,Weekend,Mixed,Negative,Praise,None,Chiara Ferragni,U177,32,Male,3,12,39.9,188,0.0906,0,0,Low
+P0178,26.8,Nike,Accessories,Average,2,2.422,56,Vintage,2,XXL,1,0.5,Blue,Summer,Weekday,Mixed,Neutral,Other,Marie Claire,Chiara Ferragni,U178,59,Male,0,9,23.9,198,0.0367,0,0,Low
+P0179,291.82,Ralph Lauren,Footwear,Very Bad,0,2.863,44,Vintage,2,"XXL,XL,S",3,1.5,Gray,Summer,Daytime,Mixed,Neutral,Other,None,Gigi Hadid,U179,55,Other,3,4,198.8,199,0.0,0,0,Low
+P0180,54.63,Adidas,Footwear,Not Good,1,3.432,50,Vintage,5,"S,M,L,XL,XS,XXL",6,1.2,White,Autumn,Weekday,Mixed,Neutral,Praise,None,Leandra Medine,U180,62,Female,1,17,241.8,188,0.6489,0,0,Average
+P0181,16.68,Zara,Tops,Average,2,2.649,60,Casual,2,"M,XXL,XL,S,XS,L",6,3.0,Blue,Winter,Weekday,Negative,Mixed,Praise,Harper's Bazaar,Multiple,U181,56,Male,3,9,84.0,197,0.6541,0,0,Average
+P0182,14.06,Adidas,Accessories,Not Good,1,4.734,34,Streetwear,5,L,1,0.2,Gray,Summer,Daytime,Negative,Mixed,Complaint,Glamour,None,U182,18,Male,2,13,247.8,189,0.7379,1,2,Above Average
+P0183,48.71,Zara,Footwear,Very Bad,0,3.435,55,Casual,3,"XS,XXL,L,S,M",5,1.6666666666666667,Red,Spring,Nighttime,Mixed,Mixed,Other,None,Multiple,U183,39,Male,4,12,7.2,206,0.8886,1,2,Above Average
+P0184,27.69,H&M,Bottoms,Good,3,2.944,43,Streetwear,2,"XS,S,M,L,XXL,XL",6,3.0,Green,Spring,Daytime,Positive,Negative,Return,Harper's Bazaar,Multiple,U184,28,Female,2,8,292.2,197,0.0743,0,0,Low
+P0185,58.63,Nike,Accessories,Very Good,4,2.199,41,Athleisure,6,S,1,0.16666666666666666,Green,All-season,Weekend,Negative,Neutral,Complaint,Marie Claire,Multiple,U185,63,Male,7,14,6.6,217,0.7973,1,2,Above Average
+P0186,48.36,Nike,Bottoms,Good,3,3.984,52,Formal,6,"M,XL,XS,XXL",4,0.6666666666666666,Blue,Summer,Daytime,Negative,Neutral,Complaint,Vogue,Multiple,U186,55,Female,6,11,32.2,223,0.9704,1,7,Above Average
+P0187,31.24,Nike,Bottoms,Good,3,3.962,60,Athleisure,1,"L,S,XXL,XL",4,4.0,Green,All-season,Weekend,Negative,Neutral,Other,Marie Claire,Leandra Medine,U187,54,Female,6,12,16.4,208,0.9964,1,3,Above Average
+P0188,16.82,Jigsaw,Footwear,Not Good,1,2.708,51,Casual,5,XS,1,0.2,Red,Summer,Nighttime,Mixed,Positive,Other,Elle,None,U188,43,Male,2,10,184.5,207,0.2396,0,0,Low
+P0189,9.86,Ted Baker,Accessories,Very Good,4,1.264,48,Casual,2,"XS,L,XL,M,S,XXL",6,3.0,Brown,Autumn,Weekend,Positive,Neutral,Praise,Marie Claire,Chiara Ferragni,U189,44,Female,2,13,60.6,231,0.0565,0,0,Low
+P0190,23.17,Jigsaw,Outerwear,Not Good,1,3.911,60,Streetwear,6,"XXL,S,XS,M,XL,L",6,1.0,White,Summer,Daytime,Negative,Mixed,Other,Glamour,None,U190,30,Male,2,9,54.5,187,0.8324,1,3,Above Average
+P0191,65.7,Uniqlo,Footwear,Very Good,4,3.313,52,Casual,3,"M,L",2,0.6666666666666666,Beige,Winter,Daytime,Positive,Mixed,Other,Harper's Bazaar,Multiple,U191,24,Female,0,14,358.0,212,0.1115,1,4,Above Average
+P0192,39.3,Uniqlo,Footwear,Very Good,4,3.836,49,Vintage,3,"XL,S,XS,L,M,XXL",6,2.0,Black,Spring,Nighttime,Unknown,Neutral,Other,None,None,U192,25,Male,3,13,56.9,179,0.9066,1,3,Above Average
+P0193,12.22,Adidas,Accessories,Good,3,5.0,68,Casual,1,"S,L",2,2.0,Red,Autumn,Daytime,Negative,Negative,Other,Elle,Multiple,U193,63,Male,3,7,62.3,183,0.9907,1,1,Above Average
+P0194,38.04,Ted Baker,Accessories,Very Good,4,3.473,52,Streetwear,3,"M,XL",2,0.6666666666666666,Gray,Spring,Nighttime,Positive,Neutral,Other,Harper's Bazaar,None,U194,40,Other,2,7,2.7,198,0.2157,1,3,Above Average
+P0195,45.07,H&M,Bottoms,Average,2,2.986,45,Streetwear,3,"M,XXL,XL,XS",4,1.3333333333333333,Beige,All-season,Nighttime,Mixed,Neutral,Other,Harper's Bazaar,Gigi Hadid,U195,43,Female,4,9,117.6,214,0.2874,0,0,Low
+P0196,16.33,Ted Baker,Accessories,Not Good,1,2.353,52,Vintage,2,"S,M,XXL",3,1.5,Red,Autumn,Daytime,Negative,Negative,Praise,None,None,U196,61,Male,1,12,210.6,195,0.1881,0,0,Low
+P0197,37.45,Zara,Bottoms,Average,2,3.188,42,Streetwear,5,"L,XXL,S,M,XS,XL",6,1.2,Black,Winter,Weekday,Positive,Neutral,Other,Marie Claire,Chiara Ferragni,U197,44,Male,3,9,193.6,181,0.2617,1,1,Average
+P0198,34.69,Uniqlo,Footwear,Average,2,3.661,50,Formal,4,"XXL,L,S,XL,XS",5,1.25,Black,Spring,Weekend,Mixed,Mixed,Other,Vogue,Chiara Ferragni,U198,26,Male,3,11,15.0,196,0.7567,1,2,Above Average
+P0199,13.27,Ralph Lauren,Tops,Bad,1,3.553,46,Athleisure,3,"XL,XXL",2,0.6666666666666666,White,Summer,Weekday,Negative,Negative,Complaint,Elle,None,U199,63,Female,5,10,15.4,221,0.8632,1,1,Above Average
+P0200,44.09,Ralph Lauren,Outerwear,Average,2,5.0,46,Casual,3,"XL,L,M",3,1.0,White,Summer,Nighttime,Negative,Negative,Other,None,None,U000,55,Male,4,6,27.3,222,0.7082,1,1,Above Average
+P0201,51.86,H&M,Footwear,Very Good,4,3.999,65,Formal,4,"S,XS,M,XL,XXL",5,1.25,White,Summer,Weekend,Positive,Neutral,Other,Glamour,Leandra Medine,U001,64,Female,4,6,22.3,177,0.9302,1,3,Above Average
+P0202,78.76,Zara,Accessories,Not Good,1,3.365,51,Casual,3,"XL,XS,S,M,L",5,1.6666666666666667,Green,Autumn,Weekday,Mixed,Positive,Other,Glamour,None,U002,30,Male,3,14,21.9,199,0.6662,0,0,Average
+P0203,76.94,Adidas,Outerwear,Good,3,2.793,65,Formal,2,XS,1,0.5,Gray,Winter,Daytime,Unknown,Neutral,Other,Vogue,Chiara Ferragni,U003,24,Male,2,9,55.8,210,0.2127,0,0,Low
+P0204,11.0,Jigsaw,Tops,Very Good,4,3.767,51,Casual,2,"XS,XXL,L,S,M",5,2.5,Gray,Winter,Weekday,Unknown,Negative,Other,Vogue,Gigi Hadid,U004,28,Female,4,10,98.3,206,0.9072,1,2,Above Average
+P0205,15.64,Zara,Tops,Very Good,4,2.593,45,Vintage,4,"XXL,M,S,XL,XS,L",6,1.5,Red,Winter,Weekend,Negative,Mixed,Return,Marie Claire,Chiara Ferragni,U005,27,Female,5,8,165.7,227,0.3625,1,2,Above Average
+P0206,50.0,Ralph Lauren,Bottoms,Very Good,4,3.68,54,Streetwear,6,"L,XL,M,XXL,XS,S",6,1.0,Brown,Spring,Weekend,Unknown,Neutral,Praise,Glamour,Leandra Medine,U006,50,Female,3,12,4.2,208,0.798,1,2,Above Average
+P0207,49.95,Ralph Lauren,Outerwear,Average,2,3.987,51,Streetwear,3,"XS,S,XXL,L",4,1.3333333333333333,Black,Autumn,Weekend,Mixed,Negative,Return,Elle,None,U007,56,Female,2,10,19.5,216,0.3768,0,0,Average
+P0208,50.0,Adidas,Bottoms,Very Good,4,3.284,48,Vintage,6,L,1,0.16666666666666666,Red,Summer,Weekend,Mixed,Neutral,Other,None,Gigi Hadid,U008,20,Male,1,10,17.7,216,0.0658,0,0,Low
+P0209,722.12,Uniqlo,Footwear,Good,3,2.87,50,Formal,3,"M,XL",2,0.6666666666666666,Beige,Spring,Weekday,Mixed,Neutral,Other,Vogue,Chiara Ferragni,U009,58,Female,2,12,26.5,192,0.0,0,0,Low
+P0210,52.29,Zara,Outerwear,Not Good,1,1.315,44,Athleisure,5,"M,L,XS",3,0.6,Red,Winter,Daytime,Positive,Negative,Other,Vogue,Gigi Hadid,U010,46,Male,2,13,33.1,176,0.042,0,0,Low
+P0211,82.14,Zara,Footwear,Average,2,4.644,54,Formal,3,"XL,M,XXL,XS",4,1.3333333333333333,Gray,Summer,Daytime,Mixed,Negative,Other,Vogue,Multiple,U011,54,Male,0,10,29.6,192,0.222,0,0,Low
+P0212,71.04,Ralph Lauren,Bottoms,Good,3,3.903,47,Streetwear,2,"XXL,M",2,1.0,White,Autumn,Weekend,Mixed,Neutral,Other,None,Chiara Ferragni,U012,62,Male,6,10,182.4,172,0.9515,1,1,Above Average
+P0213,55.76,Jigsaw,Outerwear,Not Good,1,3.928,42,Athleisure,1,"L,S,XXL",3,3.0,White,All-season,Daytime,Negative,Neutral,Complaint,Elle,Multiple,U013,33,Female,2,5,34.5,191,0.0439,0,0,Low
+P0214,25.73,H&M,Bottoms,Average,2,1.939,47,Casual,1,S,1,1.0,Red,Winter,Weekday,Negative,Neutral,Other,Glamour,Gigi Hadid,U014,33,Male,3,8,48.1,171,0.1115,0,0,Low
+P0215,60.77,Nike,Outerwear,Average,2,4.88,56,Athleisure,1,"XL,XS,M,XXL",4,4.0,Gray,Winter,Daytime,Negative,Positive,Other,Elle,None,U015,61,Male,3,7,82.9,181,0.8626,1,3,Above Average
+P0216,17.85,H&M,Bottoms,Not Good,1,3.035,57,Formal,1,"XL,XS,M,L,XXL,S",6,6.0,Gray,Winter,Nighttime,Positive,Mixed,Other,None,None,U016,60,Male,1,7,77.5,231,0.0923,0,0,Low
+P0217,27.4,Zara,Tops,Average,2,3.211,47,Vintage,6,XS,1,0.16666666666666666,Gray,Winter,Daytime,Positive,Neutral,Other,Elle,None,U017,24,Male,1,10,52.5,202,0.1213,0,0,Low
+P0218,22.46,H&M,Bottoms,Good,3,2.431,44,Casual,6,"M,XXL,L,XS,XL,S",6,1.0,White,Summer,Weekend,Positive,Positive,Return,Marie Claire,Multiple,U018,32,Male,1,11,118.3,195,0.0662,0,0,Low
+P0219,35.36,Ralph Lauren,Tops,Average,2,1.713,50,Formal,3,"M,L,XL,XS",4,1.3333333333333333,Gray,Autumn,Daytime,Negative,Positive,Praise,None,None,U019,55,Male,1,12,58.7,200,0.0408,0,0,Low
+P0220,210.97,Ralph Lauren,Bottoms,Very Bad,0,4.657,50,Casual,6,"XXL,S",2,0.3333333333333333,Green,Spring,Daytime,Positive,Mixed,Other,Vogue,Leandra Medine,U020,23,Male,1,4,124.7,195,0.0019,0,0,Low
+P0221,7.43,Adidas,Outerwear,Very Bad,0,4.787,59,Athleisure,3,"XXL,XL,XS,S,L,M",6,2.0,Black,Summer,Daytime,Mixed,Negative,Other,Glamour,Chiara Ferragni,U021,35,Male,7,8,21.6,186,0.9992,1,2,Above Average
+P0222,57.34,Zara,Outerwear,Average,2,3.334,51,Streetwear,5,"XL,S",2,0.4,Beige,Autumn,Daytime,Mixed,Negative,Praise,Marie Claire,Chiara Ferragni,U022,36,Male,5,10,8.5,207,0.8204,1,1,Above Average
+P0223,9.11,Adidas,Outerwear,Very Good,4,2.821,52,Formal,3,L,1,0.3333333333333333,Gray,Spring,Nighttime,Negative,Positive,Return,Marie Claire,Gigi Hadid,U023,19,Female,3,15,102.7,209,0.8757,1,2,Above Average
+P0224,22.7,Zara,Accessories,Not Good,1,3.123,47,Vintage,1,"L,XS,M,XL,S,XXL",6,6.0,Red,Winter,Weekday,Negative,Mixed,Praise,None,Multiple,U024,20,Female,4,9,28.9,208,0.5321,1,1,Average
+P0225,79.14,Nike,Footwear,Average,2,3.15,49,Athleisure,4,"XL,XS,L,XXL,M,S",6,1.5,Black,Autumn,Weekend,Negative,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U025,63,Female,1,16,63.2,215,0.1828,0,0,Low
+P0226,34.86,Nike,Outerwear,Not Good,1,2.3,59,Formal,4,"S,L,XL,XXL,XS,M",6,1.5,Green,Winter,Weekend,Positive,Negative,Other,Vogue,Multiple,U026,42,Female,2,8,80.2,204,0.1307,0,0,Low
+P0227,13.98,Uniqlo,Tops,Average,2,3.208,44,Vintage,2,"XS,XXL",2,1.0,Beige,Autumn,Daytime,Mixed,Mixed,Other,Glamour,Gigi Hadid,U027,53,Male,3,8,23.7,186,0.3607,0,0,Average
+P0228,18.69,Zara,Outerwear,Good,3,3.653,49,Formal,2,"XS,M,L,S",4,2.0,White,All-season,Weekday,Positive,Positive,Other,Glamour,None,U028,45,Male,4,13,42.2,194,0.942,1,4,Above Average
+P0229,57.04,Jigsaw,Accessories,Good,3,4.518,50,Athleisure,3,"L,M,XL,XXL,XS,S",6,2.0,Blue,Winter,Daytime,Positive,Neutral,Return,Glamour,Gigi Hadid,U029,55,Female,0,14,135.2,190,0.5204,1,3,Above Average
+P0230,18.46,H&M,Tops,Bad,1,3.514,45,Formal,4,"L,M,XL,XS,S,XXL",6,1.5,Green,Winter,Nighttime,Positive,Positive,Other,None,Leandra Medine,U030,45,Female,3,3,127.1,195,0.1136,0,0,Low
+P0231,39.38,Zara,Accessories,Average,2,1.924,34,Casual,1,"XXL,S,M",3,3.0,Blue,Winter,Weekday,Positive,Neutral,Other,Vogue,None,U031,49,Other,3,17,83.0,204,0.163,1,1,Average
+P0232,34.35,Ted Baker,Tops,Very Bad,0,3.854,48,Athleisure,6,"XL,L,XS,M,S",5,0.8333333333333334,Black,Summer,Weekday,Positive,Neutral,Other,None,None,U032,58,Female,1,7,86.3,172,0.1645,0,0,Low
+P0233,19.66,Uniqlo,Bottoms,Average,2,3.244,46,Formal,1,"XL,XS,XXL,M,L",5,5.0,Red,Spring,Weekday,Positive,Mixed,Complaint,Glamour,None,U033,53,Male,2,12,136.8,198,0.4551,1,1,Average
+P0234,184.04,Ted Baker,Footwear,Average,2,4.87,46,Streetwear,1,"M,S",2,2.0,Beige,Winter,Weekday,Positive,Neutral,Other,Elle,Gigi Hadid,U034,56,Female,6,12,80.0,188,0.8358,1,4,Above Average
+P0235,54.99,Ralph Lauren,Footwear,Bad,1,4.929,48,Formal,3,"L,XXL,XL",3,1.0,White,Winter,Daytime,Negative,Negative,Other,Elle,Leandra Medine,U035,53,Female,1,5,24.9,220,0.089,0,0,Low
+P0236,6.55,Nike,Accessories,Not Good,1,4.964,44,Casual,3,"L,XL,M,XS,S,XXL",6,2.0,Beige,Summer,Nighttime,Unknown,Mixed,Return,Vogue,Multiple,U036,60,Male,3,8,7.7,209,0.8162,0,0,Above Average
+P0237,38.44,H&M,Footwear,Average,2,2.938,55,Vintage,5,"S,XL,XS,L,M",5,1.0,Green,Summer,Weekday,Negative,Mixed,Other,Glamour,Gigi Hadid,U037,40,Other,4,10,32.9,204,0.7369,0,0,Above Average
+P0238,19.5,Zara,Accessories,Very Good,4,5.0,38,Vintage,1,"XS,L,S,XL,XXL",5,5.0,White,All-season,Weekend,Positive,Neutral,Other,None,Chiara Ferragni,U038,19,Male,3,8,5.5,199,0.6683,1,2,Above Average
+P0239,65.49,Ted Baker,Accessories,Very Good,4,3.851,36,Vintage,1,"XL,S,XXL,L,M,XS",6,6.0,Blue,Autumn,Weekend,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U039,27,Female,4,7,7.4,233,0.0759,1,1,Average
+P0240,17.57,H&M,Accessories,Very Bad,0,5.0,55,Streetwear,3,"L,XS,XXL",3,1.0,Blue,Winter,Nighttime,Negative,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U040,23,Male,1,11,180.0,214,0.8698,1,1,Above Average
+P0241,30.21,Ralph Lauren,Footwear,Good,3,2.997,58,Casual,3,"L,XXL,XL,XS,M",5,1.6666666666666667,Brown,Autumn,Weekend,Positive,Positive,Return,Harper's Bazaar,Multiple,U041,25,Male,1,9,67.6,176,0.2833,0,0,Low
+P0242,49.6,Nike,Accessories,Average,2,3.201,58,Athleisure,5,"XL,XS,XXL,L,M",5,1.0,Beige,Summer,Daytime,Negative,Negative,Return,Elle,Chiara Ferragni,U042,32,Female,3,8,114.5,186,0.5372,0,0,Average
+P0243,66.19,Jigsaw,Footwear,Average,2,3.774,44,Vintage,5,XS,1,0.2,Gray,Summer,Daytime,Mixed,Positive,Praise,None,Multiple,U043,62,Male,5,7,61.8,205,0.4593,1,1,Average
+P0244,12.68,Uniqlo,Accessories,Good,3,3.652,66,Casual,2,"S,XXL",2,1.0,Red,All-season,Nighttime,Unknown,Neutral,Praise,Harper's Bazaar,None,U044,46,Female,6,17,32.5,228,0.9996,1,2,Above Average
+P0245,25.34,H&M,Outerwear,Very Good,4,4.755,43,Formal,4,"L,S,XS,M,XXL",5,1.25,Gray,Spring,Weekday,Negative,Positive,Return,Glamour,Gigi Hadid,U045,45,Female,2,8,1.5,177,0.573,1,2,Above Average
+P0246,22.65,H&M,Accessories,Very Good,4,3.268,52,Streetwear,1,"L,XL,XS,M",4,4.0,Blue,Summer,Weekend,Negative,Negative,Other,Glamour,None,U046,39,Male,4,16,187.2,209,0.9673,1,3,Above Average
+P0247,19.64,Jigsaw,Tops,Average,2,4.665,40,Casual,1,"XS,XXL",2,2.0,Red,Winter,Weekend,Negative,Neutral,Return,Harper's Bazaar,Chiara Ferragni,U047,51,Male,2,7,4.4,191,0.3404,1,1,Average
+P0248,135.96,H&M,Accessories,Average,2,4.232,44,Casual,5,"L,M,XXL",3,0.6,Brown,All-season,Nighttime,Positive,Positive,Other,Marie Claire,Multiple,U048,37,Female,2,15,56.5,199,0.2903,0,0,Low
+P0249,45.79,Ralph Lauren,Bottoms,Good,3,3.287,48,Athleisure,5,"XXL,XL,S",3,0.6,Green,Spring,Nighttime,Positive,Neutral,Praise,Harper's Bazaar,None,U049,50,Female,1,10,6.5,202,0.0953,0,0,Low
+P0250,12.08,Ralph Lauren,Accessories,Not Good,1,4.155,44,Casual,2,"XXL,XS,M,L,XL,S",6,3.0,Brown,All-season,Weekend,Mixed,Neutral,Return,Marie Claire,Chiara Ferragni,U050,32,Female,3,6,20.1,210,0.3698,0,0,Average
+P0251,69.01,Jigsaw,Tops,Average,2,3.027,48,Athleisure,4,"XS,S,L,M",4,1.0,Red,Summer,Weekday,Positive,Negative,Other,Vogue,Leandra Medine,U051,24,Female,8,12,12.3,205,0.9699,1,3,Above Average
+P0252,180.86,Uniqlo,Tops,Average,2,5.0,44,Streetwear,2,"XS,L,S,XXL,XL",5,2.5,Blue,Spring,Nighttime,Positive,Neutral,Other,Vogue,None,U052,41,Female,6,10,48.4,203,0.6532,1,1,Average
+P0253,75.64,Zara,Footwear,Average,2,1.0,46,Streetwear,4,"XXL,XS,XL,M,S",5,1.25,Black,Autumn,Daytime,Positive,Negative,Other,Glamour,Leandra Medine,U053,43,Male,2,10,130.9,207,0.0033,0,0,Low
+P0254,9.82,Ted Baker,Outerwear,Not Good,1,4.173,50,Formal,6,"M,XXL,L,XS",4,0.6666666666666666,Red,Spring,Weekend,Negative,Positive,Other,None,Leandra Medine,U054,27,Male,2,15,60.6,191,0.9546,1,2,Above Average
+P0255,22.48,Zara,Accessories,Not Good,1,1.735,47,Athleisure,1,"XS,XXL,S,M",4,4.0,White,Winter,Nighttime,Positive,Positive,Other,Elle,Chiara Ferragni,U055,32,Other,1,5,65.5,197,0.0034,0,0,Low
+P0256,91.24,H&M,Footwear,Very Good,4,3.274,46,Athleisure,2,"L,XL",2,1.0,Gray,Autumn,Nighttime,Positive,Positive,Other,None,Gigi Hadid,U056,54,Female,2,6,143.8,198,0.0193,0,0,Low
+P0257,18.8,Ted Baker,Outerwear,Bad,1,3.414,54,Vintage,5,L,1,0.2,Black,Autumn,Nighttime,Mixed,Neutral,Other,Glamour,Multiple,U057,41,Male,2,14,83.0,171,0.9069,1,2,Above Average
+P0258,47.23,Adidas,Accessories,Average,2,5.0,48,Vintage,2,"XS,XXL,L,M,S,XL",6,3.0,Beige,Winter,Weekend,Mixed,Negative,Return,Glamour,Chiara Ferragni,U058,28,Male,5,11,120.6,204,0.9821,1,3,Above Average
+P0259,61.54,Jigsaw,Bottoms,Not Good,1,2.808,54,Formal,6,"XXL,S,XS,XL",4,0.6666666666666666,Red,Autumn,Daytime,Positive,Positive,Other,None,None,U059,57,Female,2,10,32.3,202,0.1615,0,0,Low
+P0260,15.78,Jigsaw,Accessories,Very Bad,0,4.808,46,Streetwear,2,S,1,0.5,White,Summer,Daytime,Unknown,Negative,Other,Elle,Multiple,U060,38,Female,6,13,120.3,213,0.9965,1,3,Above Average
+P0261,31.58,Uniqlo,Tops,Very Bad,0,2.321,45,Vintage,1,"XL,M,S,XS,L",5,5.0,Gray,Spring,Weekend,Mixed,Neutral,Other,Glamour,Gigi Hadid,U061,57,Male,2,14,62.3,178,0.3229,0,0,Low
+P0262,2.48,Ted Baker,Tops,Not Good,1,4.847,55,Casual,6,"L,M,XS,XL,S",5,0.8333333333333334,Beige,Spring,Nighttime,Mixed,Mixed,Complaint,Elle,Chiara Ferragni,U062,55,Female,3,12,8.7,204,0.9864,1,2,Above Average
+P0263,14.59,Ralph Lauren,Bottoms,Good,3,3.026,53,Streetwear,5,"M,L,XS,XXL,XL,S",6,1.2,Brown,Winter,Weekend,Positive,Negative,Other,Glamour,Gigi Hadid,U063,32,Male,5,12,2.4,224,0.9365,1,2,Above Average
+P0264,27.06,Ted Baker,Footwear,Not Good,1,3.573,62,Casual,5,"S,XL,XS,XXL,L",5,1.0,Black,Summer,Weekend,Mixed,Negative,Other,Vogue,None,U064,32,Male,6,11,16.8,197,0.9956,1,4,Above Average
+P0265,12.2,H&M,Outerwear,Very Good,4,3.164,55,Athleisure,3,"L,M,S,XS",4,1.3333333333333333,Red,Autumn,Nighttime,Negative,Neutral,Other,Marie Claire,Chiara Ferragni,U065,54,Female,2,9,28.5,193,0.5362,1,8,Above Average
+P0266,122.23,Ralph Lauren,Accessories,Average,2,4.782,45,Streetwear,6,"M,L,XS,S,XL",5,0.8333333333333334,Green,Spring,Weekend,Positive,Mixed,Other,Glamour,None,U066,62,Male,2,11,109.0,175,0.3565,1,4,Above Average
+P0267,10.55,Nike,Tops,Average,2,4.588,46,Formal,3,"S,XS,M,XL,XXL,L",6,2.0,Brown,Spring,Weekday,Mixed,Mixed,Other,Marie Claire,Multiple,U067,31,Female,3,8,81.1,206,0.7603,1,2,Above Average
+P0268,23.29,Nike,Footwear,Average,2,3.944,60,Athleisure,3,"XS,L,M,S",4,1.3333333333333333,White,Spring,Daytime,Positive,Neutral,Other,Harper's Bazaar,Multiple,U068,60,Male,3,12,186.6,211,0.9554,1,2,Above Average
+P0269,36.77,Adidas,Bottoms,Average,2,2.348,53,Athleisure,1,"XXL,S,L",3,3.0,Green,Spring,Weekday,Unknown,Neutral,Other,Glamour,Gigi Hadid,U069,38,Male,2,16,49.1,214,0.5005,0,0,Average
+P0270,104.9,Nike,Tops,Good,3,2.785,34,Casual,2,"S,XS,M,XL,XXL,L",6,3.0,Blue,All-season,Weekday,Positive,Neutral,Return,Vogue,Gigi Hadid,U070,61,Male,1,9,82.6,196,0.0015,0,0,Low
+P0271,10.5,Jigsaw,Bottoms,Not Good,1,2.471,50,Athleisure,5,"L,XXL,M,XS,XL",5,1.0,Brown,Winter,Weekday,Negative,Neutral,Return,Elle,Multiple,U071,37,Female,2,7,19.3,235,0.0465,0,0,Low
+P0272,83.98,Ted Baker,Accessories,Average,2,1.252,43,Vintage,5,"XS,XL,M,XXL,L",5,1.0,Gray,Autumn,Weekend,Positive,Neutral,Other,Vogue,Leandra Medine,U072,50,Female,4,5,68.3,189,0.0046,0,0,Low
+P0273,33.39,Nike,Outerwear,Good,3,4.761,46,Streetwear,2,"XS,XL,XXL,S",4,2.0,Brown,Autumn,Nighttime,Mixed,Neutral,Complaint,Marie Claire,Multiple,U073,20,Male,1,12,73.5,198,0.6349,1,3,Above Average
+P0274,15.1,Zara,Tops,Very Good,4,3.172,49,Vintage,5,"S,M,XL,L,XXL,XS",6,1.2,Gray,Winter,Weekend,Negative,Mixed,Other,Elle,Chiara Ferragni,U074,57,Male,3,21,113.2,210,0.9768,1,3,Above Average
+P0275,47.93,Uniqlo,Tops,Good,3,3.162,54,Casual,2,"L,S,XXL,XL,M",5,2.5,Red,Summer,Daytime,Positive,Neutral,Other,Vogue,None,U075,40,Female,6,6,46.1,206,0.7764,1,3,Above Average
+P0276,38.83,Zara,Accessories,Average,2,4.996,56,Casual,6,XS,1,0.16666666666666666,Red,Winter,Weekend,Mixed,Negative,Other,Vogue,Multiple,U076,61,Male,5,11,62.8,193,0.9943,1,1,Above Average
+P0277,20.49,Nike,Footwear,Good,3,3.024,56,Streetwear,1,"XS,S,XXL,M,L,XL",6,6.0,White,Spring,Weekend,Positive,Neutral,Other,Vogue,Multiple,U077,64,Male,7,6,13.6,194,0.9599,1,2,Above Average
+P0278,35.02,Adidas,Outerwear,Average,2,2.66,53,Athleisure,1,"L,XL",2,2.0,Brown,Spring,Weekend,Positive,Negative,Other,None,None,U078,40,Female,6,8,80.1,219,0.7897,1,4,Above Average
+P0279,24.33,Uniqlo,Tops,Average,2,3.275,52,Formal,1,"XXL,XS,XL",3,3.0,Red,Winter,Weekend,Negative,Neutral,Return,Elle,None,U079,44,Female,3,13,109.4,180,0.8699,1,3,Above Average
+P0280,36.26,H&M,Outerwear,Not Good,1,2.367,49,Casual,2,"S,XXL,XS,M",4,2.0,Blue,Winter,Weekday,Positive,Negative,Complaint,Vogue,Chiara Ferragni,U080,52,Male,4,12,54.0,205,0.5169,0,0,Average
+P0281,56.24,Zara,Tops,Average,2,3.844,38,Streetwear,2,"XL,M,XXL,L",4,2.0,Gray,Autumn,Nighttime,Negative,Neutral,Other,Vogue,None,U081,42,Male,1,19,7.4,205,0.4691,1,2,Above Average
+P0282,117.78,Adidas,Outerwear,Not Good,1,3.126,45,Formal,4,"XXL,M,XL,XS",4,1.0,Beige,Autumn,Daytime,Positive,Neutral,Other,Marie Claire,Gigi Hadid,U082,49,Male,2,6,22.5,191,0.0071,0,0,Low
+P0283,12.3,Ted Baker,Bottoms,Average,2,2.993,41,Athleisure,5,M,1,0.2,Beige,All-season,Daytime,Positive,Mixed,Other,Vogue,Multiple,U083,39,Male,2,6,38.7,188,0.0566,0,0,Low
+P0284,182.44,Ted Baker,Tops,Good,3,2.906,57,Casual,5,"XXL,M",2,0.4,Beige,All-season,Daytime,Negative,Positive,Other,Vogue,None,U084,25,Female,7,8,67.8,204,0.3591,1,3,Above Average
+P0285,6.95,Zara,Outerwear,Not Good,1,3.394,39,Streetwear,4,S,1,0.25,Red,Spring,Weekend,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U085,55,Female,7,17,23.2,177,0.9974,1,2,Above Average
+P0286,29.33,Nike,Footwear,Bad,1,3.583,60,Streetwear,4,"XL,M,L,S",4,1.0,Brown,All-season,Daytime,Positive,Positive,Praise,Elle,None,U086,35,Male,2,7,110.1,197,0.5158,0,0,Average
+P0287,53.02,Adidas,Bottoms,Bad,1,2.98,49,Streetwear,1,XXL,1,1.0,Beige,All-season,Weekday,Mixed,Mixed,Other,Harper's Bazaar,Multiple,U087,45,Male,5,12,27.9,222,0.7673,1,4,Above Average
+P0288,41.46,Ted Baker,Bottoms,Very Good,4,3.141,53,Casual,4,"XXL,XS",2,0.5,Black,Summer,Nighttime,Positive,Neutral,Complaint,None,Leandra Medine,U088,45,Male,4,15,2.6,196,0.9461,0,0,Above Average
+P0289,20.12,H&M,Footwear,Average,2,3.418,58,Formal,2,"XS,XL,M,L",4,2.0,Green,Winter,Weekend,Negative,Negative,Other,Marie Claire,None,U089,28,Female,5,12,94.8,199,0.9839,1,1,Above Average
+P0290,28.04,Ralph Lauren,Outerwear,Average,2,3.318,37,Streetwear,3,"XXL,S",2,0.6666666666666666,Brown,Autumn,Weekend,Positive,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U090,29,Male,2,3,62.0,210,0.0077,0,0,Low
+P0291,22.32,Nike,Accessories,Good,3,3.531,34,Athleisure,2,"XL,XXL,XS,M",4,2.0,Gray,All-season,Weekday,Positive,Neutral,Complaint,None,Multiple,U091,19,Other,2,10,97.2,208,0.0869,0,0,Low
+P0292,20.67,Adidas,Footwear,Good,3,2.823,41,Streetwear,4,"L,S,XL,XS,M",5,1.25,Blue,Autumn,Daytime,Negative,Mixed,Return,Glamour,Chiara Ferragni,U092,54,Male,0,9,25.7,192,0.0158,0,0,Low
+P0293,65.35,H&M,Outerwear,Average,2,4.505,48,Formal,5,"M,S",2,0.4,Brown,All-season,Weekend,Positive,Positive,Praise,Elle,Multiple,U093,21,Male,3,8,1.1,184,0.5668,1,1,Average
+P0294,44.06,Adidas,Footwear,Average,2,3.597,52,Casual,2,"XXL,M",2,1.0,Blue,All-season,Weekend,Positive,Negative,Other,Vogue,Leandra Medine,U094,58,Male,3,11,4.6,181,0.7911,1,1,Above Average
+P0295,19.02,Uniqlo,Footwear,Good,3,2.996,54,Streetwear,5,"S,XXL,M,XS,XL",5,1.0,Brown,Spring,Weekday,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U095,62,Female,3,8,7.1,188,0.5269,1,3,Above Average
+P0296,68.01,H&M,Tops,Average,2,3.844,55,Streetwear,2,"XXL,XS,L,XL,S,M",6,3.0,Beige,Summer,Weekday,Negative,Neutral,Return,Harper's Bazaar,Leandra Medine,U096,62,Female,5,9,98.1,213,0.856,0,0,Above Average
+P0297,42.34,Nike,Outerwear,Not Good,1,3.426,53,Athleisure,5,"S,M,XXL,XL",4,0.8,Green,Winter,Daytime,Unknown,Neutral,Other,Vogue,Leandra Medine,U097,64,Female,4,12,21.5,219,0.8276,1,2,Above Average
+P0298,63.45,Uniqlo,Accessories,Good,3,1.766,55,Athleisure,6,"XL,XXL,M",3,0.5,Green,Winter,Nighttime,Negative,Neutral,Complaint,Vogue,Gigi Hadid,U098,51,Male,3,8,369.9,211,0.0475,0,0,Low
+P0299,54.8,Nike,Tops,Average,2,3.841,53,Streetwear,2,"XS,XXL,M,L,XL,S",6,3.0,Blue,Spring,Nighttime,Mixed,Negative,Other,Marie Claire,None,U099,40,Male,3,9,85.2,220,0.4751,1,2,Above Average
+P0300,17.06,Ted Baker,Footwear,Not Good,1,2.48,41,Streetwear,5,"XXL,XS,M,L,S,XL",6,1.2,Brown,Spring,Daytime,Negative,Negative,Other,Harper's Bazaar,Gigi Hadid,U100,30,Male,4,11,55.2,210,0.3138,0,0,Low
+P0301,21.15,Ralph Lauren,Footwear,Average,2,4.434,49,Athleisure,3,"M,S,L,XS,XXL,XL",6,2.0,Green,Winter,Nighttime,Mixed,Neutral,Other,Harper's Bazaar,Gigi Hadid,U101,24,Male,4,12,246.7,210,0.9621,1,3,Above Average
+P0302,60.21,Nike,Footwear,Very Bad,0,3.258,47,Formal,1,M,1,1.0,White,Winter,Weekday,Positive,Neutral,Complaint,Glamour,Gigi Hadid,U102,49,Male,2,12,22.8,204,0.1995,0,0,Low
+P0303,53.96,Nike,Outerwear,Bad,1,4.28,54,Vintage,2,S,1,0.5,Brown,Summer,Weekday,Unknown,Positive,Praise,None,Chiara Ferragni,U103,40,Female,3,12,10.9,193,0.9171,1,6,Above Average
+P0304,32.57,Ted Baker,Outerwear,Good,3,2.87,35,Vintage,3,"XXL,XS,XL,S,L",5,1.6666666666666667,Green,All-season,Weekday,Positive,Negative,Other,Glamour,None,U104,25,Male,6,9,80.2,233,0.3132,0,0,Low
+P0305,36.37,Jigsaw,Tops,Very Bad,0,3.57,49,Streetwear,1,"XL,M,XS",3,3.0,Black,Summer,Nighttime,Positive,Negative,Other,Harper's Bazaar,None,U105,64,Male,3,9,19.6,204,0.4722,0,0,Average
+P0306,92.03,Ted Baker,Accessories,Average,2,4.71,53,Athleisure,2,XXL,1,0.5,Black,Winter,Nighttime,Negative,Positive,Return,Glamour,Chiara Ferragni,U106,64,Male,1,14,194.7,221,0.5117,0,0,Average
+P0307,20.63,Uniqlo,Tops,Average,2,3.231,50,Casual,3,"XL,M",2,0.6666666666666666,White,All-season,Weekend,Negative,Neutral,Return,Harper's Bazaar,Gigi Hadid,U107,54,Male,3,11,265.7,222,0.6016,1,1,Average
+P0308,51.3,Ted Baker,Bottoms,Bad,1,2.909,49,Casual,3,"XXL,S,XS,L,M,XL",6,2.0,Green,Winter,Weekend,Positive,Positive,Other,Elle,Gigi Hadid,U108,51,Female,3,12,156.6,176,0.5595,0,0,Average
+P0309,28.17,Ted Baker,Footwear,Very Good,4,4.155,54,Vintage,6,"M,XS,XXL,S",4,0.6666666666666666,Black,Summer,Weekend,Positive,Mixed,Return,Marie Claire,Leandra Medine,U109,46,Male,2,7,173.8,198,0.5096,1,2,Above Average
+P0310,27.82,Ralph Lauren,Footwear,Not Good,1,4.136,55,Formal,3,"M,XXL,XS,XL",4,1.3333333333333333,Beige,Summer,Nighttime,Mixed,Negative,Other,Glamour,Leandra Medine,U110,54,Male,4,6,57.4,207,0.8151,1,2,Above Average
+P0311,79.76,Ted Baker,Footwear,Average,2,2.951,46,Vintage,6,"XL,M,XXL,L,S",5,0.8333333333333334,Brown,Summer,Weekend,Mixed,Neutral,Other,Harper's Bazaar,Multiple,U111,40,Female,3,4,70.7,197,0.0159,0,0,Low
+P0312,64.09,Adidas,Tops,Average,2,1.515,53,Streetwear,4,"XXL,XL,S,M,XS",5,1.25,Red,All-season,Weekday,Mixed,Neutral,Other,Glamour,Leandra Medine,U112,55,Male,1,7,5.9,203,0.0037,0,0,Low
+P0313,63.49,Nike,Tops,Not Good,1,2.89,52,Formal,5,"M,L,XXL,XS",4,0.8,Green,Autumn,Nighttime,Positive,Neutral,Complaint,None,None,U113,46,Male,1,11,86.4,210,0.0691,0,0,Low
+P0314,94.1,Adidas,Footwear,Very Bad,0,4.177,60,Casual,1,"XXL,M",2,2.0,Gray,Autumn,Daytime,Unknown,Neutral,Complaint,Marie Claire,Chiara Ferragni,U114,61,Female,2,7,13.5,199,0.3096,1,2,Above Average
+P0315,33.68,Ralph Lauren,Tops,Good,3,2.725,49,Athleisure,5,XL,1,0.2,White,Winter,Nighttime,Positive,Negative,Return,Elle,Gigi Hadid,U115,22,Male,4,7,110.1,212,0.2185,0,0,Low
+P0316,57.14,Zara,Outerwear,Very Good,4,3.489,54,Athleisure,5,"S,XL",2,0.4,Green,All-season,Weekend,Mixed,Neutral,Return,Vogue,Multiple,U116,57,Female,2,5,195.5,221,0.0527,0,0,Low
+P0317,25.84,Jigsaw,Outerwear,Not Good,1,2.843,44,Streetwear,6,"S,M",2,0.3333333333333333,Blue,Spring,Nighttime,Mixed,Mixed,Other,Vogue,Leandra Medine,U117,28,Male,4,10,14.3,208,0.3788,0,0,Average
+P0318,42.92,Adidas,Tops,Average,2,1.568,44,Vintage,5,L,1,0.2,Blue,Autumn,Weekend,Positive,Neutral,Return,Glamour,Multiple,U118,31,Female,2,7,4.9,199,0.0048,0,0,Low
+P0319,29.84,Ralph Lauren,Footwear,Good,3,2.825,43,Streetwear,3,S,1,0.3333333333333333,Black,All-season,Weekend,Positive,Positive,Other,Harper's Bazaar,Chiara Ferragni,U119,59,Female,5,6,39.7,194,0.3188,1,2,Above Average
+P0320,35.79,Uniqlo,Tops,Good,3,4.173,61,Athleisure,6,"XXL,M",2,0.3333333333333333,Gray,All-season,Daytime,Unknown,Negative,Complaint,None,Chiara Ferragni,U120,19,Female,5,14,94.1,196,0.9978,1,1,Above Average
+P0321,53.31,Zara,Tops,Average,2,1.13,56,Casual,5,"M,S,XL,L,XS",5,1.0,Blue,Autumn,Daytime,Negative,Neutral,Other,Marie Claire,Multiple,U121,52,Female,1,6,88.3,210,0.0023,0,0,Low
+P0322,17.21,Ralph Lauren,Tops,Average,2,3.752,58,Athleisure,6,"XXL,S,XS,M",4,0.6666666666666666,White,All-season,Weekday,Positive,Mixed,Return,Elle,Multiple,U122,62,Male,4,8,71.6,192,0.9257,1,5,Above Average
+P0323,176.6,Ralph Lauren,Bottoms,Average,2,2.314,47,Formal,4,"M,XS,XL,XXL,L,S",6,1.5,Gray,All-season,Weekend,Negative,Neutral,Return,Elle,Multiple,U123,52,Female,1,11,103.1,203,0.0011,0,0,Low
+P0324,14.81,Jigsaw,Outerwear,Good,3,4.108,39,Athleisure,6,"XS,L,XXL,XL,M,S",6,1.0,Black,Autumn,Nighttime,Positive,Neutral,Return,Elle,Gigi Hadid,U124,59,Male,4,12,11.5,203,0.8597,1,6,Above Average
+P0325,12.54,Nike,Accessories,Good,3,4.214,52,Athleisure,2,"XS,XL",2,1.0,White,Summer,Daytime,Negative,Negative,Complaint,Vogue,None,U125,45,Female,5,9,63.3,210,0.9652,1,2,Above Average
+P0326,83.64,Adidas,Accessories,Not Good,1,3.328,43,Formal,3,"S,XXL,M,L,XS",5,1.6666666666666667,Brown,Winter,Daytime,Positive,Neutral,Other,Marie Claire,Leandra Medine,U126,25,Male,2,13,55.8,219,0.0885,0,0,Low
+P0327,62.39,Uniqlo,Bottoms,Average,2,3.33,35,Vintage,1,"XXL,XL",2,2.0,White,Spring,Weekend,Negative,Neutral,Complaint,Vogue,Leandra Medine,U127,49,Female,2,16,10.0,186,0.2653,0,0,Low
+P0328,54.56,H&M,Tops,Very Good,4,2.694,58,Athleisure,2,"M,S,XL,XS,XXL,L",6,3.0,Blue,Winter,Nighttime,Positive,Mixed,Other,Glamour,Leandra Medine,U128,21,Female,4,14,32.1,181,0.9308,1,2,Above Average
+P0329,54.74,Adidas,Bottoms,Good,3,2.154,34,Streetwear,2,"XS,L",2,1.0,Brown,Summer,Daytime,Mixed,Neutral,Praise,Elle,Multiple,U129,62,Female,4,6,114.8,208,0.0089,0,0,Low
+P0330,32.79,H&M,Bottoms,Very Good,4,5.0,57,Athleisure,2,"XL,XS,L",3,1.5,Blue,Summer,Daytime,Negative,Neutral,Complaint,Marie Claire,Multiple,U130,24,Male,4,4,214.1,194,0.9175,1,1,Above Average
+P0331,16.15,Ralph Lauren,Footwear,Good,3,2.635,47,Streetwear,5,"XXL,XS,XL,M,S",5,1.0,White,All-season,Nighttime,Positive,Mixed,Other,Elle,Multiple,U131,56,Female,1,6,65.7,218,0.0122,0,0,Low
+P0332,35.19,Ted Baker,Outerwear,Average,2,5.0,45,Formal,6,"XS,S,XXL,XL,L,M",6,1.0,Blue,Winter,Daytime,Mixed,Positive,Complaint,Vogue,Gigi Hadid,U132,44,Male,4,16,153.0,172,0.9958,1,6,Above Average
+P0333,19.26,Uniqlo,Accessories,Average,2,2.64,55,Athleisure,6,"XXL,L,XL,S,M,XS",6,1.0,Gray,Summer,Nighttime,Positive,Neutral,Other,Vogue,Gigi Hadid,U133,54,Male,3,10,8.5,194,0.566,1,2,Above Average
+P0334,72.25,Zara,Tops,Average,2,4.025,52,Formal,5,"L,XL,S,M,XS,XXL",6,1.2,Blue,Winter,Weekend,Negative,Neutral,Praise,Vogue,Gigi Hadid,U134,34,Female,4,9,221.5,217,0.6189,0,0,Average
+P0335,29.44,Ted Baker,Accessories,Bad,1,2.362,54,Formal,3,"M,S",2,0.6666666666666666,Blue,Summer,Daytime,Positive,Positive,Return,Elle,Gigi Hadid,U135,27,Female,3,7,2.0,202,0.1498,1,2,Above Average
+P0336,17.11,Ted Baker,Accessories,Average,2,4.023,47,Vintage,5,M,1,0.2,Green,Spring,Weekend,Mixed,Mixed,Other,Marie Claire,Chiara Ferragni,U136,21,Female,2,10,45.0,198,0.5709,1,2,Above Average
+P0337,25.61,Adidas,Outerwear,Good,3,3.174,41,Athleisure,5,"M,XS,XXL,L",4,0.8,Brown,Summer,Nighttime,Unknown,Neutral,Other,Marie Claire,Gigi Hadid,U137,40,Female,4,12,20.6,238,0.4255,0,0,Average
+P0338,46.08,Uniqlo,Accessories,Not Good,1,3.187,53,Streetwear,5,"L,XXL,XL",3,0.6,Gray,Winter,Weekend,Positive,Neutral,Other,Glamour,Gigi Hadid,U138,31,Male,6,8,100.9,211,0.8617,1,2,Above Average
+P0339,21.09,Nike,Accessories,Good,3,4.11,52,Streetwear,3,"XL,XXL,S,M",4,1.3333333333333333,Brown,All-season,Weekend,Positive,Positive,Complaint,Elle,Gigi Hadid,U139,22,Female,4,6,14.7,216,0.7169,1,1,Above Average
+P0340,17.15,Ralph Lauren,Bottoms,Average,2,3.031,56,Athleisure,3,L,1,0.3333333333333333,Beige,Winter,Weekend,Negative,Neutral,Return,Glamour,Leandra Medine,U140,19,Male,4,4,0.7,208,0.4206,0,0,Average
+P0341,40.24,Ralph Lauren,Outerwear,Very Good,4,2.072,58,Vintage,4,"L,M,S",3,0.75,Brown,Autumn,Weekday,Negative,Negative,Other,None,Leandra Medine,U141,63,Male,0,5,32.1,184,0.0077,0,0,Low
+P0342,40.28,Ralph Lauren,Footwear,Very Bad,0,4.261,55,Vintage,4,"XS,XXL",2,0.5,Beige,Winter,Nighttime,Unknown,Neutral,Return,Glamour,Leandra Medine,U142,41,Male,0,6,4.0,227,0.0588,0,0,Low
+P0343,22.07,Ralph Lauren,Tops,Not Good,1,2.354,45,Vintage,4,"XXL,L,XS,XL",4,1.0,White,Spring,Nighttime,Positive,Negative,Other,Glamour,None,U143,35,Female,5,13,20.6,210,0.7348,1,1,Above Average
+P0344,22.72,Adidas,Accessories,Average,2,4.017,42,Streetwear,4,"S,XXL,L,XL",4,1.0,Beige,Spring,Nighttime,Mixed,Neutral,Other,Glamour,Chiara Ferragni,U144,44,Female,5,12,61.9,194,0.9487,1,1,Above Average
+P0345,39.87,H&M,Tops,Not Good,1,4.473,42,Formal,6,"L,XXL",2,0.3333333333333333,Beige,Spring,Nighttime,Negative,Negative,Other,Vogue,Multiple,U145,41,Male,3,8,20.9,186,0.557,0,0,Average
+P0346,10.4,Ralph Lauren,Footwear,Good,3,3.125,50,Vintage,2,"M,XL,XXL,S,L",5,2.5,Red,Summer,Nighttime,Negative,Neutral,Other,None,Gigi Hadid,U146,46,Female,4,9,16.9,203,0.7169,1,2,Above Average
+P0347,10.74,H&M,Tops,Good,3,4.682,43,Streetwear,2,"S,M,XXL,L,XS,XL",6,3.0,White,Spring,Daytime,Negative,Neutral,Other,Glamour,Leandra Medine,U147,28,Male,4,13,10.1,207,0.9752,1,1,Above Average
+P0348,18.64,H&M,Footwear,Bad,1,3.982,56,Streetwear,4,"XS,L,XXL,XL,M,S",6,1.5,Brown,Winter,Daytime,Positive,Negative,Other,Marie Claire,Chiara Ferragni,U148,35,Female,3,8,8.7,189,0.8253,1,4,Above Average
+P0349,27.92,Nike,Bottoms,Average,2,2.804,61,Formal,4,"XL,S,XS,XXL,L",5,1.25,Black,All-season,Daytime,Positive,Positive,Other,Glamour,Gigi Hadid,U149,21,Female,1,9,44.8,210,0.2221,0,0,Low
+P0350,42.47,Ralph Lauren,Accessories,Average,2,4.901,53,Athleisure,1,"S,XXL,XL,XS,M",5,5.0,Blue,Spring,Weekend,Positive,Neutral,Complaint,Vogue,None,U150,50,Male,5,12,68.6,196,0.9934,1,3,Above Average
+P0351,107.8,Jigsaw,Footwear,Average,2,2.358,42,Athleisure,2,"M,XXL,XS,XL",4,2.0,Blue,Winter,Weekend,Unknown,Positive,Other,Harper's Bazaar,Multiple,U151,31,Other,1,12,36.2,199,0.0065,0,0,Low
+P0352,65.77,Zara,Tops,Very Good,4,3.123,52,Vintage,1,"XXL,XL,L,XS,M,S",6,6.0,Red,Summer,Nighttime,Positive,Neutral,Other,None,Gigi Hadid,U152,61,Male,3,9,7.9,213,0.2148,0,0,Low
+P0353,29.14,Ted Baker,Accessories,Good,3,3.294,46,Vintage,1,"XXL,XS",2,2.0,Black,Summer,Weekday,Mixed,Negative,Other,Harper's Bazaar,Multiple,U153,59,Female,3,6,62.6,203,0.1726,1,2,Above Average
+P0354,32.62,H&M,Bottoms,Average,2,4.105,45,Formal,5,"M,XXL,S,XS,L",5,1.0,Green,All-season,Nighttime,Mixed,Positive,Other,Harper's Bazaar,Gigi Hadid,U154,49,Male,4,9,48.9,227,0.6546,1,1,Average
+P0355,14.85,Uniqlo,Accessories,Good,3,4.615,47,Vintage,6,"XS,M,L",3,0.5,Beige,All-season,Daytime,Mixed,Mixed,Other,None,None,U155,21,Male,6,7,28.8,207,0.973,1,1,Above Average
+P0356,32.63,Uniqlo,Footwear,Average,2,4.553,45,Formal,3,"XS,S,XXL,XL,M,L",6,2.0,Gray,Winter,Nighttime,Mixed,Neutral,Other,Elle,Chiara Ferragni,U156,37,Female,1,13,24.0,219,0.5081,0,0,Average
+P0357,26.29,Zara,Bottoms,Very Good,4,3.724,39,Streetwear,2,"L,S",2,1.0,White,All-season,Weekend,Negative,Mixed,Return,Marie Claire,Multiple,U157,38,Male,2,5,12.1,206,0.0392,0,0,Low
+P0358,42.87,Uniqlo,Tops,Average,2,3.22,61,Vintage,4,"S,XXL",2,0.5,Green,All-season,Nighttime,Mixed,Positive,Return,Vogue,Multiple,U158,20,Female,3,17,9.5,183,0.9785,1,5,Above Average
+P0359,17.09,Jigsaw,Bottoms,Good,3,1.674,65,Streetwear,4,"XL,L,M,S,XS,XXL",6,1.5,Black,Summer,Daytime,Positive,Mixed,Other,None,Chiara Ferragni,U159,42,Male,1,13,24.8,175,0.4885,0,0,Average
+P0360,50.17,Uniqlo,Bottoms,Good,3,2.186,46,Casual,3,S,1,0.3333333333333333,Red,Winter,Nighttime,Mixed,Positive,Other,Harper's Bazaar,Multiple,U160,21,Male,4,19,2.6,224,0.7553,1,2,Above Average
+P0361,112.86,Ted Baker,Outerwear,Not Good,1,5.0,46,Formal,2,"XXL,XL,S,M,XS,L",6,3.0,Black,All-season,Weekend,Negative,Neutral,Other,Vogue,Leandra Medine,U161,64,Female,2,13,34.4,204,0.4998,1,3,Above Average
+P0362,30.36,Ted Baker,Bottoms,Good,3,1.664,41,Casual,4,M,1,0.25,Red,Winter,Weekday,Unknown,Mixed,Other,Vogue,Chiara Ferragni,U162,28,Male,3,9,55.2,203,0.0299,0,0,Low
+P0363,45.67,H&M,Bottoms,Not Good,1,2.716,48,Vintage,4,"L,XXL,XS,M",4,1.0,Green,Spring,Daytime,Negative,Neutral,Return,Elle,None,U163,33,Male,3,6,170.5,199,0.0731,0,0,Low
+P0364,57.52,Ralph Lauren,Accessories,Average,2,4.645,41,Streetwear,5,"S,XL,XS,M,XXL,L",6,1.2,Green,Summer,Nighttime,Negative,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U164,53,Female,4,8,59.0,196,0.6169,1,3,Above Average
+P0365,24.02,Nike,Tops,Average,2,3.71,53,Vintage,1,"L,M,XL",3,3.0,Gray,Summer,Weekend,Mixed,Negative,Return,Glamour,Gigi Hadid,U165,23,Female,2,7,58.7,199,0.3765,0,0,Average
+P0366,39.62,Jigsaw,Accessories,Very Good,4,4.428,39,Casual,4,"L,XL,S",3,0.75,Black,Summer,Daytime,Negative,Neutral,Other,Vogue,Chiara Ferragni,U166,48,Male,3,12,28.1,196,0.7399,1,1,Above Average
+P0367,33.45,H&M,Accessories,Good,3,4.043,62,Vintage,6,XL,1,0.16666666666666666,Black,Autumn,Daytime,Unknown,Neutral,Praise,Harper's Bazaar,Leandra Medine,U167,57,Female,6,12,8.6,201,0.997,1,3,Above Average
+P0368,35.81,Jigsaw,Footwear,Good,3,4.97,47,Athleisure,2,"L,XL,XXL,XS",4,2.0,Beige,Winter,Weekend,Mixed,Positive,Other,Vogue,None,U168,30,Female,1,12,35.5,203,0.683,1,4,Above Average
+P0369,17.84,Ralph Lauren,Accessories,Good,3,3.795,51,Casual,6,"M,XS,L",3,0.5,Blue,Spring,Nighttime,Positive,Negative,Other,Elle,Gigi Hadid,U169,40,Male,2,11,54.8,196,0.7007,0,0,Above Average
+P0370,33.77,Adidas,Outerwear,Average,2,4.163,54,Vintage,3,"L,XXL,XL,M",4,1.3333333333333333,Red,All-season,Nighttime,Unknown,Positive,Other,Elle,Gigi Hadid,U170,21,Female,4,9,77.2,182,0.9368,1,2,Above Average
+P0371,49.32,Uniqlo,Outerwear,Very Good,4,2.776,45,Streetwear,5,"XL,M,XXL,S",4,0.8,Blue,Spring,Nighttime,Negative,Mixed,Return,Glamour,Leandra Medine,U171,54,Male,3,16,105.0,206,0.5885,1,2,Above Average
+P0372,105.73,Uniqlo,Footwear,Average,2,4.086,49,Vintage,2,"S,M",2,1.0,White,Winter,Daytime,Mixed,Negative,Complaint,Elle,Multiple,U172,59,Female,2,11,17.7,247,0.0841,0,0,Low
+P0373,71.34,Nike,Tops,Average,2,3.104,51,Streetwear,5,"XS,XL,M,S",4,0.8,White,Summer,Weekday,Unknown,Negative,Other,Harper's Bazaar,Chiara Ferragni,U173,54,Female,2,10,16.6,211,0.0985,0,0,Low
+P0374,185.41,Ralph Lauren,Tops,Not Good,1,3.047,54,Athleisure,1,M,1,1.0,Black,Autumn,Daytime,Positive,Neutral,Other,None,Leandra Medine,U174,61,Female,2,17,50.0,186,0.1384,0,0,Low
+P0375,17.92,H&M,Accessories,Good,3,4.395,54,Vintage,4,"M,S,XS,XL,L",5,1.25,Green,Winter,Nighttime,Mixed,Mixed,Return,Elle,Leandra Medine,U175,50,Female,1,6,50.1,203,0.3403,0,0,Low
+P0376,66.54,Nike,Accessories,Good,3,4.402,57,Athleisure,2,"S,XL,L,XS",4,2.0,White,Winter,Daytime,Negative,Neutral,Praise,None,Leandra Medine,U176,59,Male,3,10,14.8,220,0.8018,1,4,Above Average
+P0377,38.35,Ralph Lauren,Accessories,Average,2,5.0,47,Casual,3,"XS,XXL,S",3,1.0,White,All-season,Weekday,Positive,Mixed,Other,Glamour,Leandra Medine,U177,46,Male,3,11,53.1,195,0.9245,1,5,Above Average
+P0378,190.92,Zara,Tops,Very Bad,0,5.0,48,Streetwear,1,"S,XS,XL",3,3.0,Gray,Spring,Daytime,Negative,Neutral,Complaint,Marie Claire,Multiple,U178,54,Male,5,11,25.5,241,0.4499,1,2,Above Average
+P0379,17.35,Ted Baker,Bottoms,Good,3,4.417,46,Casual,1,"M,XXL,XL,L",4,4.0,Blue,Spring,Weekend,Positive,Negative,Other,Vogue,None,U179,36,Male,4,11,61.2,175,0.9636,1,3,Above Average
+P0380,16.92,Nike,Outerwear,Very Bad,0,1.78,55,Streetwear,5,"XXL,S",2,0.4,Gray,All-season,Nighttime,Positive,Neutral,Complaint,Vogue,Leandra Medine,U180,37,Female,2,8,20.6,220,0.0438,0,0,Low
+P0381,20.5,Nike,Bottoms,Good,3,5.0,37,Athleisure,1,"L,XS,S,XXL,XL,M",6,6.0,Blue,Autumn,Nighttime,Mixed,Positive,Other,Harper's Bazaar,Leandra Medine,U181,49,Female,1,9,53.8,170,0.467,0,0,Average
+P0382,6.05,H&M,Bottoms,Very Good,4,4.418,62,Formal,2,"XS,XL",2,1.0,Beige,Summer,Nighttime,Mixed,Neutral,Other,Glamour,Chiara Ferragni,U182,61,Male,3,12,87.7,194,0.9936,1,3,Above Average
+P0383,21.75,Jigsaw,Tops,Average,2,2.734,55,Vintage,5,"S,XXL,XL,M",4,0.8,Gray,Summer,Daytime,Positive,Positive,Return,Glamour,Gigi Hadid,U183,33,Male,5,15,235.2,199,0.9776,1,2,Above Average
+P0384,18.04,Zara,Bottoms,Not Good,1,4.229,55,Athleisure,1,"M,L,S,XL",4,4.0,Beige,Autumn,Daytime,Unknown,Neutral,Praise,Glamour,Multiple,U184,22,Female,6,11,145.2,205,0.9953,1,2,Above Average
+P0385,37.35,H&M,Footwear,Good,3,2.463,47,Streetwear,3,XL,1,0.3333333333333333,White,All-season,Daytime,Mixed,Neutral,Other,Vogue,Leandra Medine,U185,63,Male,3,7,42.0,194,0.0836,0,0,Low
+P0386,43.53,Ralph Lauren,Accessories,Good,3,4.119,41,Streetwear,6,"S,L,M,XS",4,0.6666666666666666,Black,Winter,Nighttime,Positive,Neutral,Other,Elle,None,U186,29,Male,5,12,40.2,215,0.8776,1,3,Above Average
+P0387,148.55,Ralph Lauren,Footwear,Average,2,2.184,44,Streetwear,2,"XS,XXL,L",3,1.5,Blue,Spring,Daytime,Positive,Negative,Other,Vogue,None,U187,62,Female,7,7,34.5,200,0.0574,0,0,Low
+P0388,70.83,Ralph Lauren,Outerwear,Very Good,4,2.692,48,Streetwear,3,"XXL,XL,XS,L",4,1.3333333333333333,White,Winter,Nighttime,Negative,Neutral,Other,Vogue,None,U188,38,Male,1,14,1.7,219,0.0614,0,0,Low
+P0389,20.87,Adidas,Accessories,Bad,1,4.21,40,Vintage,3,S,1,0.3333333333333333,Green,Spring,Daytime,Mixed,Positive,Complaint,Vogue,Chiara Ferragni,U189,31,Female,3,9,10.9,202,0.5262,0,0,Average
+P0390,16.14,Ralph Lauren,Bottoms,Average,2,4.573,61,Casual,5,"L,XS,M,XXL,XL,S",6,1.2,Blue,Winter,Nighttime,Positive,Negative,Other,Elle,None,U190,54,Male,5,11,3.7,166,0.9984,1,2,Above Average
+P0391,49.08,Jigsaw,Outerwear,Good,3,3.825,43,Formal,4,"S,M,XS,L,XXL,XL",6,1.5,White,All-season,Weekend,Positive,Mixed,Complaint,Marie Claire,Chiara Ferragni,U191,39,Female,3,9,71.5,207,0.2775,0,0,Low
+P0392,11.52,Zara,Accessories,Good,3,3.214,62,Vintage,5,"XXL,XL",2,0.4,Beige,All-season,Daytime,Mixed,Neutral,Other,Harper's Bazaar,Multiple,U192,47,Female,2,6,32.0,205,0.3985,0,0,Average
+P0393,143.33,Uniqlo,Bottoms,Not Good,1,1.385,57,Streetwear,2,"L,M,XS,S,XXL,XL",6,3.0,Gray,Autumn,Nighttime,Positive,Positive,Praise,Marie Claire,None,U193,40,Male,7,7,4.0,218,0.0912,1,3,Above Average
+P0394,85.08,Ted Baker,Footwear,Good,3,3.291,42,Vintage,2,"XXL,M,L",3,1.5,Red,Winter,Weekend,Negative,Neutral,Other,Marie Claire,Gigi Hadid,U194,22,Male,2,8,70.4,159,0.0508,0,0,Low
+P0395,22.75,Jigsaw,Accessories,Average,2,4.033,39,Athleisure,5,"XL,L,XS",3,0.6,Blue,Winter,Weekend,Unknown,Negative,Other,Vogue,Leandra Medine,U195,46,Male,5,4,62.0,212,0.3933,0,0,Average
+P0396,8.41,Jigsaw,Bottoms,Average,2,3.183,57,Streetwear,4,"XXL,M,XS",3,0.75,Red,Autumn,Weekday,Positive,Negative,Other,Marie Claire,Multiple,U196,47,Male,3,9,76.4,204,0.7561,1,1,Above Average
+P0397,97.82,Adidas,Footwear,Bad,1,3.477,38,Formal,5,"XXL,XL,M",3,0.6,Blue,Autumn,Daytime,Negative,Negative,Complaint,Vogue,Gigi Hadid,U197,35,Male,3,13,55.0,186,0.2054,1,2,Above Average
+P0398,30.22,Uniqlo,Outerwear,Good,3,3.314,48,Streetwear,2,"XXL,XL,XS",3,1.5,Blue,All-season,Nighttime,Unknown,Positive,Other,Vogue,Multiple,U198,63,Female,4,7,10.6,190,0.523,1,4,Above Average
+P0399,89.14,Uniqlo,Outerwear,Not Good,1,3.178,45,Formal,4,XL,1,0.25,Gray,All-season,Weekday,Unknown,Negative,Other,Harper's Bazaar,None,U199,18,Female,3,15,3.8,212,0.3586,0,0,Average
+P0400,9.25,Ted Baker,Outerwear,Average,2,3.576,35,Formal,2,M,1,0.5,Beige,Winter,Daytime,Unknown,Neutral,Complaint,Glamour,Multiple,U000,56,Female,4,10,101.9,205,0.5607,1,2,Above Average
+P0401,20.5,Ted Baker,Outerwear,Not Good,1,3.227,52,Casual,4,"M,XXL,XS,XL,S",5,1.25,Brown,All-season,Weekend,Negative,Neutral,Complaint,Vogue,Multiple,U001,34,Male,6,9,14.6,194,0.9605,1,5,Above Average
+P0402,33.25,Uniqlo,Tops,Good,3,4.943,50,Casual,4,"S,XS,L,XL,M,XXL",6,1.5,Brown,All-season,Daytime,Mixed,Positive,Complaint,Marie Claire,Multiple,U002,20,Female,1,8,46.9,195,0.526,1,5,Above Average
+P0403,34.38,Ralph Lauren,Accessories,Average,2,1.294,49,Vintage,5,"S,M,L,XXL",4,0.8,Red,Winter,Nighttime,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U003,59,Male,3,12,39.8,211,0.087,0,0,Low
+P0404,23.1,Jigsaw,Accessories,Good,3,2.954,55,Vintage,5,"S,XS,XL,XXL,M,L",6,1.2,Black,Autumn,Weekend,Mixed,Negative,Other,None,Gigi Hadid,U004,24,Female,1,14,152.3,207,0.4753,1,1,Average
+P0405,54.5,H&M,Tops,Not Good,1,2.63,47,Formal,5,XS,1,0.2,White,Winter,Weekday,Negative,Negative,Return,None,None,U005,44,Female,2,9,48.2,193,0.0536,0,0,Low
+P0406,14.1,Ted Baker,Bottoms,Average,2,3.719,37,Streetwear,4,"L,XL,XS,XXL",4,1.0,Black,Summer,Daytime,Positive,Mixed,Other,None,Leandra Medine,U006,45,Female,5,11,52.1,205,0.834,0,0,Above Average
+P0407,29.55,Adidas,Bottoms,Average,2,3.577,49,Athleisure,4,"XL,XXL,S,L,M",5,1.25,Black,Winter,Daytime,Positive,Positive,Other,Marie Claire,None,U007,61,Female,6,9,23.1,224,0.9093,1,4,Above Average
+P0408,36.46,Adidas,Outerwear,Good,3,5.0,49,Athleisure,2,"M,XL,L,XXL",4,2.0,Brown,Summer,Weekday,Positive,Mixed,Other,Glamour,None,U008,48,Male,3,8,191.2,208,0.8398,1,4,Above Average
+P0409,49.98,Ted Baker,Footwear,Very Good,4,5.0,52,Streetwear,3,"XL,XS,L,M",4,1.3333333333333333,White,Winter,Daytime,Negative,Negative,Praise,Elle,Chiara Ferragni,U009,32,Male,1,7,56.9,177,0.5138,0,0,Average
+P0410,58.52,Uniqlo,Bottoms,Very Bad,0,2.727,48,Streetwear,5,"S,M",2,0.4,Brown,Summer,Daytime,Negative,Neutral,Other,Glamour,Chiara Ferragni,U010,25,Female,7,8,0.3,192,0.8221,1,2,Above Average
+P0411,13.47,Zara,Footwear,Average,2,3.501,53,Casual,6,"XS,M,XL,S,L",5,0.8333333333333334,Gray,Summer,Daytime,Mixed,Mixed,Return,Harper's Bazaar,Multiple,U011,23,Male,4,9,48.7,234,0.7808,1,3,Above Average
+P0412,9.71,H&M,Accessories,Bad,1,3.696,41,Athleisure,2,"L,S,XL",3,1.5,Gray,Winter,Weekend,Positive,Negative,Other,Glamour,None,U012,45,Male,4,8,27.1,220,0.4973,1,2,Above Average
+P0413,92.03,H&M,Footwear,Average,2,2.702,44,Formal,2,"XS,XXL,L,M,XL,S",6,3.0,Brown,All-season,Weekend,Negative,Neutral,Return,None,Gigi Hadid,U013,21,Female,0,10,2.0,215,0.0025,0,0,Low
+P0414,43.2,Ted Baker,Accessories,Not Good,1,4.128,55,Vintage,1,M,1,1.0,Beige,Spring,Nighttime,Positive,Mixed,Return,Glamour,Chiara Ferragni,U014,47,Female,2,11,33.9,199,0.7634,1,4,Above Average
+P0415,18.2,Ralph Lauren,Tops,Average,2,3.26,50,Casual,5,"XXL,L,XS",3,0.6,Brown,All-season,Daytime,Mixed,Negative,Other,Harper's Bazaar,Chiara Ferragni,U015,60,Male,3,12,89.1,190,0.8048,0,0,Above Average
+P0416,114.54,Zara,Tops,Average,2,2.432,59,Athleisure,2,XXL,1,0.5,Green,Summer,Nighttime,Mixed,Negative,Other,Harper's Bazaar,Gigi Hadid,U016,34,Male,2,14,42.0,202,0.1863,0,0,Low
+P0417,36.33,H&M,Outerwear,Average,2,3.22,56,Streetwear,1,"M,XS,XXL,XL,L",5,5.0,Black,Winter,Weekend,Unknown,Mixed,Complaint,None,Chiara Ferragni,U017,51,Male,3,9,61.2,216,0.4734,1,3,Above Average
+P0418,85.07,Ted Baker,Bottoms,Average,2,2.502,52,Athleisure,6,L,1,0.16666666666666666,Beige,Winter,Daytime,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U018,23,Female,0,5,61.3,211,0.0012,0,0,Low
+P0419,34.95,Adidas,Outerwear,Good,3,4.537,50,Formal,6,"S,XXL",2,0.3333333333333333,Beige,Winter,Nighttime,Mixed,Negative,Complaint,Vogue,Leandra Medine,U019,53,Female,3,16,66.7,203,0.9785,1,1,Above Average
+P0420,172.19,H&M,Accessories,Average,2,5.0,48,Casual,5,"L,M,S,XS,XL",5,1.0,Black,Winter,Daytime,Negative,Negative,Return,Elle,Gigi Hadid,U020,52,Female,3,8,29.4,217,0.0936,0,0,Low
+P0421,134.86,Nike,Outerwear,Bad,1,3.745,49,Streetwear,4,XS,1,0.25,Beige,Spring,Daytime,Mixed,Neutral,Other,Elle,Leandra Medine,U021,56,Female,5,10,27.7,169,0.6306,1,3,Above Average
+P0422,27.14,Zara,Footwear,Good,3,3.611,44,Formal,1,"L,S",2,2.0,Black,Autumn,Weekday,Positive,Positive,Other,None,Multiple,U022,56,Male,2,10,0.3,186,0.3544,1,1,Average
+P0423,72.04,Zara,Accessories,Not Good,1,3.652,52,Vintage,4,"XXL,M,XL,XS,S,L",6,1.5,Green,Summer,Nighttime,Mixed,Negative,Other,Elle,Multiple,U023,33,Male,0,9,10.0,195,0.0507,0,0,Low
+P0424,55.5,Nike,Tops,Average,2,4.682,44,Casual,6,"XL,M,XXL",3,0.5,Blue,Spring,Weekend,Unknown,Positive,Return,Glamour,Chiara Ferragni,U024,19,Female,1,12,180.7,201,0.3919,0,0,Average
+P0425,98.98,Jigsaw,Bottoms,Average,2,4.661,58,Formal,6,"M,XXL,XS,XL",4,0.6666666666666666,Beige,All-season,Nighttime,Mixed,Negative,Other,Harper's Bazaar,Gigi Hadid,U025,25,Female,3,12,110.9,194,0.9133,1,1,Above Average
+P0426,15.3,Adidas,Accessories,Average,2,3.384,45,Formal,3,M,1,0.3333333333333333,Red,Autumn,Nighttime,Negative,Mixed,Praise,Harper's Bazaar,Chiara Ferragni,U026,32,Male,2,11,19.3,214,0.3039,0,0,Low
+P0427,57.33,Nike,Accessories,Bad,1,3.753,54,Streetwear,3,"XL,M,XS,L,XXL,S",6,2.0,Red,Autumn,Nighttime,Unknown,Neutral,Praise,None,Gigi Hadid,U027,44,Female,5,5,30.8,193,0.6718,0,0,Average
+P0428,77.23,Uniqlo,Footwear,Average,2,4.153,50,Vintage,3,"S,XXL,XL,L",4,1.3333333333333333,Green,Winter,Weekday,Negative,Positive,Other,Harper's Bazaar,Chiara Ferragni,U028,33,Male,3,17,168.7,176,0.9594,1,2,Above Average
+P0429,8.11,Uniqlo,Bottoms,Very Good,4,2.362,53,Formal,3,"XS,M,XL,L,S",5,1.6666666666666667,Black,Spring,Daytime,Negative,Neutral,Other,Vogue,Multiple,U029,18,Male,3,5,17.3,191,0.1417,0,0,Low
+P0430,12.85,Ted Baker,Tops,Average,2,4.713,50,Casual,2,"XS,S,L,XL",4,2.0,Red,All-season,Weekend,Negative,Neutral,Other,Harper's Bazaar,Multiple,U030,27,Female,5,7,45.6,205,0.9631,1,5,Above Average
+P0431,6.48,Zara,Accessories,Average,2,5.0,62,Formal,3,L,1,0.3333333333333333,Green,Winter,Weekday,Unknown,Mixed,Praise,Harper's Bazaar,Chiara Ferragni,U031,24,Male,2,18,1.3,185,0.999,1,1,Above Average
+P0432,26.69,Jigsaw,Accessories,Average,2,4.665,49,Athleisure,2,"S,XS,M,XXL,XL,L",6,3.0,Brown,Winter,Weekend,Unknown,Neutral,Other,Glamour,Gigi Hadid,U032,27,Female,2,11,58.0,203,0.822,1,2,Above Average
+P0433,58.79,Jigsaw,Footwear,Not Good,1,2.254,52,Casual,2,"S,XXL,XL,M,L,XS",6,3.0,White,Summer,Weekday,Unknown,Positive,Other,Marie Claire,None,U033,29,Male,2,13,159.6,182,0.2467,1,1,Average
+P0434,110.15,H&M,Outerwear,Average,2,1.53,43,Casual,5,"M,L,XL",3,0.6,Red,Autumn,Daytime,Negative,Negative,Return,Elle,Gigi Hadid,U034,34,Female,2,13,129.6,198,0.0057,0,0,Low
+P0435,35.14,H&M,Tops,Good,3,4.209,51,Formal,2,"XL,L,XXL,M",4,2.0,Gray,All-season,Weekend,Mixed,Negative,Other,Glamour,Chiara Ferragni,U035,62,Female,3,5,41.8,193,0.456,1,4,Above Average
+P0436,121.86,Nike,Bottoms,Bad,1,2.74,51,Streetwear,2,"S,L,XL,XXL,M,XS",6,3.0,White,Autumn,Nighttime,Positive,Neutral,Other,Glamour,Gigi Hadid,U036,29,Female,2,13,62.9,193,0.1009,0,0,Low
+P0437,10.98,Jigsaw,Accessories,Not Good,1,3.787,47,Casual,3,"S,L,M,XS,XXL,XL",6,2.0,Gray,Spring,Weekday,Mixed,Negative,Other,Glamour,Leandra Medine,U037,32,Male,5,12,50.6,195,0.9731,1,4,Above Average
+P0438,8.48,Nike,Accessories,Not Good,1,5.0,53,Athleisure,2,L,1,0.5,Black,Summer,Weekend,Unknown,Neutral,Return,Elle,Gigi Hadid,U038,63,Male,4,9,4.2,209,0.9769,1,3,Above Average
+P0439,31.68,Adidas,Tops,Average,2,2.843,56,Streetwear,4,"M,S,XL",3,0.75,Red,Winter,Daytime,Negative,Negative,Other,None,Multiple,U039,49,Female,1,11,10.4,193,0.2499,0,0,Low
+P0440,45.03,Nike,Outerwear,Very Good,4,3.122,42,Streetwear,3,"L,S,XXL,XL",4,1.3333333333333333,Green,Summer,Weekend,Mixed,Neutral,Other,Glamour,Multiple,U040,49,Male,3,17,199.2,193,0.7459,0,0,Above Average
+P0441,32.26,H&M,Accessories,Bad,1,3.777,63,Streetwear,1,"XS,XL,M",3,3.0,Blue,Winter,Weekday,Mixed,Neutral,Complaint,Marie Claire,Leandra Medine,U041,43,Female,3,10,17.7,196,0.9281,1,2,Above Average
+P0442,6.33,Zara,Tops,Average,2,2.202,48,Casual,3,M,1,0.3333333333333333,Red,Summer,Daytime,Positive,Mixed,Other,None,Gigi Hadid,U042,31,Female,3,8,29.1,169,0.2985,0,0,Low
+P0443,30.84,Nike,Footwear,Not Good,1,2.742,53,Streetwear,2,"XL,M,S,XS",4,2.0,Red,Winter,Nighttime,Mixed,Neutral,Return,Harper's Bazaar,None,U043,43,Male,1,8,42.7,217,0.054,0,0,Low
+P0444,11.66,Ralph Lauren,Outerwear,Very Good,4,3.525,52,Formal,4,"XXL,XS",2,0.5,Red,Autumn,Weekday,Negative,Neutral,Other,Marie Claire,Gigi Hadid,U044,22,Female,3,9,232.2,184,0.7661,1,3,Above Average
+P0445,56.58,Zara,Bottoms,Bad,1,3.2,70,Streetwear,3,"XXL,XS,XL,S,L,M",6,2.0,Red,Autumn,Weekday,Mixed,Mixed,Other,None,Multiple,U045,55,Female,2,6,70.3,196,0.4205,1,3,Above Average
+P0446,44.4,Jigsaw,Accessories,Average,2,4.108,53,Athleisure,4,S,1,0.25,Gray,Autumn,Daytime,Positive,Negative,Other,Harper's Bazaar,Multiple,U046,63,Female,6,10,59.6,232,0.9674,1,3,Above Average
+P0447,15.61,Jigsaw,Tops,Good,3,5.0,55,Vintage,1,"S,XS",2,2.0,Green,Autumn,Weekday,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U047,21,Male,4,12,44.6,209,0.9928,1,1,Above Average
+P0448,21.95,Nike,Footwear,Good,3,3.599,54,Athleisure,6,L,1,0.16666666666666666,Green,Summer,Weekend,Positive,Negative,Other,Glamour,Multiple,U048,45,Male,3,10,72.4,192,0.8388,1,2,Above Average
+P0449,14.19,Zara,Bottoms,Average,2,2.658,60,Casual,1,"XL,XS,L,XXL,S,M",6,6.0,Gray,Winter,Nighttime,Unknown,Mixed,Other,Glamour,Chiara Ferragni,U049,18,Male,1,9,65.4,221,0.2091,1,3,Above Average
+P0450,31.5,H&M,Tops,Average,2,4.918,46,Streetwear,6,"XS,XL",2,0.3333333333333333,Blue,Autumn,Weekend,Mixed,Negative,Other,Elle,Multiple,U050,30,Male,5,12,139.9,199,0.9885,1,4,Above Average
+P0451,71.1,H&M,Tops,Average,2,1.911,55,Streetwear,5,"XL,L,S,XS,XXL,M",6,1.2,Green,Summer,Daytime,Unknown,Neutral,Other,Vogue,Multiple,U051,60,Male,5,10,46.8,189,0.4756,0,0,Average
+P0452,15.05,Uniqlo,Bottoms,Not Good,1,2.111,43,Formal,6,XL,1,0.16666666666666666,Green,Winter,Weekday,Positive,Negative,Other,Marie Claire,None,U052,20,Other,6,11,32.8,217,0.6642,1,2,Above Average
+P0453,49.56,Jigsaw,Footwear,Not Good,1,2.905,45,Streetwear,5,"XXL,M,L,XL,S",5,1.0,Black,Summer,Nighttime,Positive,Negative,Other,Elle,Chiara Ferragni,U053,42,Male,5,12,98.8,195,0.7605,1,1,Above Average
+P0454,21.67,Ted Baker,Footwear,Average,2,3.217,44,Athleisure,3,"L,M,XS,S,XXL,XL",6,2.0,Beige,Autumn,Daytime,Negative,Negative,Other,Elle,Chiara Ferragni,U054,59,Male,5,10,96.5,182,0.8376,1,4,Above Average
+P0455,17.56,Uniqlo,Outerwear,Not Good,1,2.881,47,Casual,5,L,1,0.2,Black,Spring,Weekend,Negative,Positive,Return,Marie Claire,Multiple,U055,33,Male,2,8,11.2,182,0.1541,0,0,Low
+P0456,30.4,H&M,Accessories,Not Good,1,3.468,58,Vintage,4,"S,XL,XXL,L,XS,M",6,1.5,Beige,Summer,Weekday,Mixed,Negative,Other,None,Chiara Ferragni,U056,38,Male,4,7,16.2,168,0.861,1,1,Above Average
+P0457,14.47,Zara,Bottoms,Average,2,3.775,42,Streetwear,5,"XS,L",2,0.4,White,Autumn,Weekday,Positive,Positive,Other,Marie Claire,Multiple,U057,30,Male,4,14,191.1,214,0.9124,1,2,Above Average
+P0458,21.27,Adidas,Bottoms,Very Good,4,4.569,52,Vintage,4,XS,1,0.25,Blue,All-season,Daytime,Positive,Negative,Complaint,Harper's Bazaar,Multiple,U058,61,Female,2,10,35.2,201,0.8468,1,1,Above Average
+P0459,12.7,H&M,Bottoms,Average,2,3.591,53,Streetwear,6,XS,1,0.16666666666666666,Beige,Winter,Weekend,Negative,Mixed,Other,Vogue,Gigi Hadid,U059,53,Male,3,13,44.0,189,0.944,1,2,Above Average
+P0460,159.46,Zara,Footwear,Bad,1,2.938,47,Casual,6,"S,L,XL,XXL",4,0.6666666666666666,Black,Autumn,Weekday,Positive,Positive,Other,None,Chiara Ferragni,U060,25,Male,5,6,22.3,191,0.0328,0,0,Low
+P0461,34.06,Uniqlo,Accessories,Bad,1,4.515,57,Athleisure,6,"L,XXL,XS,S,XL",5,0.8333333333333334,Blue,All-season,Weekend,Positive,Neutral,Other,Glamour,Leandra Medine,U061,61,Male,0,12,39.4,182,0.742,1,2,Above Average
+P0462,18.92,Jigsaw,Outerwear,Very Good,4,2.682,65,Casual,5,"M,XL",2,0.4,Blue,Summer,Nighttime,Negative,Neutral,Praise,Vogue,Chiara Ferragni,U062,36,Female,3,11,81.6,228,0.782,1,1,Above Average
+P0463,39.3,H&M,Tops,Not Good,1,1.867,56,Vintage,6,"XL,XXL",2,0.3333333333333333,Red,Summer,Weekday,Positive,Negative,Other,Vogue,Chiara Ferragni,U063,64,Male,1,11,39.5,194,0.0638,1,3,Above Average
+P0464,30.27,Nike,Tops,Bad,1,4.706,43,Streetwear,5,"XS,L,S,XL,XXL",5,1.0,Brown,All-season,Nighttime,Positive,Neutral,Complaint,Glamour,None,U064,33,Male,3,12,22.7,195,0.9002,1,3,Above Average
+P0465,27.75,Zara,Bottoms,Average,2,4.642,58,Vintage,5,"XXL,L",2,0.4,Brown,All-season,Weekday,Positive,Negative,Complaint,Vogue,Leandra Medine,U065,29,Female,1,15,6.1,223,0.9378,1,2,Above Average
+P0466,54.13,Jigsaw,Accessories,Average,2,2.708,66,Athleisure,2,"S,L,M",3,1.5,Brown,Winter,Daytime,Unknown,Mixed,Other,None,Leandra Medine,U066,37,Male,2,9,158.1,178,0.4768,1,1,Average
+P0467,60.7,Adidas,Footwear,Average,2,3.101,41,Casual,2,"M,L,S,XXL",4,2.0,Blue,Summer,Weekday,Mixed,Negative,Return,None,None,U067,35,Female,4,8,123.2,200,0.1353,0,0,Low
+P0468,21.66,Adidas,Accessories,Not Good,1,2.583,52,Vintage,5,"XL,L,M,XXL,S",5,1.0,Red,All-season,Weekday,Unknown,Negative,Other,None,None,U068,29,Female,3,3,94.0,199,0.0568,0,0,Low
+P0469,20.89,Ted Baker,Accessories,Very Bad,0,3.827,33,Vintage,4,M,1,0.25,White,Spring,Weekend,Positive,Neutral,Other,Elle,Chiara Ferragni,U069,42,Male,3,10,71.1,198,0.2868,1,7,Above Average
+P0470,26.57,Zara,Footwear,Very Good,4,5.0,63,Athleisure,3,"XS,XXL,M,S,XL,L",6,2.0,White,Spring,Weekend,Negative,Mixed,Other,Elle,Gigi Hadid,U070,28,Female,2,7,43.5,195,0.9253,1,2,Above Average
+P0471,5.25,Uniqlo,Bottoms,Not Good,1,4.203,57,Streetwear,1,"XL,S,XS",3,3.0,Brown,All-season,Nighttime,Positive,Neutral,Return,None,None,U071,39,Female,2,11,136.6,198,0.925,1,2,Above Average
+P0472,9.85,Ted Baker,Accessories,Average,2,4.536,51,Vintage,2,"XS,L,XXL,XL,M,S",6,3.0,White,Winter,Nighttime,Mixed,Neutral,Other,Glamour,Leandra Medine,U072,63,Male,4,10,94.1,198,0.9681,1,2,Above Average
+P0473,98.84,Ted Baker,Tops,Good,3,4.32,50,Athleisure,5,"M,L,XS",3,0.6,Red,Summer,Nighttime,Negative,Neutral,Other,Glamour,Leandra Medine,U073,51,Female,1,10,101.6,213,0.0946,0,0,Low
+P0474,123.47,Ralph Lauren,Footwear,Average,2,3.5,54,Streetwear,1,"XL,M,XXL,XS,L,S",6,6.0,Brown,Spring,Weekday,Negative,Negative,Complaint,Marie Claire,Chiara Ferragni,U074,30,Male,4,18,22.2,218,0.8543,0,0,Above Average
+P0475,27.13,H&M,Outerwear,Average,2,4.583,56,Streetwear,2,"L,XL,S,M,XXL",5,2.5,Beige,All-season,Weekday,Negative,Mixed,Return,Marie Claire,Gigi Hadid,U075,63,Male,2,8,33.0,214,0.7419,1,3,Above Average
+P0476,52.52,Zara,Bottoms,Not Good,1,4.245,41,Casual,3,"XL,S,XS,M,XXL",5,1.6666666666666667,Beige,All-season,Nighttime,Negative,Positive,Praise,None,Multiple,U076,55,Female,2,12,73.6,201,0.3802,0,0,Average
+P0477,42.48,Ted Baker,Footwear,Average,2,4.939,52,Athleisure,4,XL,1,0.25,Red,Autumn,Daytime,Positive,Negative,Other,Vogue,None,U077,29,Female,3,7,27.8,192,0.8326,1,3,Above Average
+P0478,388.82,Ralph Lauren,Outerwear,Good,3,3.04,37,Streetwear,5,"S,L,XL,XXL,M",5,1.0,Gray,All-season,Daytime,Mixed,Negative,Other,Vogue,None,U078,56,Female,2,7,40.9,206,0.0,0,0,Low
+P0479,81.1,Uniqlo,Outerwear,Very Good,4,1.762,44,Casual,3,"XXL,XS,XL,S,M,L",6,2.0,White,Winter,Weekday,Mixed,Neutral,Other,Glamour,Chiara Ferragni,U079,53,Male,4,7,62.4,205,0.014,0,0,Low
+P0480,29.89,Jigsaw,Accessories,Bad,1,4.545,50,Formal,2,"XS,S,XL",3,1.5,Brown,Spring,Daytime,Negative,Negative,Complaint,Vogue,Gigi Hadid,U080,45,Female,0,8,34.5,166,0.3598,0,0,Average
+P0481,15.42,Nike,Accessories,Not Good,1,3.85,56,Athleisure,5,"XXL,XL",2,0.4,Beige,Autumn,Daytime,Positive,Positive,Other,Harper's Bazaar,Leandra Medine,U081,44,Female,1,7,94.5,186,0.3753,0,0,Average
+P0482,9.16,Nike,Accessories,Very Good,4,3.204,51,Formal,1,"M,XXL,L",3,3.0,Red,Spring,Nighttime,Unknown,Positive,Praise,Elle,Leandra Medine,U082,56,Male,5,8,7.4,201,0.83,0,0,Above Average
+P0483,38.97,Zara,Footwear,Good,3,3.26,38,Streetwear,6,M,1,0.16666666666666666,Green,Spring,Daytime,Mixed,Mixed,Other,Vogue,Multiple,U083,30,Other,3,14,76.0,191,0.4652,1,4,Above Average
+P0484,18.08,Ted Baker,Footwear,Good,3,5.0,39,Athleisure,4,"M,XL,XXL,XS,L,S",6,1.5,Beige,Winter,Daytime,Negative,Neutral,Complaint,Vogue,Leandra Medine,U084,60,Male,3,12,9.4,222,0.8585,1,3,Above Average
+P0485,10.61,Nike,Bottoms,Not Good,1,2.858,45,Casual,2,"XS,M,S,XL",4,2.0,Green,All-season,Weekday,Positive,Neutral,Complaint,Marie Claire,None,U085,57,Male,1,7,166.7,209,0.0257,0,0,Low
+P0486,19.74,H&M,Accessories,Average,2,2.647,41,Streetwear,4,M,1,0.25,Red,Winter,Weekday,Mixed,Negative,Complaint,Harper's Bazaar,Multiple,U086,44,Male,1,11,22.6,212,0.0349,1,3,Above Average
+P0487,13.94,Nike,Outerwear,Good,3,3.585,39,Athleisure,5,"XXL,M,XS,L,S",5,1.0,Red,All-season,Weekday,Negative,Mixed,Other,Vogue,Gigi Hadid,U087,48,Male,4,13,95.2,209,0.8087,0,0,Above Average
+P0488,127.7,Nike,Tops,Average,2,4.68,47,Athleisure,6,"XS,S,XL,XXL,L,M",6,1.0,Black,Autumn,Daytime,Mixed,Negative,Other,Elle,Multiple,U088,19,Female,4,10,44.2,227,0.4164,1,2,Above Average
+P0489,67.04,Nike,Bottoms,Average,2,5.0,44,Formal,3,"XXL,S,XL,XS,M,L",6,2.0,Beige,Winter,Nighttime,Unknown,Neutral,Other,Vogue,Gigi Hadid,U089,35,Male,6,9,5.7,214,0.9548,1,1,Above Average
+P0490,32.9,Adidas,Footwear,Very Bad,0,4.157,44,Streetwear,4,XXL,1,0.25,Black,Winter,Weekend,Negative,Neutral,Other,Glamour,Leandra Medine,U090,43,Female,1,12,52.4,202,0.3804,0,0,Average
+P0491,108.2,Ralph Lauren,Bottoms,Average,2,2.23,59,Casual,1,"XS,M,XL,S,XXL,L",6,6.0,Blue,Summer,Weekday,Mixed,Negative,Other,Harper's Bazaar,Chiara Ferragni,U091,59,Male,2,14,145.9,229,0.082,0,0,Low
+P0492,35.23,Ted Baker,Bottoms,Not Good,1,5.0,59,Casual,2,"M,L,XL,XS,XXL",5,2.5,Beige,Winter,Weekday,Negative,Positive,Return,Vogue,Multiple,U092,48,Male,8,8,10.3,207,0.9994,1,1,Above Average
+P0493,16.63,H&M,Bottoms,Average,2,3.481,41,Streetwear,1,"XL,L,XS,M,XXL",5,5.0,Brown,Summer,Weekday,Negative,Neutral,Other,Harper's Bazaar,Multiple,U093,55,Female,2,18,23.3,204,0.7963,0,0,Above Average
+P0494,112.0,Ted Baker,Bottoms,Very Good,4,2.662,42,Streetwear,4,"S,XS,L,M,XL,XXL",6,1.5,Blue,All-season,Nighttime,Negative,Neutral,Praise,Vogue,None,U094,39,Male,4,8,34.7,176,0.0416,0,0,Low
+P0495,50.96,Adidas,Tops,Average,2,2.421,56,Vintage,6,"L,S,M",3,0.5,Blue,All-season,Weekend,Positive,Negative,Other,Elle,None,U095,53,Female,5,10,19.3,196,0.747,1,2,Above Average
+P0496,14.44,Zara,Accessories,Good,3,4.336,50,Formal,3,"M,XXL,S,XL",4,1.3333333333333333,White,All-season,Weekend,Mixed,Neutral,Other,Elle,Gigi Hadid,U096,36,Female,3,7,172.7,199,0.7521,1,2,Above Average
+P0497,28.44,Zara,Outerwear,Not Good,1,3.739,64,Streetwear,3,"XL,XS,M",3,1.0,Green,Summer,Weekday,Negative,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U097,31,Female,4,8,28.4,205,0.9475,1,2,Above Average
+P0498,16.44,Zara,Bottoms,Average,2,3.845,66,Streetwear,1,"M,XXL",2,2.0,White,All-season,Daytime,Negative,Positive,Complaint,None,None,U098,31,Female,2,11,64.4,202,0.9368,1,1,Above Average
+P0499,10.95,Uniqlo,Bottoms,Very Good,4,4.787,48,Vintage,5,"XXL,M,XS,L,S",5,1.0,Brown,Spring,Weekday,Positive,Positive,Other,Marie Claire,None,U099,46,Female,1,7,15.2,194,0.477,1,3,Above Average
+P0500,69.47,Nike,Bottoms,Bad,1,2.698,50,Vintage,5,"S,XL,XXL,L,XS,M",6,1.2,Red,Winter,Weekday,Positive,Neutral,Complaint,Marie Claire,Leandra Medine,U100,34,Other,2,13,14.9,173,0.2697,0,0,Low
+P0501,152.56,Uniqlo,Accessories,Very Bad,0,4.866,50,Athleisure,6,M,1,0.16666666666666666,Black,Summer,Daytime,Mixed,Neutral,Other,Glamour,Leandra Medine,U101,54,Male,1,12,11.6,178,0.2263,0,0,Low
+P0502,10.82,Ralph Lauren,Footwear,Average,2,2.981,58,Casual,3,"M,XXL",2,0.6666666666666666,Brown,All-season,Daytime,Positive,Neutral,Praise,None,None,U102,26,Female,3,12,34.2,213,0.8504,0,0,Above Average
+P0503,51.95,Zara,Footwear,Bad,1,5.0,46,Formal,1,"XL,L,XXL",3,3.0,Red,Spring,Weekday,Negative,Neutral,Other,Marie Claire,Gigi Hadid,U103,18,Male,0,8,45.7,215,0.118,0,0,Low
+P0504,19.68,Adidas,Tops,Good,3,4.099,51,Athleisure,1,"XL,L",2,2.0,Brown,Winter,Nighttime,Negative,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U104,21,Male,6,27,0.6,210,1.0,1,2,Above Average
+P0505,22.43,H&M,Footwear,Very Good,4,2.58,57,Streetwear,1,"XS,S,M,XXL",4,4.0,Red,Winter,Nighttime,Mixed,Neutral,Return,Marie Claire,None,U105,24,Male,3,14,107.4,191,0.858,1,1,Above Average
+P0506,20.62,Ted Baker,Bottoms,Average,2,1.475,46,Vintage,4,"XS,M",2,0.5,Beige,All-season,Daytime,Negative,Neutral,Complaint,Glamour,Gigi Hadid,U106,28,Female,2,10,43.1,186,0.0408,0,0,Low
+P0507,16.59,Nike,Bottoms,Not Good,1,4.309,46,Casual,6,"XXL,M",2,0.3333333333333333,Black,Spring,Weekday,Mixed,Positive,Other,Vogue,Gigi Hadid,U107,31,Female,5,13,10.3,218,0.983,1,1,Above Average
+P0508,34.43,Jigsaw,Bottoms,Average,2,3.126,49,Athleisure,5,"XL,L,S,XXL,XS",5,1.0,Red,Summer,Nighttime,Negative,Positive,Complaint,Marie Claire,None,U108,59,Male,6,7,4.2,194,0.8363,1,3,Above Average
+P0509,17.03,H&M,Tops,Good,3,3.344,51,Casual,5,"S,L,XL,M,XXL,XS",6,1.2,Blue,All-season,Weekday,Positive,Neutral,Other,Harper's Bazaar,Gigi Hadid,U109,36,Male,2,11,3.9,203,0.5717,1,3,Above Average
+P0510,41.11,Nike,Bottoms,Very Bad,0,4.266,47,Vintage,4,"XS,S,XL,XXL",4,1.0,Brown,Winter,Weekday,Mixed,Mixed,Return,Harper's Bazaar,Multiple,U110,57,Female,2,7,17.9,219,0.2199,0,0,Low
+P0511,31.81,Uniqlo,Footwear,Average,2,4.51,70,Athleisure,2,"S,L,M,XL",4,2.0,Black,Winter,Weekday,Negative,Neutral,Other,Glamour,Gigi Hadid,U111,20,Male,4,14,41.5,221,0.9981,1,1,Above Average
+P0512,27.35,Uniqlo,Accessories,Average,2,4.724,45,Athleisure,4,"XL,M,S,L,XXL,XS",6,1.5,Red,Winter,Nighttime,Positive,Mixed,Other,Glamour,None,U112,25,Male,3,5,118.1,236,0.3131,0,0,Low
+P0513,16.02,H&M,Accessories,Average,2,2.325,49,Casual,6,"XXL,M,L,S,XL,XS",6,1.0,Blue,All-season,Weekend,Mixed,Neutral,Other,Elle,Gigi Hadid,U113,46,Female,2,6,140.0,172,0.0642,0,0,Low
+P0514,20.88,Uniqlo,Outerwear,Not Good,1,4.926,43,Vintage,1,"XS,L",2,2.0,Blue,Autumn,Weekday,Positive,Neutral,Complaint,Elle,None,U114,54,Female,3,10,107.1,224,0.7588,1,2,Above Average
+P0515,60.6,Zara,Footwear,Good,3,2.921,56,Streetwear,4,"XS,S,M,XXL,L",5,1.25,Beige,Autumn,Nighttime,Positive,Negative,Praise,Elle,Leandra Medine,U115,60,Male,4,15,23.9,206,0.8957,1,3,Above Average
+P0516,49.44,Ralph Lauren,Bottoms,Bad,1,1.244,51,Athleisure,1,"M,XXL,XL,S,L,XS",6,6.0,Green,Autumn,Weekend,Positive,Positive,Other,Vogue,None,U116,26,Male,1,22,22.0,195,0.371,0,0,Average
+P0517,15.15,Ted Baker,Accessories,Not Good,1,2.322,55,Streetwear,6,XXL,1,0.16666666666666666,Blue,Spring,Daytime,Positive,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U117,36,Female,1,9,262.7,203,0.0696,0,0,Low
+P0518,35.85,Ralph Lauren,Footwear,Good,3,3.718,59,Vintage,6,"XXL,XL",2,0.3333333333333333,White,All-season,Nighttime,Unknown,Mixed,Other,Elle,None,U118,29,Female,2,9,68.6,191,0.6529,1,1,Average
+P0519,60.41,Nike,Accessories,Good,3,2.521,59,Athleisure,3,"M,L,XXL",3,1.0,Black,Winter,Weekend,Negative,Neutral,Return,Harper's Bazaar,Chiara Ferragni,U119,44,Male,8,10,21.8,231,0.9608,1,2,Above Average
+P0520,8.71,Ted Baker,Bottoms,Very Bad,0,3.412,55,Athleisure,1,"S,XL,M,L,XS,XXL",6,6.0,Black,Spring,Nighttime,Positive,Positive,Other,Glamour,None,U120,54,Male,6,13,23.9,184,0.9963,1,2,Above Average
+P0521,51.15,Adidas,Accessories,Not Good,1,3.838,61,Streetwear,5,"M,L",2,0.4,Gray,Autumn,Weekend,Negative,Positive,Other,Vogue,None,U121,42,Male,3,12,34.2,212,0.9054,0,0,Above Average
+P0522,19.49,Ted Baker,Outerwear,Not Good,1,3.319,42,Formal,4,"L,XS,XL,M",4,1.0,Black,Summer,Weekend,Positive,Mixed,Other,Glamour,Chiara Ferragni,U122,62,Female,7,5,58.3,198,0.8242,1,2,Above Average
+P0523,52.27,Ralph Lauren,Outerwear,Not Good,1,3.006,38,Streetwear,6,"L,S,XL,XXL",4,0.6666666666666666,Red,Spring,Nighttime,Mixed,Mixed,Other,Harper's Bazaar,Chiara Ferragni,U123,55,Female,4,9,137.0,201,0.1343,0,0,Low
+P0524,17.98,H&M,Accessories,Not Good,1,2.249,47,Streetwear,1,XXL,1,1.0,Brown,Spring,Daytime,Positive,Neutral,Other,None,Chiara Ferragni,U124,34,Male,3,8,13.3,194,0.1384,0,0,Low
+P0525,7.82,Ted Baker,Footwear,Bad,1,3.522,51,Formal,2,"L,S",2,1.0,Red,All-season,Weekday,Positive,Positive,Complaint,None,Multiple,U125,61,Female,5,8,5.3,196,0.9083,1,1,Above Average
+P0526,9.01,Adidas,Footwear,Average,2,1.435,54,Vintage,3,"S,XL,XXL",3,1.0,White,Spring,Weekend,Negative,Negative,Other,Elle,None,U126,50,Female,6,9,31.2,217,0.675,1,2,Above Average
+P0527,34.41,Adidas,Footwear,Good,3,2.814,54,Vintage,2,"XL,XXL,S,XS,L,M",6,3.0,Gray,All-season,Weekday,Positive,Neutral,Praise,None,Chiara Ferragni,U127,56,Female,3,9,16.9,212,0.3308,0,0,Low
+P0528,40.76,Adidas,Accessories,Average,2,2.572,40,Athleisure,6,"XS,S,XXL,XL,L",5,0.8333333333333334,Brown,Summer,Daytime,Negative,Neutral,Complaint,Glamour,Chiara Ferragni,U128,31,Female,3,15,51.5,215,0.2591,0,0,Low
+P0529,16.06,Ralph Lauren,Footwear,Average,2,3.261,56,Casual,2,XXL,1,0.5,Beige,Winter,Weekday,Mixed,Negative,Other,None,Leandra Medine,U129,45,Male,3,5,72.1,191,0.4267,1,4,Above Average
+P0530,55.2,Ted Baker,Bottoms,Bad,1,3.287,46,Casual,2,"XXL,M",2,1.0,Blue,Winter,Weekday,Positive,Neutral,Other,Marie Claire,Multiple,U130,35,Male,3,8,22.3,212,0.1203,0,0,Low
+P0531,8.77,Jigsaw,Outerwear,Very Good,4,4.46,45,Athleisure,3,"M,L,XXL,XS,XL,S",6,2.0,Gray,Autumn,Nighttime,Negative,Negative,Return,Vogue,None,U131,50,Female,2,7,69.4,208,0.4255,1,4,Above Average
+P0532,31.41,H&M,Bottoms,Good,3,5.0,56,Casual,3,"L,M,XXL,S,XS",5,1.6666666666666667,Red,Autumn,Nighttime,Mixed,Mixed,Praise,Harper's Bazaar,Gigi Hadid,U132,59,Female,2,14,25.2,208,0.9758,1,2,Above Average
+P0533,12.57,Zara,Footwear,Good,3,2.382,38,Streetwear,3,S,1,0.3333333333333333,Brown,Summer,Daytime,Positive,Negative,Praise,Elle,Multiple,U133,32,Male,2,14,60.5,217,0.1311,0,0,Low
+P0534,19.66,Ted Baker,Bottoms,Good,3,5.0,39,Streetwear,3,XXL,1,0.3333333333333333,Blue,Winter,Nighttime,Positive,Neutral,Complaint,Glamour,Multiple,U134,28,Female,2,7,60.2,231,0.245,0,0,Low
+P0535,34.4,Adidas,Footwear,Very Good,4,2.721,63,Formal,2,"L,S,M",3,1.5,Brown,Autumn,Weekend,Positive,Neutral,Other,Vogue,Leandra Medine,U135,53,Male,1,9,19.6,198,0.2667,1,2,Above Average
+P0536,16.64,Jigsaw,Accessories,Average,2,3.673,57,Formal,5,"M,S,XS",3,0.6,Blue,Spring,Daytime,Unknown,Neutral,Complaint,Elle,None,U136,32,Male,6,5,60.6,195,0.955,1,3,Above Average
+P0537,24.35,Zara,Bottoms,Not Good,1,4.011,47,Athleisure,5,"XL,M",2,0.4,Brown,All-season,Nighttime,Mixed,Neutral,Other,Glamour,None,U137,47,Male,4,10,28.8,217,0.8402,0,0,Above Average
+P0538,74.07,Zara,Accessories,Average,2,5.0,59,Athleisure,3,L,1,0.3333333333333333,Red,Autumn,Nighttime,Positive,Neutral,Other,None,Chiara Ferragni,U138,32,Female,2,10,24.6,202,0.8387,1,2,Above Average
+P0539,20.87,Nike,Accessories,Good,3,2.958,42,Athleisure,4,"S,XL",2,0.5,Gray,Summer,Daytime,Negative,Neutral,Return,Harper's Bazaar,Chiara Ferragni,U139,40,Female,2,10,20.5,172,0.2072,0,0,Low
+P0540,64.62,Ted Baker,Tops,Good,3,1.703,50,Streetwear,1,"S,L",2,2.0,Red,Winter,Weekend,Positive,Positive,Complaint,Marie Claire,Multiple,U140,60,Male,1,8,25.4,220,0.0032,0,0,Low
+P0541,13.41,Ralph Lauren,Footwear,Average,2,4.99,65,Casual,6,"XXL,L,S,XL,XS",5,0.8333333333333334,White,Summer,Daytime,Positive,Positive,Praise,Marie Claire,Leandra Medine,U141,32,Other,3,9,92.7,185,0.9927,1,2,Above Average
+P0542,50.59,Ted Baker,Outerwear,Bad,1,2.667,51,Athleisure,4,"XL,M",2,0.5,Beige,All-season,Nighttime,Positive,Neutral,Other,None,None,U142,46,Female,3,19,16.9,222,0.8166,1,1,Above Average
+P0543,104.93,Jigsaw,Footwear,Average,2,3.138,36,Athleisure,6,"XS,L,M,XXL,XL,S",6,1.0,Beige,All-season,Nighttime,Mixed,Neutral,Complaint,Harper's Bazaar,Leandra Medine,U143,28,Female,3,16,68.7,242,0.0822,0,0,Low
+P0544,4.58,Zara,Outerwear,Very Good,4,2.382,55,Streetwear,4,"XL,XS",2,0.5,Green,Summer,Daytime,Positive,Neutral,Complaint,Vogue,Gigi Hadid,U144,62,Male,4,14,138.5,223,0.8713,1,4,Above Average
+P0545,17.5,Ted Baker,Footwear,Average,2,3.141,58,Streetwear,4,"XXL,XS",2,0.5,Black,Autumn,Weekend,Mixed,Neutral,Return,Harper's Bazaar,None,U145,35,Male,6,13,25.9,222,0.9904,1,1,Above Average
+P0546,52.54,Ralph Lauren,Accessories,Average,2,2.66,46,Streetwear,5,"L,XS,XXL",3,0.6,Red,Autumn,Weekend,Negative,Negative,Other,None,Chiara Ferragni,U146,57,Female,2,10,1.8,211,0.056,0,0,Low
+P0547,28.15,Nike,Bottoms,Not Good,1,4.176,47,Casual,1,"XS,M,S",3,3.0,Red,Winter,Weekday,Positive,Negative,Return,Glamour,Multiple,U147,48,Female,2,9,1.5,204,0.479,1,1,Average
+P0548,44.56,Ted Baker,Bottoms,Average,2,3.581,50,Athleisure,4,"XL,XS,XXL,L",4,1.0,Blue,Winter,Weekend,Positive,Neutral,Other,Vogue,Leandra Medine,U148,26,Female,2,11,9.0,210,0.3996,0,0,Average
+P0549,20.43,H&M,Tops,Good,3,2.819,41,Vintage,3,"S,M",2,0.6666666666666666,Green,Spring,Daytime,Mixed,Positive,Return,Marie Claire,Chiara Ferragni,U149,39,Female,4,7,7.0,207,0.1651,1,2,Above Average
+P0550,35.49,Nike,Outerwear,Average,2,4.496,53,Vintage,6,"L,XXL,S,M,XL",5,0.8333333333333334,Beige,Spring,Weekend,Mixed,Neutral,Return,None,Multiple,U150,28,Female,1,15,82.7,194,0.8995,0,0,Above Average
+P0551,29.24,Ralph Lauren,Outerwear,Good,3,3.755,58,Athleisure,5,"L,XXL,S,XS,XL",5,1.0,Red,Winter,Weekend,Unknown,Neutral,Complaint,Glamour,Chiara Ferragni,U151,34,Male,3,11,21.0,214,0.8739,1,4,Above Average
+P0552,84.29,Jigsaw,Outerwear,Average,2,1.654,50,Athleisure,6,"XXL,L,S,M,XL,XS",6,1.0,Brown,Spring,Weekday,Mixed,Positive,Other,None,None,U152,50,Female,4,12,63.4,212,0.1212,0,0,Low
+P0553,40.59,Zara,Accessories,Average,2,4.42,42,Athleisure,3,L,1,0.3333333333333333,Beige,Summer,Weekend,Positive,Mixed,Other,Elle,Leandra Medine,U153,28,Male,4,9,2.6,202,0.7498,1,3,Above Average
+P0554,43.38,Ted Baker,Outerwear,Not Good,1,3.685,46,Athleisure,3,"M,XS,XXL,XL,S,L",6,2.0,Green,Autumn,Weekday,Positive,Neutral,Other,Elle,Gigi Hadid,U154,56,Male,5,11,21.0,200,0.8963,1,3,Above Average
+P0555,23.82,Ralph Lauren,Bottoms,Good,3,4.891,43,Casual,4,"M,L,XXL,XS,XL,S",6,1.5,Black,Spring,Weekday,Positive,Negative,Other,Elle,Chiara Ferragni,U155,25,Male,3,5,16.0,195,0.5283,1,3,Above Average
+P0556,22.42,Nike,Accessories,Average,2,3.624,72,Vintage,3,"S,L,XS",3,1.0,Brown,Spring,Weekend,Negative,Neutral,Praise,Marie Claire,Leandra Medine,U156,21,Female,2,12,19.5,185,0.9743,1,4,Above Average
+P0557,23.43,H&M,Footwear,Average,2,2.708,57,Formal,1,"XS,XL,S,XXL,M,L",6,6.0,Blue,Summer,Nighttime,Positive,Positive,Other,Harper's Bazaar,None,U157,53,Female,2,14,12.7,203,0.6829,1,3,Above Average
+P0558,45.4,Ralph Lauren,Outerwear,Average,2,3.296,46,Vintage,3,M,1,0.3333333333333333,White,All-season,Daytime,Positive,Positive,Other,Vogue,Chiara Ferragni,U158,36,Male,4,3,57.7,206,0.0999,0,0,Low
+P0559,23.65,Uniqlo,Outerwear,Very Good,4,4.304,41,Vintage,4,"L,XXL,XL,M",4,1.0,Brown,Winter,Daytime,Mixed,Negative,Complaint,Marie Claire,None,U159,41,Male,2,11,65.2,210,0.4592,1,3,Above Average
+P0560,41.76,Adidas,Footwear,Bad,1,2.729,53,Streetwear,6,"L,XS,M,XL,XXL,S",6,1.0,Gray,Summer,Weekend,Positive,Neutral,Other,Glamour,Gigi Hadid,U160,58,Male,4,14,9.6,197,0.8955,1,3,Above Average
+P0561,174.22,H&M,Outerwear,Good,3,3.06,64,Athleisure,3,"XL,M,L,XS",4,1.3333333333333333,Beige,All-season,Daytime,Mixed,Neutral,Complaint,Glamour,Gigi Hadid,U161,35,Female,0,10,81.1,206,0.0071,0,0,Low
+P0562,66.48,Nike,Footwear,Not Good,1,3.278,42,Athleisure,5,"XS,XXL,S",3,0.6,Gray,Summer,Daytime,Positive,Mixed,Other,Elle,Multiple,U162,50,Female,2,7,17.3,194,0.0291,0,0,Low
+P0563,25.51,Jigsaw,Accessories,Average,2,2.351,58,Athleisure,5,"L,XXL,XS,S",4,0.8,Black,Autumn,Weekday,Unknown,Neutral,Other,Vogue,Multiple,U163,63,Female,2,11,20.0,186,0.4503,0,0,Average
+P0564,86.57,Zara,Bottoms,Very Bad,0,2.744,37,Streetwear,5,"XS,S,M,XL",4,0.8,Brown,Summer,Nighttime,Positive,Positive,Praise,Elle,Multiple,U164,53,Female,3,10,105.9,204,0.0239,0,0,Low
+P0565,23.89,Nike,Footwear,Average,2,3.673,48,Casual,6,"XXL,XL,S",3,0.5,Green,Summer,Daytime,Unknown,Neutral,Other,Glamour,None,U165,27,Male,0,10,138.9,209,0.0884,0,0,Low
+P0566,6.49,Adidas,Tops,Average,2,4.702,53,Casual,2,"L,M,XXL,XS,XL,S",6,3.0,Green,Autumn,Nighttime,Positive,Neutral,Other,Glamour,Multiple,U166,31,Male,3,13,104.5,197,0.9865,1,2,Above Average
+P0567,14.78,Jigsaw,Footwear,Bad,1,3.817,65,Formal,5,"S,XXL,XL,XS,L,M",6,1.2,Black,Winter,Daytime,Negative,Neutral,Other,Harper's Bazaar,Leandra Medine,U167,24,Female,4,12,9.6,209,0.9905,1,4,Above Average
+P0568,7.41,Ted Baker,Outerwear,Average,2,3.454,46,Casual,5,"XXL,L",2,0.4,Beige,All-season,Nighttime,Positive,Positive,Other,Harper's Bazaar,None,U168,29,Male,3,12,433.2,185,0.8177,0,0,Above Average
+P0569,25.0,Ralph Lauren,Accessories,Very Good,4,2.669,34,Casual,2,XS,1,0.5,Green,Spring,Nighttime,Negative,Neutral,Complaint,Harper's Bazaar,None,U169,39,Male,6,12,66.9,202,0.7269,1,3,Above Average
+P0570,33.61,Uniqlo,Accessories,Bad,1,4.595,40,Athleisure,6,"S,XL,XXL,M,L",5,0.8333333333333334,Brown,Winter,Daytime,Positive,Positive,Complaint,Elle,Multiple,U170,44,Male,2,15,42.9,190,0.8259,1,1,Above Average
+P0571,126.61,H&M,Footwear,Good,3,3.934,47,Vintage,5,"L,XL,S,XS,XXL",5,1.0,White,Summer,Weekday,Mixed,Negative,Other,None,Multiple,U171,54,Female,5,12,185.9,199,0.6417,0,0,Average
+P0572,43.01,H&M,Bottoms,Average,2,2.793,57,Casual,4,XS,1,0.25,Brown,Spring,Nighttime,Negative,Negative,Return,Vogue,None,U172,28,Female,4,8,102.0,222,0.4712,1,2,Above Average
+P0573,27.79,Ralph Lauren,Tops,Average,2,4.399,47,Casual,6,"XS,XL,M,XXL",4,0.6666666666666666,White,Autumn,Nighttime,Mixed,Positive,Complaint,Harper's Bazaar,Gigi Hadid,U173,53,Male,1,8,70.6,198,0.2715,0,0,Low
+P0574,64.3,Uniqlo,Accessories,Not Good,1,4.06,41,Streetwear,5,"L,XL",2,0.4,Green,Winter,Daytime,Mixed,Neutral,Complaint,Marie Claire,Gigi Hadid,U174,30,Female,6,14,109.4,203,0.96,1,2,Above Average
+P0575,5.65,Ralph Lauren,Outerwear,Not Good,1,2.686,54,Formal,5,L,1,0.2,Brown,All-season,Nighttime,Positive,Neutral,Other,Harper's Bazaar,Multiple,U175,49,Male,4,9,29.2,200,0.7458,1,1,Above Average
+P0576,39.98,Ted Baker,Outerwear,Not Good,1,3.399,47,Streetwear,2,"XL,S,XS,L,XXL,M",6,3.0,Green,Winter,Nighttime,Positive,Neutral,Complaint,Elle,Gigi Hadid,U176,25,Female,5,13,69.2,213,0.9146,1,5,Above Average
+P0577,61.36,Adidas,Bottoms,Bad,1,3.007,53,Athleisure,4,"L,XS,S",3,0.75,Beige,Winter,Weekday,Mixed,Neutral,Other,Vogue,Leandra Medine,U177,24,Female,3,7,12.7,207,0.1244,0,0,Low
+P0578,10.15,Jigsaw,Accessories,Not Good,1,5.0,48,Vintage,6,"M,XL,XS,XXL,S,L",6,1.0,White,Spring,Nighttime,Positive,Neutral,Return,Harper's Bazaar,Leandra Medine,U178,60,Male,3,7,265.4,192,0.8901,0,0,Above Average
+P0579,82.68,Nike,Footwear,Average,2,4.032,61,Formal,3,"XL,S,L,M,XS",5,1.6666666666666667,Beige,Autumn,Weekday,Positive,Mixed,Praise,Vogue,Leandra Medine,U179,60,Female,2,22,53.3,210,0.9866,1,4,Above Average
+P0580,43.41,H&M,Outerwear,Good,3,3.687,42,Streetwear,1,"XXL,XL,L",3,3.0,Green,Autumn,Nighttime,Positive,Positive,Other,Marie Claire,None,U180,34,Female,3,7,101.0,196,0.1763,0,0,Low
+P0581,23.75,Ted Baker,Bottoms,Good,3,3.973,58,Casual,4,"XL,XS,L",3,0.75,Red,Winter,Nighttime,Positive,Mixed,Other,Glamour,None,U181,39,Male,3,8,31.4,195,0.8565,1,1,Above Average
+P0582,54.94,Jigsaw,Accessories,Average,2,4.879,53,Casual,3,"M,S,XS,XL",4,1.3333333333333333,Blue,Autumn,Weekday,Mixed,Positive,Other,Vogue,None,U182,63,Male,1,6,85.3,202,0.2694,0,0,Low
+P0583,203.68,Ted Baker,Accessories,Bad,1,3.417,60,Formal,4,"S,L,XXL,XL",4,1.0,Brown,Spring,Weekday,Mixed,Neutral,Other,None,None,U183,51,Other,6,12,29.4,193,0.6728,1,3,Above Average
+P0584,38.3,Uniqlo,Accessories,Not Good,1,2.91,39,Casual,3,"XS,M,L,XL,XXL",5,1.6666666666666667,Red,Spring,Weekend,Unknown,Neutral,Other,Harper's Bazaar,None,U184,37,Male,1,6,53.5,216,0.0041,0,0,Low
+P0585,40.39,H&M,Accessories,Average,2,4.344,55,Streetwear,3,"L,XXL",2,0.6666666666666666,Beige,All-season,Nighttime,Mixed,Positive,Return,Elle,Multiple,U185,25,Female,2,9,90.3,201,0.7118,0,0,Above Average
+P0586,22.93,Nike,Accessories,Not Good,1,3.325,52,Streetwear,4,"XS,XXL",2,0.5,Gray,Autumn,Weekday,Unknown,Positive,Other,None,Gigi Hadid,U186,39,Female,5,12,7.4,193,0.9683,1,2,Above Average
+P0587,16.78,Ralph Lauren,Outerwear,Average,2,2.43,57,Casual,2,"L,XL,M,XXL",4,2.0,Green,All-season,Nighttime,Negative,Neutral,Other,None,Multiple,U187,44,Male,2,8,26.5,199,0.2278,0,0,Low
+P0588,64.35,Ralph Lauren,Bottoms,Average,2,2.235,38,Casual,4,XS,1,0.25,Green,Summer,Nighttime,Unknown,Mixed,Other,Elle,Gigi Hadid,U188,51,Male,5,9,47.2,205,0.0767,0,0,Low
+P0589,16.7,Jigsaw,Accessories,Average,2,5.0,42,Athleisure,4,"XS,M,S",3,0.75,Blue,Spring,Nighttime,Negative,Neutral,Other,Elle,Multiple,U189,38,Female,2,9,24.4,207,0.6647,1,1,Average
+P0590,35.07,Nike,Tops,Average,2,3.632,51,Vintage,3,"M,S,L,XL",4,1.3333333333333333,Green,Winter,Daytime,Negative,Neutral,Other,Elle,Leandra Medine,U190,32,Male,2,8,22.2,172,0.4175,0,0,Average
+P0591,22.6,Adidas,Tops,Good,3,2.91,53,Formal,1,"XXL,XL,XS,S,M,L",6,6.0,Blue,Spring,Weekend,Mixed,Negative,Return,None,Chiara Ferragni,U191,22,Female,2,11,19.8,179,0.5491,1,2,Above Average
+P0592,48.58,Zara,Bottoms,Good,3,3.266,43,Streetwear,3,"XS,S,L,M,XL",5,1.6666666666666667,Brown,Summer,Daytime,Positive,Negative,Other,Vogue,None,U192,55,Female,2,14,15.5,190,0.334,0,0,Low
+P0593,43.25,Uniqlo,Footwear,Average,2,4.307,58,Formal,5,XXL,1,0.2,White,Winter,Weekend,Positive,Negative,Praise,Elle,Chiara Ferragni,U193,34,Female,2,9,113.4,185,0.7884,1,3,Above Average
+P0594,75.95,Jigsaw,Footwear,Very Good,4,3.207,39,Athleisure,4,"L,XS,S",3,0.75,Blue,Autumn,Nighttime,Unknown,Neutral,Other,Glamour,Chiara Ferragni,U194,25,Other,2,12,154.4,191,0.0827,0,0,Low
+P0595,22.02,Zara,Footwear,Very Good,4,2.051,53,Streetwear,6,"M,XL,S",3,0.5,Blue,Autumn,Nighttime,Unknown,Positive,Praise,None,Leandra Medine,U195,36,Female,2,10,72.3,198,0.15,0,0,Low
+P0596,26.68,Ted Baker,Tops,Average,2,3.826,63,Athleisure,4,"XS,XXL,L",3,0.75,Red,Spring,Weekday,Negative,Neutral,Other,None,Chiara Ferragni,U196,22,Female,2,6,1.8,180,0.6767,1,2,Above Average
+P0597,15.13,Uniqlo,Footwear,Average,2,4.708,51,Athleisure,2,"L,XL,XXL",3,1.5,Green,Winter,Weekend,Negative,Neutral,Complaint,None,Chiara Ferragni,U197,40,Female,3,11,92.6,218,0.9396,0,0,Above Average
+P0598,23.21,Ted Baker,Outerwear,Average,2,4.641,53,Casual,6,"XL,XXL,L,M,XS,S",6,1.0,Brown,Winter,Weekend,Unknown,Positive,Return,Marie Claire,Leandra Medine,U198,36,Female,2,8,45.5,210,0.6883,1,3,Above Average
+P0599,44.78,Adidas,Accessories,Very Good,4,2.941,47,Formal,3,"M,XL,S,XS,L",5,1.6666666666666667,White,All-season,Daytime,Mixed,Positive,Complaint,Vogue,Gigi Hadid,U199,31,Female,1,9,85.2,210,0.0323,0,0,Low
+P0600,60.68,Nike,Tops,Good,3,4.769,43,Formal,2,"S,XL",2,1.0,Black,Summer,Weekend,Negative,Mixed,Return,Vogue,Multiple,U000,27,Female,1,9,34.5,184,0.2152,1,3,Above Average
+P0601,15.84,H&M,Bottoms,Bad,1,3.713,51,Casual,4,"XXL,XL,M,XS,L",5,1.25,Beige,Autumn,Nighttime,Mixed,Mixed,Praise,Elle,Chiara Ferragni,U001,48,Male,1,8,2.5,183,0.315,0,0,Low
+P0602,66.4,Uniqlo,Bottoms,Average,2,4.741,55,Formal,3,S,1,0.3333333333333333,Blue,Spring,Weekday,Mixed,Positive,Return,None,None,U002,30,Female,6,11,68.7,194,0.9945,1,3,Above Average
+P0603,97.96,Zara,Accessories,Average,2,4.074,51,Casual,3,"M,XS,XXL",3,1.0,Black,Winter,Daytime,Positive,Positive,Complaint,None,Leandra Medine,U003,39,Male,3,13,35.2,202,0.6798,1,1,Average
+P0604,46.1,Adidas,Tops,Average,2,1.978,49,Streetwear,5,"XS,S,M,XL",4,0.8,Green,Autumn,Weekday,Mixed,Positive,Complaint,Elle,Chiara Ferragni,U004,54,Male,1,9,124.3,186,0.0165,0,0,Low
+P0605,148.63,H&M,Footwear,Not Good,1,5.0,49,Athleisure,5,"XXL,XS,M",3,0.6,Beige,Spring,Weekend,Negative,Neutral,Return,Vogue,Gigi Hadid,U005,56,Male,4,6,80.4,230,0.155,0,0,Low
+P0606,17.83,Ralph Lauren,Footwear,Good,3,3.552,48,Athleisure,1,XXL,1,1.0,Blue,Autumn,Weekend,Mixed,Neutral,Other,Elle,Gigi Hadid,U006,27,Female,4,8,26.7,214,0.6004,0,0,Average
+P0607,12.23,Zara,Outerwear,Average,2,4.077,46,Formal,5,"M,XL,L,XXL,S,XS",6,1.2,Gray,Spring,Daytime,Negative,Mixed,Other,Elle,None,U007,48,Male,2,7,77.3,200,0.3764,0,0,Average
+P0608,7.98,Jigsaw,Outerwear,Good,3,2.156,60,Vintage,6,XS,1,0.16666666666666666,Gray,Autumn,Weekend,Positive,Positive,Complaint,Elle,Chiara Ferragni,U008,60,Female,6,15,41.0,218,0.9887,1,2,Above Average
+P0609,109.6,Ralph Lauren,Footwear,Good,3,4.005,38,Athleisure,3,"XL,S",2,0.6666666666666666,Black,All-season,Weekday,Positive,Neutral,Other,Elle,None,U009,52,Female,4,15,13.3,193,0.6148,0,0,Average
+P0610,55.9,Adidas,Bottoms,Good,3,4.603,46,Casual,5,"XXL,XL,L,M,XS",5,1.0,Red,Summer,Nighttime,Negative,Positive,Return,Elle,Gigi Hadid,U010,30,Male,1,11,32.7,201,0.3626,1,2,Above Average
+P0611,31.68,Ralph Lauren,Bottoms,Average,2,5.0,49,Vintage,1,"L,XS,M,S",4,4.0,Black,Autumn,Daytime,Negative,Mixed,Other,Harper's Bazaar,Gigi Hadid,U011,47,Female,6,8,15.1,200,0.9876,1,2,Above Average
+P0612,41.43,Jigsaw,Outerwear,Average,2,4.9,56,Vintage,4,"XXL,M",2,0.5,Beige,Summer,Weekend,Positive,Mixed,Other,Harper's Bazaar,Multiple,U012,51,Female,3,8,0.3,211,0.8764,1,1,Above Average
+P0613,13.46,Uniqlo,Accessories,Not Good,1,4.054,49,Athleisure,6,"XL,XXL,L,XS,M,S",6,1.0,Red,Autumn,Weekday,Mixed,Negative,Return,None,Gigi Hadid,U013,53,Female,2,6,17.0,202,0.3391,1,2,Above Average
+P0614,234.3,Ralph Lauren,Footwear,Average,2,1.956,47,Athleisure,5,"XS,XXL,L,XL",4,0.8,Beige,Winter,Nighttime,Mixed,Neutral,Other,None,Leandra Medine,U014,52,Male,2,10,14.1,200,0.0003,0,0,Low
+P0615,36.72,Nike,Outerwear,Not Good,1,3.632,57,Athleisure,3,"XXL,XL,XS,M",4,1.3333333333333333,White,All-season,Weekend,Unknown,Positive,Other,Harper's Bazaar,Multiple,U015,64,Male,2,12,0.3,213,0.7072,1,1,Above Average
+P0616,36.14,Zara,Outerwear,Average,2,2.907,50,Casual,4,"S,XS,L,XXL,M,XL",6,1.5,Green,All-season,Daytime,Negative,Neutral,Other,Vogue,None,U016,21,Female,4,12,91.9,222,0.6799,0,0,Average
+P0617,59.18,H&M,Footwear,Not Good,1,3.735,45,Vintage,3,"XXL,L,S,M,XL,XS",6,2.0,Gray,Summer,Weekend,Positive,Neutral,Other,Marie Claire,Gigi Hadid,U017,21,Male,4,7,4.8,216,0.2852,1,2,Above Average
+P0618,48.66,Ralph Lauren,Footwear,Bad,1,2.284,63,Formal,4,"XS,XL,L,XXL,S",5,1.25,Brown,Winter,Weekend,Mixed,Negative,Return,Vogue,Leandra Medine,U018,64,Male,3,5,35.8,215,0.109,0,0,Low
+P0619,39.61,Zara,Bottoms,Not Good,1,3.29,52,Casual,6,M,1,0.16666666666666666,Black,Spring,Weekend,Negative,Neutral,Other,None,Multiple,U019,23,Male,5,9,32.5,218,0.8017,1,4,Above Average
+P0620,17.6,Ted Baker,Accessories,Very Bad,0,2.983,50,Streetwear,3,"XS,XL,S,L,XXL,M",6,2.0,Blue,All-season,Nighttime,Negative,Neutral,Return,Harper's Bazaar,Leandra Medine,U020,45,Female,2,6,12.0,205,0.1037,0,0,Low
+P0621,48.29,Zara,Accessories,Good,3,2.952,47,Athleisure,5,"XS,L,S,XL,M",5,1.0,Beige,Winter,Nighttime,Negative,Neutral,Other,Vogue,Multiple,U021,47,Male,2,11,204.4,214,0.1026,0,0,Low
+P0622,149.25,H&M,Footwear,Good,3,2.962,48,Vintage,5,"L,XL,S,M",4,0.8,Beige,Winter,Weekend,Positive,Neutral,Praise,Marie Claire,Multiple,U022,44,Female,4,10,55.5,201,0.0667,0,0,Low
+P0623,97.16,Zara,Tops,Average,2,3.364,35,Casual,1,"XS,L,S,XL,XXL",5,5.0,Green,Summer,Weekend,Negative,Neutral,Other,Elle,Multiple,U023,22,Female,3,13,100.8,196,0.1127,1,4,Above Average
+P0624,118.46,Jigsaw,Outerwear,Not Good,1,3.786,55,Streetwear,4,XL,1,0.25,Black,Winter,Daytime,Negative,Neutral,Other,Glamour,None,U024,61,Female,3,14,41.1,191,0.6657,1,1,Average
+P0625,22.0,Adidas,Outerwear,Bad,1,1.002,50,Casual,1,"M,S,XL,XXL",4,4.0,Blue,Winter,Weekend,Negative,Positive,Other,Harper's Bazaar,Multiple,U025,56,Male,3,9,77.0,192,0.0437,0,0,Low
+P0626,15.0,H&M,Footwear,Very Bad,0,1.124,55,Casual,2,"XXL,S,M,XS,L",5,2.5,Blue,Spring,Weekday,Positive,Neutral,Other,Harper's Bazaar,Multiple,U026,52,Male,3,16,210.0,203,0.5518,1,1,Average
+P0627,29.95,Adidas,Tops,Not Good,1,3.161,43,Formal,5,"S,XXL,XS",3,0.6,Beige,Summer,Weekday,Negative,Mixed,Other,Marie Claire,Leandra Medine,U027,56,Male,3,11,25.7,230,0.2741,1,1,Average
+P0628,34.63,Uniqlo,Bottoms,Good,3,3.302,45,Formal,4,"L,M,S,XXL,XS,XL",6,1.5,Brown,Summer,Daytime,Negative,Neutral,Complaint,Elle,Multiple,U028,61,Male,3,12,42.1,182,0.6087,1,2,Above Average
+P0629,79.47,Adidas,Footwear,Not Good,1,3.689,53,Casual,6,"XL,XXL,M,L,S,XS",6,1.0,Beige,Winter,Nighttime,Negative,Neutral,Other,Elle,None,U029,32,Male,3,8,43.4,211,0.2311,0,0,Low
+P0630,8.55,Ted Baker,Footwear,Average,2,2.772,58,Streetwear,1,"XL,M",2,2.0,Brown,Spring,Weekend,Mixed,Positive,Other,Glamour,Leandra Medine,U030,36,Male,2,9,289.7,229,0.3011,0,0,Low
+P0631,112.58,Jigsaw,Outerwear,Bad,1,3.509,37,Vintage,6,"XS,L",2,0.3333333333333333,Beige,Autumn,Daytime,Positive,Negative,Other,Elle,Multiple,U031,47,Female,2,12,15.9,201,0.0283,0,0,Low
+P0632,29.18,Uniqlo,Footwear,Not Good,1,3.627,54,Vintage,6,L,1,0.16666666666666666,Beige,All-season,Nighttime,Positive,Negative,Complaint,Marie Claire,Leandra Medine,U032,55,Female,2,12,67.5,215,0.6268,1,1,Average
+P0633,23.54,Zara,Footwear,Average,2,2.765,50,Athleisure,6,XXL,1,0.16666666666666666,Blue,Summer,Daytime,Mixed,Neutral,Other,None,None,U033,49,Female,3,9,8.9,195,0.3441,0,0,Low
+P0634,14.74,H&M,Footwear,Average,2,4.513,51,Athleisure,1,XS,1,1.0,Brown,Spring,Nighttime,Mixed,Neutral,Other,Elle,Leandra Medine,U034,57,Male,3,6,157.1,180,0.8237,1,2,Above Average
+P0635,8.81,Ted Baker,Outerwear,Not Good,1,3.677,49,Vintage,2,"L,S,XS",3,1.5,Blue,Spring,Weekend,Mixed,Mixed,Other,None,None,U035,46,Female,5,15,53.6,195,0.9931,1,4,Above Average
+P0636,63.98,Jigsaw,Bottoms,Bad,1,4.047,54,Casual,1,"S,XL,M,XXL,XS",5,5.0,Black,Winter,Daytime,Mixed,Negative,Return,None,Gigi Hadid,U036,23,Male,3,12,117.7,226,0.7486,1,1,Above Average
+P0637,35.12,Uniqlo,Bottoms,Average,2,3.569,49,Casual,3,"XS,XL,S,XXL,M,L",6,2.0,Beige,All-season,Weekend,Negative,Neutral,Complaint,Marie Claire,Multiple,U037,43,Female,2,8,135.4,207,0.215,0,0,Low
+P0638,11.8,Uniqlo,Footwear,Not Good,1,5.0,49,Formal,5,"L,S,M,XL,XS,XXL",6,1.2,White,Summer,Daytime,Positive,Neutral,Other,Harper's Bazaar,None,U038,44,Male,5,4,48.9,206,0.9214,1,1,Above Average
+P0639,11.75,Ted Baker,Outerwear,Not Good,1,4.096,52,Formal,1,"XXL,M",2,2.0,Brown,Autumn,Nighttime,Positive,Neutral,Other,Harper's Bazaar,Multiple,U039,52,Female,1,16,68.7,199,0.9125,1,2,Above Average
+P0640,25.31,Nike,Bottoms,Very Good,4,3.012,42,Athleisure,1,"XS,S",2,2.0,Red,Winter,Daytime,Negative,Negative,Other,Harper's Bazaar,None,U040,45,Female,2,8,72.0,206,0.0584,0,0,Low
+P0641,125.87,Zara,Bottoms,Average,2,4.321,58,Vintage,2,"L,S,XXL,XL,M",5,2.5,Gray,Summer,Weekday,Mixed,Neutral,Return,Vogue,Chiara Ferragni,U041,22,Male,5,9,37.0,193,0.8593,1,3,Above Average
+P0642,26.91,Ted Baker,Bottoms,Average,2,1.862,62,Casual,3,"XL,XS,M,L,S",5,1.6666666666666667,Red,Summer,Weekday,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U042,58,Female,3,12,34.2,201,0.6284,1,3,Above Average
+P0643,9.95,Uniqlo,Outerwear,Average,2,3.62,60,Vintage,1,"XL,M,L,XXL,XS,S",6,6.0,Red,Spring,Daytime,Mixed,Positive,Complaint,Marie Claire,Chiara Ferragni,U043,33,Female,2,11,12.4,192,0.8972,1,1,Above Average
+P0644,27.21,Ralph Lauren,Outerwear,Average,2,3.819,51,Streetwear,5,"M,S,XS,XXL",4,0.8,White,All-season,Weekday,Mixed,Neutral,Other,Glamour,None,U044,58,Female,3,6,29.1,212,0.3868,0,0,Average
+P0645,26.62,Jigsaw,Footwear,Average,2,3.631,44,Vintage,5,"XXL,S,XS,M,XL,L",6,1.2,Blue,Autumn,Weekend,Positive,Negative,Other,Elle,Multiple,U045,35,Female,2,12,281.0,210,0.3907,1,4,Above Average
+P0646,3.83,Ted Baker,Accessories,Average,2,3.166,53,Streetwear,1,"M,S",2,2.0,Blue,All-season,Weekday,Mixed,Mixed,Other,Harper's Bazaar,Chiara Ferragni,U046,30,Female,2,5,18.9,218,0.1465,0,0,Low
+P0647,31.71,Nike,Bottoms,Good,3,2.488,55,Formal,6,L,1,0.16666666666666666,Gray,Spring,Weekday,Unknown,Positive,Complaint,Vogue,Multiple,U047,60,Female,3,8,86.2,227,0.1819,0,0,Low
+P0648,27.53,Uniqlo,Accessories,Not Good,1,2.711,51,Formal,6,"L,S,XXL,XL,XS,M",6,1.0,Gray,Autumn,Weekend,Mixed,Negative,Return,None,None,U048,42,Female,2,13,3.7,202,0.437,0,0,Average
+P0649,57.8,Zara,Outerwear,Average,2,3.602,48,Athleisure,3,"XS,M,S,XXL,L,XL",6,2.0,Green,Autumn,Weekend,Positive,Neutral,Praise,Vogue,Multiple,U049,27,Female,6,13,37.8,194,0.9711,1,1,Above Average
+P0650,145.35,Adidas,Outerwear,Average,2,2.386,45,Vintage,5,"XXL,S,L,XS,M",5,1.0,Gray,Winter,Nighttime,Negative,Mixed,Other,Marie Claire,Multiple,U050,46,Female,2,14,3.6,193,0.0194,0,0,Low
+P0651,81.55,Uniqlo,Outerwear,Good,3,5.0,46,Vintage,6,"XL,XXL,L,XS,M",5,0.8333333333333334,Red,Autumn,Weekend,Mixed,Negative,Other,Glamour,Chiara Ferragni,U051,27,Other,4,10,38.8,208,0.7983,1,3,Above Average
+P0652,26.71,Zara,Accessories,Average,2,1.0,59,Streetwear,5,"XS,XXL",2,0.4,Red,Summer,Daytime,Positive,Mixed,Other,Harper's Bazaar,Leandra Medine,U052,23,Male,2,8,1.7,187,0.0479,0,0,Low
+P0653,13.66,Ted Baker,Outerwear,Average,2,3.177,60,Formal,3,"L,XXL",2,0.6666666666666666,Blue,All-season,Weekday,Negative,Mixed,Other,Harper's Bazaar,Gigi Hadid,U053,33,Male,5,8,57.0,226,0.9155,0,0,Above Average
+P0654,259.48,Zara,Footwear,Bad,1,3.61,59,Streetwear,3,"S,L",2,0.6666666666666666,Red,All-season,Nighttime,Positive,Neutral,Other,Vogue,None,U054,42,Female,0,10,53.0,206,0.0009,0,0,Low
+P0655,34.72,H&M,Outerwear,Average,2,4.007,60,Formal,6,"S,XS,L",3,0.5,Blue,Winter,Weekend,Unknown,Negative,Other,Marie Claire,None,U055,61,Female,3,7,95.9,195,0.7969,1,1,Above Average
+P0656,33.49,H&M,Tops,Bad,1,2.584,46,Streetwear,1,"XS,XL,M",3,3.0,Beige,Autumn,Weekday,Mixed,Neutral,Other,Vogue,None,U056,21,Male,2,6,52.5,216,0.0164,0,0,Low
+P0657,32.48,H&M,Accessories,Average,2,4.634,64,Formal,4,"L,S,M",3,0.75,Beige,Spring,Daytime,Negative,Neutral,Other,Vogue,Gigi Hadid,U057,54,Male,2,10,156.2,207,0.9428,1,3,Above Average
+P0658,38.8,Nike,Tops,Bad,1,2.106,47,Streetwear,2,"L,XS,M",3,1.5,Blue,Summer,Daytime,Mixed,Positive,Return,Glamour,Leandra Medine,U058,51,Male,2,12,91.7,221,0.0494,0,0,Low
+P0659,29.5,Nike,Outerwear,Average,2,2.934,48,Formal,4,"S,XL,L,XXL,XS",5,1.25,Brown,Winter,Nighttime,Positive,Positive,Other,Marie Claire,Multiple,U059,36,Female,2,9,8.5,216,0.112,0,0,Low
+P0660,20.93,Ralph Lauren,Footwear,Not Good,1,4.121,48,Streetwear,4,"M,S,L,XXL,XL",5,1.25,Blue,Autumn,Daytime,Negative,Negative,Complaint,Glamour,None,U060,50,Female,2,9,18.5,211,0.4554,0,0,Average
+P0661,21.38,Nike,Bottoms,Average,2,4.54,62,Vintage,5,"XXL,L,M",3,0.6,Black,Spring,Weekday,Unknown,Neutral,Other,Marie Claire,Multiple,U061,21,Female,2,10,1.6,171,0.965,1,1,Above Average
+P0662,32.26,Adidas,Outerwear,Good,3,2.096,49,Athleisure,3,XS,1,0.3333333333333333,Black,Autumn,Weekend,Negative,Mixed,Complaint,Harper's Bazaar,Chiara Ferragni,U062,61,Male,3,6,29.3,197,0.0418,0,0,Low
+P0663,21.44,Ted Baker,Footwear,Not Good,1,5.0,45,Streetwear,5,"XL,XXL,S,XS",4,0.8,Black,Winter,Daytime,Negative,Negative,Other,Elle,Chiara Ferragni,U063,51,Female,2,12,42.7,180,0.9113,1,2,Above Average
+P0664,18.72,Uniqlo,Accessories,Average,2,2.603,56,Athleisure,6,"XS,L,M,S,XL,XXL",6,1.0,Black,Spring,Weekend,Unknown,Negative,Other,None,Chiara Ferragni,U064,29,Male,3,10,175.1,200,0.6091,0,0,Average
+P0665,36.06,Uniqlo,Tops,Average,2,2.188,52,Vintage,2,"S,XS,L",3,1.5,White,Spring,Weekday,Positive,Neutral,Praise,Elle,None,U065,48,Female,5,10,44.3,222,0.5051,0,0,Average
+P0666,27.0,Ralph Lauren,Tops,Very Bad,0,4.003,64,Vintage,6,"XXL,XS,L,XL",4,0.6666666666666666,Green,Spring,Weekday,Positive,Neutral,Other,Marie Claire,Gigi Hadid,U066,33,Male,3,13,91.1,223,0.9743,1,3,Above Average
+P0667,110.3,Nike,Tops,Good,3,3.152,50,Formal,1,"XS,M,S,XXL,XL,L",6,6.0,Green,Spring,Weekend,Positive,Neutral,Return,Elle,None,U067,19,Female,0,9,18.7,183,0.0079,0,0,Low
+P0668,3.97,Adidas,Accessories,Bad,1,3.004,51,Athleisure,2,"L,XS,XL,M",4,2.0,Blue,Autumn,Weekday,Negative,Neutral,Return,Vogue,Chiara Ferragni,U068,19,Female,3,13,10.0,214,0.8099,1,3,Above Average
+P0669,79.3,Zara,Footwear,Average,2,4.096,40,Casual,5,"L,M,XS,S,XXL,XL",6,1.2,Beige,Spring,Nighttime,Negative,Negative,Other,Harper's Bazaar,Chiara Ferragni,U069,53,Female,3,11,99.9,184,0.3904,0,0,Average
+P0670,89.74,Ralph Lauren,Accessories,Average,2,1.973,51,Formal,5,"S,M",2,0.4,Red,Autumn,Daytime,Negative,Negative,Return,None,None,U070,23,Female,4,6,17.1,230,0.0151,0,0,Low
+P0671,6.3,Adidas,Tops,Average,2,1.798,50,Athleisure,6,XL,1,0.16666666666666666,Black,Spring,Nighttime,Unknown,Positive,Complaint,None,Gigi Hadid,U071,40,Female,5,9,123.0,179,0.6581,1,1,Average
+P0672,25.17,Zara,Outerwear,Average,2,2.903,51,Streetwear,5,"XS,L,XL,M",4,0.8,Green,Spring,Nighttime,Negative,Negative,Other,None,Gigi Hadid,U072,56,Female,2,8,11.2,214,0.1283,0,0,Low
+P0673,24.6,Adidas,Bottoms,Not Good,1,4.578,46,Streetwear,5,XL,1,0.2,Green,Winter,Nighttime,Mixed,Positive,Return,Harper's Bazaar,Multiple,U073,64,Male,1,8,114.5,226,0.1883,0,0,Low
+P0674,10.74,Zara,Accessories,Very Bad,0,2.946,43,Vintage,4,"L,XXL,XS,M,S",5,1.25,Black,Autumn,Weekend,Positive,Neutral,Complaint,Elle,Leandra Medine,U074,61,Male,2,10,88.9,173,0.2593,0,0,Low
+P0675,17.77,Jigsaw,Accessories,Good,3,5.0,48,Casual,1,"S,XXL,XL",3,3.0,Beige,Autumn,Weekend,Unknown,Neutral,Other,None,Chiara Ferragni,U075,54,Female,0,7,56.7,208,0.2485,1,1,Average
+P0676,13.62,Adidas,Footwear,Average,2,4.701,47,Streetwear,4,"M,L,XL",3,0.75,White,All-season,Weekday,Positive,Positive,Other,None,Gigi Hadid,U076,63,Female,3,12,113.9,203,0.9533,1,2,Above Average
+P0677,134.53,Uniqlo,Footwear,Good,3,3.783,45,Athleisure,5,"L,M,S,XXL,XS",5,1.0,White,Winter,Weekend,Mixed,Negative,Other,Marie Claire,Chiara Ferragni,U077,33,Female,1,10,24.1,184,0.0206,0,0,Low
+P0678,70.0,H&M,Accessories,Good,3,3.84,35,Athleisure,3,"L,XL,S",3,1.0,Gray,Autumn,Weekday,Positive,Negative,Return,Vogue,Leandra Medine,U078,60,Female,5,7,10.9,205,0.2308,0,0,Low
+P0679,91.58,Nike,Tops,Good,3,3.782,56,Streetwear,4,"L,XL,S,XS,M,XXL",6,1.5,Green,Winter,Weekend,Positive,Negative,Complaint,Marie Claire,Chiara Ferragni,U079,61,Other,3,8,10.3,192,0.4183,0,0,Average
+P0680,58.99,Zara,Bottoms,Average,2,3.66,58,Athleisure,5,"M,S,XXL,XS,XL",5,1.0,Gray,Winter,Weekday,Negative,Positive,Return,Elle,Gigi Hadid,U080,36,Female,2,7,18.9,215,0.2176,0,0,Low
+P0681,13.42,Jigsaw,Footwear,Average,2,3.134,63,Athleisure,5,"L,XS",2,0.4,White,Winter,Daytime,Positive,Neutral,Other,Harper's Bazaar,Multiple,U081,41,Female,2,12,35.5,207,0.8448,1,2,Above Average
+P0682,21.77,Adidas,Tops,Good,3,3.25,40,Vintage,1,"XS,XXL,L",3,3.0,Brown,Summer,Weekday,Unknown,Neutral,Other,Harper's Bazaar,None,U082,44,Other,6,12,125.3,209,0.9144,1,2,Above Average
+P0683,48.98,Uniqlo,Outerwear,Average,2,2.43,41,Casual,6,"S,XL,XS,XXL",4,0.6666666666666666,Black,Autumn,Daytime,Mixed,Mixed,Complaint,Marie Claire,None,U083,24,Female,4,12,5.6,183,0.3886,0,0,Average
+P0684,12.46,H&M,Footwear,Not Good,1,1.29,50,Vintage,2,"M,S,XXL",3,1.5,Beige,Winter,Weekday,Negative,Positive,Other,Glamour,Gigi Hadid,U084,47,Female,4,13,148.1,194,0.4979,0,0,Average
+P0685,58.58,Zara,Tops,Good,3,4.604,50,Casual,4,"XL,L,M,XXL,S",5,1.25,Green,Summer,Weekend,Negative,Neutral,Complaint,Marie Claire,Gigi Hadid,U085,58,Female,3,12,155.8,201,0.882,1,3,Above Average
+P0686,27.32,Adidas,Tops,Good,3,3.657,47,Athleisure,4,"S,XS,XL",3,0.75,Black,Summer,Weekend,Negative,Mixed,Complaint,Glamour,Leandra Medine,U086,31,Male,3,13,77.9,213,0.7535,1,1,Above Average
+P0687,24.54,Adidas,Bottoms,Average,2,3.506,55,Casual,4,"L,XS,M,XL,XXL,S",6,1.5,White,Spring,Daytime,Unknown,Negative,Other,Marie Claire,Chiara Ferragni,U087,61,Female,1,9,138.3,214,0.2418,0,0,Low
+P0688,58.48,Zara,Bottoms,Bad,1,3.898,46,Athleisure,5,"L,XS,S,XL,XXL,M",6,1.2,Black,Spring,Nighttime,Positive,Negative,Other,Glamour,Leandra Medine,U088,32,Male,1,7,88.2,188,0.0652,1,1,Average
+P0689,47.25,Ralph Lauren,Outerwear,Average,2,2.672,41,Athleisure,1,"L,M,S,XXL,XL,XS",6,6.0,White,Autumn,Nighttime,Positive,Mixed,Other,Glamour,None,U089,29,Male,1,6,45.1,205,0.0044,0,0,Low
+P0690,24.81,Ralph Lauren,Tops,Good,3,2.499,56,Vintage,5,"M,L",2,0.4,Beige,Spring,Weekday,Positive,Neutral,Return,None,Chiara Ferragni,U090,46,Female,0,13,55.1,222,0.1011,0,0,Low
+P0691,83.72,Uniqlo,Tops,Very Good,4,3.216,38,Vintage,5,"XL,M,S,XS",4,0.8,White,Autumn,Weekend,Negative,Neutral,Complaint,None,Leandra Medine,U091,40,Female,3,13,59.4,191,0.1919,0,0,Low
+P0692,13.95,H&M,Bottoms,Not Good,1,4.868,57,Formal,6,"XS,M,S",3,0.5,Black,Summer,Nighttime,Unknown,Positive,Return,Glamour,None,U092,30,Male,2,14,8.1,224,0.9785,1,4,Above Average
+P0693,54.2,Zara,Footwear,Bad,1,2.331,54,Streetwear,3,"L,XL",2,0.6666666666666666,Beige,Summer,Weekend,Positive,Positive,Other,Glamour,Chiara Ferragni,U093,26,Male,2,5,12.9,208,0.0174,0,0,Low
+P0694,53.22,Uniqlo,Footwear,Good,3,1.0,56,Formal,1,"XXL,XL,L,XS,S,M",6,6.0,White,Autumn,Weekend,Negative,Neutral,Other,Vogue,Multiple,U094,41,Female,1,12,44.5,208,0.0165,0,0,Low
+P0695,25.85,Uniqlo,Accessories,Average,2,2.979,57,Formal,4,"M,XL,S,XXL,XS",5,1.25,Gray,Spring,Weekend,Positive,Positive,Complaint,Glamour,Multiple,U095,56,Female,3,9,7.3,187,0.654,1,4,Above Average
+P0696,42.99,Ted Baker,Bottoms,Average,2,4.643,44,Casual,2,"XXL,XS",2,1.0,Brown,Spring,Weekday,Positive,Negative,Other,None,Leandra Medine,U096,47,Male,2,12,201.1,195,0.6979,0,0,Average
+P0697,12.17,Adidas,Accessories,Very Good,4,1.767,42,Athleisure,4,"XS,S,XXL,M,L",5,1.25,Blue,Autumn,Daytime,Negative,Positive,Return,Glamour,Gigi Hadid,U097,18,Female,1,10,42.5,210,0.0119,0,0,Low
+P0698,69.35,Nike,Bottoms,Bad,1,2.32,43,Athleisure,5,"S,M,XXL",3,0.6,Black,All-season,Weekday,Positive,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U098,27,Male,3,13,28.7,215,0.0825,0,0,Low
+P0699,28.56,Adidas,Outerwear,Average,2,3.764,43,Athleisure,1,"S,XXL",2,2.0,Blue,Spring,Nighttime,Mixed,Negative,Other,Vogue,Leandra Medine,U099,55,Female,7,9,10.3,211,0.9573,1,4,Above Average
+P0700,21.8,Ralph Lauren,Tops,Bad,1,5.0,58,Streetwear,1,"L,S",2,2.0,Black,Winter,Daytime,Negative,Neutral,Other,Glamour,Gigi Hadid,U100,64,Female,1,11,32.3,205,0.9036,1,1,Above Average
+P0701,76.65,H&M,Outerwear,Average,2,2.142,58,Casual,1,"XS,M",2,2.0,White,Spring,Nighttime,Negative,Negative,Other,None,Gigi Hadid,U101,32,Female,2,14,21.6,212,0.2192,1,4,Above Average
+P0702,18.85,Adidas,Bottoms,Good,3,2.103,44,Casual,3,"M,S,L,XL,XXL,XS",6,2.0,White,All-season,Daytime,Mixed,Mixed,Return,None,Chiara Ferragni,U102,26,Female,2,11,5.5,206,0.0693,0,0,Low
+P0703,10.73,Zara,Tops,Average,2,3.839,60,Athleisure,4,"XXL,L,S",3,0.75,Beige,Summer,Daytime,Negative,Negative,Other,Elle,Chiara Ferragni,U103,30,Male,4,10,204.7,232,0.9409,1,4,Above Average
+P0704,9.53,Uniqlo,Footwear,Very Good,4,4.705,52,Formal,3,"XXL,L,XS,S,XL",5,1.6666666666666667,Green,Summer,Weekday,Mixed,Neutral,Praise,None,Gigi Hadid,U104,40,Female,3,6,18.5,188,0.8618,1,1,Above Average
+P0705,53.77,Zara,Footwear,Average,2,2.876,45,Streetwear,6,"XXL,XL,M",3,0.5,Brown,Summer,Weekend,Positive,Mixed,Other,Vogue,None,U105,50,Male,3,6,70.4,203,0.0463,0,0,Low
+P0706,11.89,Ted Baker,Accessories,Average,2,1.879,38,Formal,2,S,1,0.5,Gray,Spring,Weekend,Negative,Positive,Other,None,Leandra Medine,U106,26,Female,2,10,5.7,186,0.0274,0,0,Low
+P0707,134.81,H&M,Bottoms,Not Good,1,3.934,50,Vintage,6,"S,M,XS,XL,XXL,L",6,1.0,Green,Summer,Daytime,Positive,Negative,Other,Harper's Bazaar,Chiara Ferragni,U107,20,Female,4,9,146.6,199,0.234,1,1,Average
+P0708,6.26,Uniqlo,Bottoms,Average,2,4.115,49,Casual,5,"M,XXL,L,XL,XS",5,1.0,Blue,All-season,Weekday,Positive,Positive,Other,Marie Claire,Gigi Hadid,U108,47,Male,6,13,53.6,193,0.9967,1,1,Above Average
+P0709,128.66,Zara,Footwear,Average,2,5.0,50,Casual,3,"XS,S",2,0.6666666666666666,White,All-season,Nighttime,Mixed,Positive,Other,Harper's Bazaar,None,U109,26,Male,3,12,64.2,197,0.7119,1,1,Above Average
+P0710,39.21,Ralph Lauren,Outerwear,Bad,1,4.157,55,Formal,3,"XXL,XS,L",3,1.0,Green,Spring,Nighttime,Negative,Mixed,Praise,Harper's Bazaar,Multiple,U110,42,Male,5,7,91.3,216,0.9097,1,1,Above Average
+P0711,30.65,Nike,Tops,Average,2,4.328,67,Streetwear,6,"L,S,XS,XXL,XL,M",6,1.0,White,Winter,Weekend,Positive,Neutral,Other,Vogue,Gigi Hadid,U111,64,Female,3,11,55.9,207,0.9817,1,2,Above Average
+P0712,21.41,Ted Baker,Outerwear,Average,2,3.238,46,Casual,5,"L,M,XXL",3,0.6,Black,Spring,Weekend,Positive,Negative,Other,Vogue,None,U112,41,Female,3,10,4.4,208,0.404,0,0,Average
+P0713,45.57,H&M,Outerwear,Good,3,5.0,52,Formal,1,XS,1,1.0,Green,Summer,Nighttime,Positive,Neutral,Other,Elle,Multiple,U113,49,Male,1,10,33.7,205,0.6169,1,3,Above Average
+P0714,32.13,Ted Baker,Footwear,Average,2,3.102,47,Streetwear,5,"XL,M,XS,S",4,0.8,Blue,Spring,Nighttime,Mixed,Negative,Other,None,None,U114,24,Female,4,11,18.2,214,0.6291,1,1,Average
+P0715,80.05,Ralph Lauren,Footwear,Good,3,2.888,51,Formal,4,M,1,0.25,Beige,All-season,Weekday,Mixed,Mixed,Other,Elle,Chiara Ferragni,U115,53,Male,2,16,40.0,204,0.3954,0,0,Average
+P0716,36.28,H&M,Footwear,Very Bad,0,5.0,48,Streetwear,6,XL,1,0.16666666666666666,Green,Spring,Nighttime,Positive,Neutral,Praise,Vogue,Gigi Hadid,U116,42,Female,7,8,31.1,198,0.9946,1,2,Above Average
+P0717,37.35,Ted Baker,Accessories,Not Good,1,2.026,60,Athleisure,5,"XS,L,XL,XXL,M",5,1.0,White,Spring,Weekday,Negative,Neutral,Other,None,Multiple,U117,37,Female,4,6,105.1,200,0.3013,0,0,Low
+P0718,24.76,Jigsaw,Outerwear,Average,2,1.653,45,Streetwear,1,"XL,M,S,XXL,L",5,5.0,Red,Winter,Weekend,Negative,Negative,Other,Vogue,None,U118,34,Male,2,8,17.0,202,0.0143,0,0,Low
+P0719,31.64,Ralph Lauren,Bottoms,Average,2,3.62,51,Vintage,5,"M,XL,XXL,S,L",5,1.0,Red,All-season,Nighttime,Negative,Mixed,Praise,Vogue,Multiple,U119,53,Male,0,11,13.5,207,0.1568,0,0,Low
+P0720,42.36,Ralph Lauren,Tops,Very Bad,0,3.498,64,Athleisure,3,XL,1,0.3333333333333333,Beige,Autumn,Weekend,Mixed,Neutral,Other,Marie Claire,Leandra Medine,U120,43,Female,4,10,190.3,211,0.935,1,1,Above Average
+P0721,8.43,Ralph Lauren,Accessories,Good,3,3.272,38,Formal,2,"XS,XXL,XL",3,1.5,Beige,Autumn,Daytime,Mixed,Negative,Other,Harper's Bazaar,Gigi Hadid,U121,36,Female,4,11,179.2,204,0.5811,1,2,Above Average
+P0722,11.26,Jigsaw,Bottoms,Good,3,4.494,48,Athleisure,3,"M,XXL,S,XS,L,XL",6,2.0,Brown,All-season,Daytime,Mixed,Neutral,Other,Elle,Chiara Ferragni,U122,54,Male,3,7,301.8,204,0.724,1,2,Above Average
+P0723,60.02,Jigsaw,Outerwear,Average,2,2.592,34,Athleisure,2,"L,XL,M,XXL,S",5,2.5,Beige,Autumn,Daytime,Mixed,Neutral,Other,Elle,Multiple,U123,20,Male,3,7,50.4,207,0.0095,0,0,Low
+P0724,37.97,Zara,Footwear,Bad,1,3.564,57,Formal,5,XXL,1,0.2,White,Summer,Nighttime,Positive,Positive,Other,Glamour,None,U124,60,Female,3,5,7.2,189,0.4494,1,3,Above Average
+P0725,28.58,Uniqlo,Outerwear,Good,3,3.14,46,Formal,4,"S,M,L,XS,XL,XXL",6,1.5,Gray,Autumn,Weekend,Negative,Negative,Complaint,Marie Claire,Multiple,U125,45,Male,4,7,127.3,199,0.3418,0,0,Low
+P0726,33.61,Nike,Tops,Average,2,2.609,59,Vintage,5,"XS,XL,S,M",4,0.8,Black,Summer,Nighttime,Mixed,Mixed,Complaint,Vogue,None,U126,39,Female,1,13,9.4,217,0.2882,1,5,Above Average
+P0727,43.73,Ted Baker,Accessories,Good,3,3.438,45,Formal,1,"L,M",2,2.0,Green,All-season,Weekend,Positive,Neutral,Return,Vogue,Multiple,U127,64,Male,3,17,10.1,175,0.9032,1,3,Above Average
+P0728,21.5,Zara,Accessories,Good,3,4.353,52,Casual,5,"L,XS,M",3,0.6,Beige,Autumn,Weekday,Positive,Neutral,Other,Marie Claire,Chiara Ferragni,U128,36,Female,1,14,12.9,185,0.8847,1,1,Above Average
+P0729,17.77,Ted Baker,Tops,Good,3,5.0,52,Casual,2,"S,XS,XL,M,XXL",5,2.5,Red,Autumn,Nighttime,Positive,Negative,Complaint,None,Chiara Ferragni,U129,63,Male,2,16,63.6,204,0.9845,1,1,Above Average
+P0730,38.73,Nike,Bottoms,Average,2,4.079,57,Vintage,3,"L,M,S,XS",4,1.3333333333333333,Black,Summer,Daytime,Unknown,Neutral,Other,Elle,Gigi Hadid,U130,33,Female,1,12,6.8,233,0.5459,0,0,Average
+P0731,15.14,Uniqlo,Bottoms,Bad,1,1.0,40,Streetwear,4,"L,M,XL,XS,XXL",5,1.25,Gray,Summer,Weekday,Positive,Mixed,Other,Vogue,Chiara Ferragni,U131,23,Female,4,11,90.4,203,0.0787,0,0,Low
+P0732,45.91,Jigsaw,Accessories,Average,2,3.462,51,Streetwear,5,"L,XXL,S,XL,XS,M",6,1.2,White,Spring,Weekend,Negative,Neutral,Other,Glamour,Multiple,U132,54,Female,2,12,3.6,201,0.4965,1,1,Average
+P0733,8.48,Uniqlo,Accessories,Average,2,3.55,46,Casual,5,"L,XXL,M,XS,S,XL",6,1.2,Black,Winter,Nighttime,Mixed,Positive,Other,Elle,Multiple,U133,48,Male,2,9,7.0,196,0.3994,0,0,Average
+P0734,75.44,Jigsaw,Footwear,Good,3,4.436,56,Formal,3,"XS,XL",2,0.6666666666666666,White,Autumn,Weekend,Negative,Positive,Praise,Harper's Bazaar,Chiara Ferragni,U134,51,Female,2,11,34.2,211,0.658,1,6,Above Average
+P0735,48.33,Nike,Bottoms,Not Good,1,3.685,31,Vintage,4,"XXL,XL",2,0.5,Gray,Winter,Weekend,Mixed,Mixed,Return,Marie Claire,Leandra Medine,U135,48,Male,4,13,28.6,193,0.4537,1,2,Above Average
+P0736,40.64,Uniqlo,Tops,Not Good,1,4.753,55,Streetwear,6,"M,XL,XXL,S",4,0.6666666666666666,Gray,Winter,Nighttime,Unknown,Mixed,Return,Elle,Multiple,U136,28,Male,5,10,274.6,184,0.9915,1,1,Above Average
+P0737,72.69,Zara,Bottoms,Good,3,3.892,47,Streetwear,5,"XXL,XS,XL,S,L",5,1.0,Brown,Autumn,Nighttime,Positive,Neutral,Return,Harper's Bazaar,Gigi Hadid,U137,53,Female,4,9,204.4,176,0.6386,0,0,Average
+P0738,125.51,H&M,Footwear,Good,3,5.0,55,Athleisure,5,XXL,1,0.2,Green,Summer,Weekend,Mixed,Positive,Return,Glamour,Leandra Medine,U138,23,Female,6,7,12.6,236,0.8295,1,2,Above Average
+P0739,74.55,Zara,Accessories,Very Good,4,3.061,48,Casual,6,"XXL,XS,M,L,XL",5,0.8333333333333334,Black,Spring,Weekend,Positive,Neutral,Other,None,Chiara Ferragni,U139,44,Male,4,18,175.9,185,0.9179,1,2,Above Average
+P0740,7.59,Ted Baker,Accessories,Good,3,3.644,51,Formal,2,XL,1,0.5,Gray,All-season,Weekday,Mixed,Negative,Other,Marie Claire,None,U140,24,Other,3,12,70.7,216,0.8616,1,1,Above Average
+P0741,11.9,Zara,Footwear,Average,2,4.327,42,Vintage,2,"XL,S,XS,M,L,XXL",6,3.0,Green,Autumn,Daytime,Mixed,Negative,Complaint,None,Multiple,U141,49,Female,7,12,31.5,191,0.9961,1,3,Above Average
+P0742,20.09,Nike,Tops,Average,2,2.928,54,Streetwear,1,"S,XXL,XL",3,3.0,Black,Autumn,Weekend,Negative,Mixed,Other,Vogue,None,U142,25,Female,2,10,80.7,197,0.4315,1,4,Above Average
+P0743,33.81,Ralph Lauren,Accessories,Good,3,2.71,54,Athleisure,3,"XL,XS,L,M,S",5,1.6666666666666667,White,All-season,Daytime,Mixed,Negative,Praise,None,Gigi Hadid,U143,50,Female,5,6,138.2,208,0.5198,1,2,Above Average
+P0744,50.11,Ted Baker,Outerwear,Average,2,2.871,41,Casual,4,"XS,XXL,XL",3,0.75,Gray,Winter,Weekday,Positive,Mixed,Other,Vogue,Leandra Medine,U144,64,Female,4,8,11.9,208,0.125,0,0,Low
+P0745,18.53,Uniqlo,Accessories,Average,2,2.751,50,Casual,5,XS,1,0.2,White,Spring,Daytime,Negative,Neutral,Other,Harper's Bazaar,None,U145,61,Female,6,8,13.1,192,0.8724,1,3,Above Average
+P0746,38.45,Ted Baker,Outerwear,Not Good,1,4.023,46,Vintage,5,"M,XS,XXL",3,0.6,Black,Winter,Daytime,Mixed,Neutral,Other,Elle,Gigi Hadid,U146,32,Female,5,9,31.5,198,0.8949,1,3,Above Average
+P0747,18.1,H&M,Footwear,Average,2,1.665,52,Streetwear,1,"XS,XL,L,XXL,S",5,5.0,Brown,All-season,Weekday,Positive,Negative,Complaint,Glamour,None,U147,44,Female,4,12,11.1,227,0.3632,0,0,Average
+P0748,20.3,Jigsaw,Footwear,Good,3,1.944,49,Vintage,5,"S,XXL,XS,M,L,XL",6,1.2,White,All-season,Weekend,Unknown,Neutral,Other,Harper's Bazaar,None,U148,47,Male,3,8,26.8,181,0.1313,0,0,Low
+P0749,10.75,Uniqlo,Accessories,Not Good,1,5.0,57,Vintage,3,"L,S,M,XL,XS",5,1.6666666666666667,Blue,Spring,Daytime,Unknown,Neutral,Return,Glamour,Gigi Hadid,U149,39,Female,2,13,62.3,193,0.9858,1,5,Above Average
+P0750,15.82,Adidas,Bottoms,Not Good,1,2.775,60,Athleisure,1,"XXL,S",2,2.0,Blue,All-season,Weekend,Negative,Positive,Other,None,Multiple,U150,64,Female,2,16,100.5,183,0.9361,1,2,Above Average
+P0751,11.23,Ted Baker,Outerwear,Average,2,3.7,48,Casual,3,L,1,0.3333333333333333,Green,All-season,Weekend,Negative,Neutral,Return,Glamour,None,U151,46,Female,4,9,21.6,223,0.761,1,4,Above Average
+P0752,15.17,Uniqlo,Tops,Not Good,1,2.011,61,Formal,1,"L,S,XXL,XL",4,4.0,Beige,Spring,Nighttime,Positive,Neutral,Other,None,Gigi Hadid,U152,58,Male,2,8,19.9,197,0.201,0,0,Low
+P0753,76.93,Uniqlo,Accessories,Not Good,1,3.594,59,Casual,5,"XS,L,S",3,0.6,Blue,Autumn,Weekend,Unknown,Neutral,Other,Glamour,None,U153,47,Male,1,10,90.8,221,0.1701,0,0,Low
+P0754,15.49,Uniqlo,Tops,Average,2,2.781,59,Casual,1,"XXL,S",2,2.0,Blue,Winter,Weekend,Mixed,Positive,Other,Marie Claire,Multiple,U154,19,Male,2,3,28.8,185,0.1132,0,0,Low
+P0755,272.03,Jigsaw,Accessories,Very Good,4,1.937,42,Athleisure,2,"XL,XS,M,L,S,XXL",6,3.0,Brown,Autumn,Daytime,Positive,Neutral,Other,Harper's Bazaar,Gigi Hadid,U155,32,Male,2,9,102.4,183,0.0001,0,0,Low
+P0756,49.14,Adidas,Bottoms,Average,2,4.837,48,Formal,4,XXL,1,0.25,Brown,Autumn,Weekend,Negative,Positive,Other,Marie Claire,None,U156,64,Female,5,15,301.1,198,0.9946,1,1,Above Average
+P0757,38.39,Nike,Bottoms,Not Good,1,4.683,46,Streetwear,5,"XS,L,XXL,M,S,XL",6,1.2,Beige,Winter,Weekend,Positive,Negative,Return,Elle,Chiara Ferragni,U157,44,Male,6,14,233.7,197,0.9962,1,3,Above Average
+P0758,16.67,Zara,Bottoms,Bad,1,3.393,46,Formal,6,XS,1,0.16666666666666666,Red,Autumn,Nighttime,Mixed,Neutral,Other,Elle,Multiple,U158,24,Male,6,7,65.2,182,0.908,1,2,Above Average
+P0759,57.99,Uniqlo,Bottoms,Average,2,4.499,49,Streetwear,4,"L,XXL",2,0.5,Beige,Spring,Nighttime,Positive,Negative,Other,Vogue,None,U159,44,Female,1,10,28.2,197,0.337,1,1,Average
+P0760,20.89,Ralph Lauren,Footwear,Average,2,5.0,56,Formal,5,"M,XL,S,XXL",4,0.8,Red,Winter,Daytime,Mixed,Negative,Other,Vogue,Leandra Medine,U160,38,Female,1,6,4.1,198,0.6257,0,0,Average
+P0761,36.51,Nike,Footwear,Good,3,4.254,55,Vintage,4,XL,1,0.25,Brown,Summer,Daytime,Mixed,Negative,Other,Vogue,Gigi Hadid,U161,30,Male,4,9,80.4,215,0.9244,1,1,Above Average
+P0762,256.74,H&M,Outerwear,Average,2,3.98,41,Formal,2,"M,XL",2,1.0,Red,Autumn,Nighttime,Mixed,Negative,Other,Elle,None,U162,34,Male,6,12,228.9,212,0.0681,0,0,Low
+P0763,30.67,Jigsaw,Tops,Good,3,3.699,57,Athleisure,4,L,1,0.25,Brown,All-season,Nighttime,Positive,Neutral,Other,Glamour,Multiple,U163,28,Female,2,12,4.2,190,0.8317,1,3,Above Average
+P0764,83.05,Ted Baker,Accessories,Not Good,1,4.149,36,Streetwear,1,"M,XXL",2,2.0,Red,Winter,Weekday,Mixed,Positive,Other,None,Multiple,U164,27,Male,6,11,0.4,217,0.7161,1,2,Above Average
+P0765,18.87,Jigsaw,Accessories,Average,2,3.136,59,Casual,4,XXL,1,0.25,White,Summer,Weekend,Mixed,Negative,Other,Glamour,Leandra Medine,U165,50,Female,6,14,106.9,184,0.9973,1,1,Above Average
+P0766,32.2,Ted Baker,Footwear,Not Good,1,3.223,44,Athleisure,5,"XS,S,M,XXL",4,0.8,Brown,All-season,Daytime,Positive,Neutral,Other,Harper's Bazaar,Leandra Medine,U166,31,Male,8,12,6.5,197,0.9889,1,1,Above Average
+P0767,136.54,Jigsaw,Accessories,Very Good,4,3.951,50,Streetwear,6,XS,1,0.16666666666666666,Beige,Summer,Daytime,Unknown,Neutral,Return,Elle,None,U167,54,Female,1,6,5.1,220,0.0065,0,0,Low
+P0768,20.05,Ted Baker,Footwear,Average,2,3.026,44,Streetwear,6,"S,XL,M",3,0.5,Green,Autumn,Weekend,Mixed,Neutral,Other,None,Chiara Ferragni,U168,25,Male,4,11,144.7,216,0.5812,0,0,Average
+P0769,141.17,Uniqlo,Outerwear,Average,2,3.134,46,Casual,3,"S,M,L,XL,XS",5,1.6666666666666667,Green,All-season,Weekend,Negative,Mixed,Other,None,Multiple,U169,50,Female,5,8,5.0,185,0.1094,0,0,Low
+P0770,58.33,Zara,Tops,Not Good,1,3.5,47,Vintage,4,XL,1,0.25,Brown,Autumn,Daytime,Positive,Neutral,Other,None,Chiara Ferragni,U170,24,Male,2,8,7.3,200,0.1101,0,0,Low
+P0771,21.12,Ted Baker,Outerwear,Not Good,1,4.651,37,Athleisure,6,"L,S,XL,XS,M,XXL",6,1.0,Blue,All-season,Nighttime,Positive,Neutral,Other,Vogue,Chiara Ferragni,U171,51,Male,1,10,50.6,189,0.2593,1,3,Above Average
+P0772,54.92,Adidas,Bottoms,Average,2,2.367,44,Casual,4,M,1,0.25,Gray,Winter,Nighttime,Positive,Mixed,Other,None,None,U172,24,Male,1,8,84.8,205,0.0061,0,0,Low
+P0773,72.1,Ted Baker,Bottoms,Not Good,1,4.259,57,Casual,6,S,1,0.16666666666666666,Green,Spring,Weekend,Mixed,Negative,Complaint,None,Gigi Hadid,U173,24,Female,3,10,30.6,210,0.7751,1,5,Above Average
+P0774,54.46,Ralph Lauren,Bottoms,Average,2,4.292,55,Vintage,4,XL,1,0.25,Beige,Spring,Daytime,Positive,Positive,Other,Elle,Gigi Hadid,U174,58,Female,2,16,32.7,176,0.9566,1,4,Above Average
+P0775,9.43,Ted Baker,Outerwear,Not Good,1,4.286,47,Athleisure,5,"M,XL,XXL,XS,S,L",6,1.2,Blue,Summer,Weekend,Mixed,Mixed,Praise,Glamour,Gigi Hadid,U175,53,Male,5,8,60.1,194,0.961,1,2,Above Average
+P0776,18.51,Ralph Lauren,Accessories,Average,2,2.693,45,Casual,4,"XL,M,XS,XXL,S",5,1.25,Green,All-season,Nighttime,Mixed,Neutral,Other,Glamour,Leandra Medine,U176,24,Male,2,13,42.2,186,0.3953,0,0,Average
+P0777,27.17,H&M,Tops,Good,3,1.807,55,Vintage,5,"S,XS,XL,XXL,L",5,1.0,Gray,Autumn,Weekday,Positive,Negative,Complaint,Marie Claire,Multiple,U177,37,Female,4,14,1.1,241,0.5348,1,4,Above Average
+P0778,31.2,Uniqlo,Bottoms,Good,3,4.06,46,Athleisure,5,"S,XXL,XS,M,L,XL",6,1.2,Black,Winter,Weekday,Negative,Neutral,Return,Marie Claire,Leandra Medine,U178,35,Female,4,7,7.2,205,0.6634,0,0,Average
+P0779,54.41,Ralph Lauren,Bottoms,Good,3,3.688,51,Formal,3,"L,M,XL,XS,XXL,S",6,2.0,Black,Winter,Nighttime,Unknown,Neutral,Other,Harper's Bazaar,Multiple,U179,62,Female,3,12,52.3,185,0.746,1,2,Above Average
+P0780,38.17,Zara,Bottoms,Not Good,1,4.504,61,Streetwear,6,XL,1,0.16666666666666666,Brown,Winter,Weekend,Positive,Negative,Other,Elle,Multiple,U180,60,Female,3,7,94.7,199,0.8789,1,1,Above Average
+P0781,11.38,Nike,Tops,Bad,1,2.799,44,Vintage,1,"XL,XS,M,L",4,4.0,Gray,Spring,Weekday,Negative,Neutral,Other,Marie Claire,Multiple,U181,58,Male,4,7,86.4,220,0.1922,0,0,Low
+P0782,44.89,Uniqlo,Bottoms,Average,2,4.26,48,Streetwear,5,"XL,L,S,M,XXL",5,1.0,Beige,Autumn,Nighttime,Negative,Positive,Complaint,Marie Claire,None,U182,31,Male,3,8,80.8,221,0.405,1,2,Above Average
+P0783,53.97,Ralph Lauren,Tops,Average,2,4.554,49,Formal,6,"XS,M,S,L,XXL",5,0.8333333333333334,Beige,Winter,Daytime,Mixed,Negative,Other,Elle,Gigi Hadid,U183,57,Male,2,14,88.5,201,0.8403,1,5,Above Average
+P0784,51.82,Uniqlo,Bottoms,Average,2,3.405,45,Casual,2,"XS,XL,S,XXL,M",5,2.5,Green,Winter,Weekend,Negative,Neutral,Other,Glamour,Leandra Medine,U184,31,Female,3,14,2.7,211,0.5843,1,3,Above Average
+P0785,78.62,Adidas,Outerwear,Very Bad,0,3.917,48,Casual,4,"S,L",2,0.5,White,Summer,Weekend,Unknown,Mixed,Other,Harper's Bazaar,Leandra Medine,U185,38,Male,4,9,135.3,180,0.6402,1,1,Average
+P0786,64.53,Uniqlo,Outerwear,Not Good,1,3.882,38,Athleisure,2,"XL,L,M",3,1.5,Blue,All-season,Weekday,Mixed,Neutral,Other,Harper's Bazaar,None,U186,44,Male,0,10,132.0,195,0.0195,0,0,Low
+P0787,47.82,Uniqlo,Tops,Very Bad,0,2.679,57,Vintage,4,"M,L,S,XS",4,1.0,Gray,All-season,Weekend,Negative,Positive,Praise,Harper's Bazaar,Multiple,U187,63,Male,1,16,45.5,189,0.5691,1,4,Above Average
+P0788,31.31,H&M,Outerwear,Good,3,4.031,47,Vintage,3,"XXL,M,XS",3,1.0,Green,All-season,Weekday,Negative,Negative,Return,Marie Claire,Gigi Hadid,U188,43,Female,0,10,17.1,213,0.0971,0,0,Low
+P0789,8.77,Zara,Tops,Not Good,1,5.0,51,Athleisure,5,"S,XS,XL,L,M",5,1.0,Brown,Summer,Weekday,Mixed,Neutral,Other,Glamour,Chiara Ferragni,U189,44,Male,3,9,53.8,186,0.9605,1,5,Above Average
+P0790,46.7,Jigsaw,Outerwear,Average,2,3.522,64,Streetwear,1,XL,1,1.0,Gray,Spring,Nighttime,Positive,Positive,Other,Harper's Bazaar,Chiara Ferragni,U190,41,Male,1,10,49.0,201,0.4458,1,1,Average
+P0791,39.1,Jigsaw,Outerwear,Very Bad,0,2.039,40,Casual,5,XS,1,0.2,Blue,Summer,Weekday,Unknown,Neutral,Other,Elle,None,U191,22,Female,5,13,15.1,199,0.4794,0,0,Average
+P0792,41.15,Ralph Lauren,Tops,Average,2,2.813,59,Casual,4,S,1,0.25,Red,Winter,Daytime,Negative,Mixed,Complaint,Harper's Bazaar,Gigi Hadid,U192,59,Male,3,8,55.4,199,0.4346,0,0,Average
+P0793,11.92,Uniqlo,Accessories,Average,2,1.721,48,Vintage,1,XL,1,1.0,Brown,Autumn,Weekend,Positive,Neutral,Praise,Vogue,Chiara Ferragni,U193,55,Male,1,11,95.8,208,0.0332,0,0,Low
+P0794,13.95,Ralph Lauren,Outerwear,Good,3,4.79,51,Vintage,5,"XXL,M,XL,L,XS,S",6,1.2,Green,Winter,Weekday,Positive,Neutral,Other,Glamour,Chiara Ferragni,U194,45,Female,4,11,98.4,202,0.9842,1,3,Above Average
+P0795,76.9,H&M,Bottoms,Good,3,4.264,38,Athleisure,1,"XS,S,L,XXL,XL,M",6,6.0,White,Winter,Weekend,Unknown,Neutral,Other,Vogue,Leandra Medine,U195,59,Female,4,8,3.7,196,0.3189,1,2,Above Average
+P0796,32.08,H&M,Accessories,Average,2,2.999,49,Formal,4,L,1,0.25,Gray,Autumn,Weekday,Positive,Positive,Praise,Glamour,Gigi Hadid,U196,60,Female,4,9,13.2,208,0.4945,0,0,Average
+P0797,57.12,Ted Baker,Tops,Very Good,4,2.082,45,Streetwear,3,"L,S,XL,XXL",4,1.3333333333333333,Red,All-season,Nighttime,Negative,Positive,Other,None,Chiara Ferragni,U197,49,Male,4,12,66.2,187,0.2761,0,0,Low
+P0798,33.87,Adidas,Accessories,Very Good,4,2.667,42,Formal,3,"XS,XXL,XL,L,M,S",6,2.0,Brown,Summer,Daytime,Positive,Negative,Other,Elle,Leandra Medine,U198,41,Female,5,6,117.9,201,0.231,1,2,Above Average
+P0799,33.91,H&M,Footwear,Good,3,2.862,45,Formal,5,"M,S,XS,XXL,L,XL",6,1.2,Green,Spring,Weekend,Positive,Mixed,Other,None,Gigi Hadid,U199,23,Female,3,8,44.2,209,0.1148,0,0,Low
+P0800,70.15,Ted Baker,Footwear,Good,3,3.609,44,Vintage,2,"M,S,XXL,XS,XL,L",6,3.0,Black,Winter,Nighttime,Positive,Positive,Other,Marie Claire,Multiple,U000,27,Male,4,8,73.8,201,0.3136,1,2,Above Average
+P0801,21.91,Zara,Outerwear,Not Good,1,3.576,46,Vintage,4,"M,S,XXL,XL",4,1.0,Beige,Winter,Weekend,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U001,63,Female,5,12,1.3,208,0.9305,1,2,Above Average
+P0802,35.76,Ralph Lauren,Outerwear,Average,2,4.841,59,Vintage,5,"S,M,XL,XS",4,0.8,Green,Spring,Nighttime,Positive,Mixed,Praise,None,None,U002,20,Female,3,5,56.3,209,0.7826,0,0,Above Average
+P0803,22.88,Nike,Bottoms,Bad,1,2.807,42,Formal,5,S,1,0.2,Black,Summer,Daytime,Mixed,Positive,Other,Glamour,Leandra Medine,U003,24,Female,3,4,196.1,198,0.0363,0,0,Low
+P0804,23.39,Zara,Accessories,Bad,1,1.992,45,Streetwear,3,XS,1,0.3333333333333333,Black,Winter,Weekday,Negative,Positive,Other,Harper's Bazaar,Multiple,U004,46,Female,3,7,64.9,197,0.045,0,0,Low
+P0805,25.86,H&M,Footwear,Very Good,4,2.343,35,Vintage,1,"XXL,M,S,XL,XS",5,5.0,Brown,Spring,Nighttime,Mixed,Mixed,Other,Vogue,Leandra Medine,U005,51,Female,5,7,153.3,210,0.0782,1,5,Above Average
+P0806,39.56,Zara,Outerwear,Average,2,3.477,50,Casual,4,"XXL,XS,M,S,L,XL",6,1.5,Green,Winter,Weekend,Negative,Negative,Return,Elle,Leandra Medine,U006,24,Female,5,5,50.1,227,0.4338,0,0,Average
+P0807,22.58,Zara,Accessories,Good,3,2.771,46,Streetwear,1,"XS,S,XXL",3,3.0,Beige,All-season,Weekend,Mixed,Positive,Other,Harper's Bazaar,Chiara Ferragni,U007,34,Female,2,7,111.2,217,0.0412,0,0,Low
+P0808,90.43,Adidas,Outerwear,Good,3,3.208,51,Casual,6,"XS,S,XXL,XL,L,M",6,1.0,Green,All-season,Nighttime,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U008,30,Male,3,10,8.0,218,0.178,0,0,Low
+P0809,16.19,Adidas,Outerwear,Good,3,3.046,46,Streetwear,6,"L,S,XXL,M,XL",5,0.8333333333333334,Black,Winter,Daytime,Mixed,Positive,Other,Harper's Bazaar,Leandra Medine,U009,38,Female,4,6,7.9,199,0.349,1,5,Above Average
+P0810,28.52,Adidas,Footwear,Very Good,4,4.49,46,Vintage,4,"S,XS,XL,L",4,1.0,Blue,Winter,Daytime,Mixed,Neutral,Return,None,Leandra Medine,U010,48,Male,1,6,7.7,207,0.1229,0,0,Low
+P0811,23.29,Zara,Footwear,Not Good,1,2.913,46,Athleisure,2,"XS,L,S,M,XXL",5,2.5,Red,All-season,Weekday,Unknown,Negative,Other,None,None,U011,26,Male,7,8,40.3,211,0.8753,1,3,Above Average
+P0812,105.38,H&M,Outerwear,Very Bad,0,3.123,50,Vintage,6,"XS,M,L,XL,S,XXL",6,1.0,White,Winter,Weekday,Negative,Neutral,Other,Vogue,None,U012,62,Female,2,11,24.1,216,0.0596,0,0,Low
+P0813,38.75,Nike,Tops,Average,2,4.217,40,Formal,3,"XS,L",2,0.6666666666666666,Green,Summer,Weekend,Positive,Negative,Other,Marie Claire,None,U013,64,Female,1,10,76.2,233,0.0887,0,0,Low
+P0814,75.6,Uniqlo,Outerwear,Bad,1,2.935,49,Formal,2,"M,XL,L,XXL,S",5,2.5,Red,Summer,Weekend,Negative,Neutral,Other,Glamour,Leandra Medine,U014,30,Male,1,17,139.7,194,0.2913,0,0,Low
+P0815,10.09,Zara,Outerwear,Very Bad,0,3.923,57,Streetwear,5,"XL,S",2,0.4,Red,Autumn,Weekday,Positive,Positive,Praise,Elle,Multiple,U015,34,Male,1,13,58.0,196,0.8547,1,2,Above Average
+P0816,41.0,Ted Baker,Bottoms,Average,2,3.831,48,Formal,6,"XL,XS,XXL",3,0.5,Gray,Summer,Weekday,Positive,Positive,Return,None,Gigi Hadid,U016,25,Male,3,11,14.4,210,0.6359,1,3,Above Average
+P0817,67.47,H&M,Bottoms,Good,3,3.642,46,Vintage,3,"XL,XS,XXL,M,L",5,1.6666666666666667,Blue,Winter,Weekday,Mixed,Negative,Other,Elle,Leandra Medine,U017,26,Female,4,12,160.3,231,0.5476,0,0,Average
+P0818,35.37,Zara,Bottoms,Average,2,2.366,34,Casual,5,"XS,XL,XXL,S,M,L",6,1.2,Red,Winter,Nighttime,Negative,Negative,Other,Marie Claire,Chiara Ferragni,U018,26,Male,5,9,45.0,205,0.1406,1,3,Above Average
+P0819,77.66,Nike,Tops,Average,2,4.73,57,Vintage,2,L,1,0.5,Green,Spring,Weekday,Mixed,Neutral,Other,Glamour,Multiple,U019,57,Female,5,8,76.4,186,0.9663,1,1,Above Average
+P0820,21.89,Uniqlo,Tops,Average,2,5.0,41,Streetwear,4,"S,XXL,XL,L,M",5,1.25,Brown,Summer,Nighttime,Negative,Neutral,Other,None,Multiple,U020,47,Female,5,10,132.7,194,0.9708,1,3,Above Average
+P0821,102.26,Adidas,Outerwear,Not Good,1,3.509,63,Formal,5,"XXL,XS",2,0.4,Brown,All-season,Nighttime,Mixed,Negative,Complaint,Vogue,Gigi Hadid,U021,24,Male,2,12,275.3,174,0.6425,0,0,Average
+P0822,208.33,H&M,Bottoms,Very Bad,0,2.454,54,Casual,1,"XL,XXL,M,XS,L",5,5.0,Gray,All-season,Weekday,Positive,Neutral,Other,Elle,Multiple,U022,34,Male,5,9,42.3,206,0.0187,0,0,Low
+P0823,24.77,Jigsaw,Tops,Good,3,3.529,70,Athleisure,4,"L,S,XL",3,0.75,Red,Autumn,Daytime,Unknown,Neutral,Other,Marie Claire,Gigi Hadid,U023,56,Male,5,12,99.0,209,0.9958,1,1,Above Average
+P0824,23.19,Uniqlo,Footwear,Average,2,4.49,57,Casual,4,M,1,0.25,Green,Spring,Daytime,Mixed,Neutral,Praise,Elle,Multiple,U024,55,Female,2,14,50.2,184,0.9741,1,2,Above Average
+P0825,105.92,Ted Baker,Outerwear,Good,3,2.885,43,Casual,2,"S,L,XL,XXL,XS,M",6,3.0,Green,All-season,Weekend,Negative,Neutral,Other,Glamour,Gigi Hadid,U025,22,Female,1,10,40.0,197,0.0067,0,0,Low
+P0826,117.17,Zara,Accessories,Very Bad,0,3.371,48,Vintage,2,"XL,M,XXL,S",4,2.0,Black,Autumn,Weekday,Negative,Negative,Other,Vogue,None,U026,34,Female,5,12,46.3,208,0.5587,1,2,Above Average
+P0827,21.8,Nike,Outerwear,Good,3,3.841,38,Athleisure,3,"S,XXL,XS",3,1.0,Blue,Summer,Weekend,Unknown,Neutral,Return,Glamour,None,U027,57,Female,7,11,39.7,171,0.9862,1,3,Above Average
+P0828,23.66,Jigsaw,Accessories,Average,2,4.703,42,Streetwear,3,S,1,0.3333333333333333,Beige,Spring,Weekday,Positive,Negative,Complaint,None,Multiple,U028,18,Male,3,9,32.8,206,0.7158,0,0,Above Average
+P0829,26.43,Nike,Bottoms,Average,2,4.275,52,Streetwear,1,"XS,S,XL,XXL",4,4.0,White,Spring,Weekend,Positive,Mixed,Return,Harper's Bazaar,Multiple,U029,33,Male,2,6,77.2,191,0.4674,0,0,Average
+P0830,11.3,Jigsaw,Accessories,Average,2,4.317,42,Casual,4,"XL,XXL,L",3,0.75,Beige,Winter,Nighttime,Negative,Mixed,Return,Glamour,Gigi Hadid,U030,34,Female,7,5,17.2,195,0.9627,1,3,Above Average
+P0831,15.88,H&M,Bottoms,Good,3,3.074,43,Casual,1,"XS,XXL,L,XL",4,4.0,Gray,Summer,Weekday,Mixed,Neutral,Other,Glamour,Gigi Hadid,U031,47,Female,2,7,57.5,175,0.1138,0,0,Low
+P0832,14.83,Jigsaw,Footwear,Average,2,3.902,49,Formal,1,"XS,M,S,L",4,4.0,Black,Spring,Daytime,Mixed,Positive,Other,Elle,Leandra Medine,U032,48,Female,2,11,74.9,205,0.6684,0,0,Average
+P0833,17.92,Ted Baker,Accessories,Average,2,2.778,37,Athleisure,2,"L,S,XS,M",4,2.0,White,Autumn,Weekday,Positive,Neutral,Other,Glamour,None,U033,52,Female,1,12,133.6,208,0.0439,1,2,Above Average
+P0834,32.21,Ted Baker,Outerwear,Very Good,4,4.346,63,Casual,1,"XL,XS,M,L,XXL,S",6,6.0,Beige,All-season,Weekend,Positive,Positive,Return,Marie Claire,Leandra Medine,U034,62,Male,5,15,24.2,194,0.999,1,2,Above Average
+P0835,39.94,Ralph Lauren,Bottoms,Good,3,4.651,56,Formal,1,"M,XXL,XS,XL,S",5,5.0,Green,Summer,Weekend,Mixed,Negative,Other,None,Leandra Medine,U035,25,Male,1,15,118.2,186,0.9548,1,1,Above Average
+P0836,114.48,Ted Baker,Outerwear,Average,2,4.053,46,Athleisure,5,"M,XXL,XL,S,L",5,1.0,Brown,Summer,Weekend,Positive,Mixed,Other,Elle,Chiara Ferragni,U036,47,Female,0,10,174.3,207,0.0127,0,0,Low
+P0837,14.9,Uniqlo,Tops,Good,3,3.133,45,Streetwear,3,"XL,L",2,0.6666666666666666,Black,Spring,Weekend,Positive,Negative,Praise,Elle,Gigi Hadid,U037,56,Female,2,13,62.8,215,0.3523,0,0,Average
+P0838,72.78,Jigsaw,Bottoms,Average,2,3.296,53,Formal,3,"XL,S,XS,L,M",5,1.6666666666666667,Beige,Spring,Weekend,Positive,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U038,38,Male,3,11,88.6,201,0.4566,0,0,Average
+P0839,27.91,Ted Baker,Accessories,Not Good,1,5.0,38,Athleisure,4,"XS,L",2,0.5,Gray,Spring,Weekend,Positive,Positive,Other,None,Chiara Ferragni,U039,32,Male,2,9,31.2,197,0.482,0,0,Average
+P0840,31.83,H&M,Bottoms,Average,2,3.149,46,Formal,3,"S,XS",2,0.6666666666666666,Red,Autumn,Daytime,Negative,Neutral,Other,Marie Claire,Leandra Medine,U040,51,Male,4,11,182.4,212,0.5551,1,3,Above Average
+P0841,56.82,Nike,Outerwear,Very Good,4,4.55,42,Casual,6,"S,XS,M,XXL,L",5,0.8333333333333334,Gray,Winter,Weekend,Negative,Negative,Other,None,Chiara Ferragni,U041,44,Male,2,11,66.7,194,0.4739,1,3,Above Average
+P0842,13.49,Adidas,Footwear,Very Good,4,3.839,67,Vintage,4,"M,S,XS",3,0.75,Gray,Spring,Daytime,Positive,Neutral,Other,Glamour,Gigi Hadid,U042,19,Female,5,7,22.3,201,0.9868,1,3,Above Average
+P0843,44.97,Nike,Bottoms,Average,2,3.166,38,Streetwear,5,"XXL,XS",2,0.4,Gray,Winter,Weekday,Positive,Positive,Other,Harper's Bazaar,Leandra Medine,U043,27,Other,1,7,31.1,211,0.0083,0,0,Low
+P0844,37.83,Ralph Lauren,Accessories,Average,2,2.155,47,Casual,3,"XL,XS,XXL,L,M",5,1.6666666666666667,Red,Winter,Nighttime,Mixed,Neutral,Other,Marie Claire,Gigi Hadid,U044,22,Female,3,12,57.7,206,0.1899,1,2,Above Average
+P0845,49.11,Nike,Tops,Not Good,1,3.712,49,Casual,5,"XS,S",2,0.4,White,Summer,Daytime,Positive,Mixed,Other,Harper's Bazaar,Multiple,U045,44,Female,1,15,16.0,182,0.5751,0,0,Average
+P0846,41.73,Jigsaw,Footwear,Very Good,4,3.591,43,Athleisure,3,"S,L,XXL,XS",4,1.3333333333333333,Green,All-season,Weekday,Negative,Negative,Other,None,Chiara Ferragni,U046,21,Female,2,8,84.1,188,0.1233,0,0,Low
+P0847,236.1,Ralph Lauren,Tops,Very Good,4,5.0,45,Formal,3,XL,1,0.3333333333333333,Brown,All-season,Nighttime,Negative,Mixed,Other,Vogue,Leandra Medine,U047,64,Female,2,7,15.3,193,0.0049,0,0,Low
+P0848,19.88,Jigsaw,Bottoms,Average,2,2.64,43,Streetwear,5,"M,XXL,S,XL",4,0.8,White,Autumn,Daytime,Negative,Negative,Other,None,None,U048,30,Other,5,12,53.8,212,0.7426,1,3,Above Average
+P0849,21.65,H&M,Outerwear,Good,3,5.0,49,Casual,1,XL,1,1.0,Beige,Autumn,Daytime,Mixed,Neutral,Other,Glamour,Gigi Hadid,U049,34,Male,2,16,71.6,173,0.9893,1,2,Above Average
+P0850,20.12,Ralph Lauren,Outerwear,Good,3,3.879,63,Athleisure,1,"L,XL,S,XS",4,4.0,Beige,All-season,Weekday,Mixed,Positive,Other,Harper's Bazaar,Chiara Ferragni,U050,38,Female,5,6,117.9,183,0.9789,1,2,Above Average
+P0851,21.23,Zara,Accessories,Average,2,3.878,47,Streetwear,1,S,1,1.0,Brown,All-season,Weekend,Negative,Neutral,Complaint,Vogue,Gigi Hadid,U051,40,Female,2,12,79.4,174,0.7853,1,2,Above Average
+P0852,19.89,Uniqlo,Outerwear,Bad,1,2.907,50,Formal,6,"XXL,XS,S,M",4,0.6666666666666666,Beige,Summer,Daytime,Positive,Neutral,Complaint,Glamour,Gigi Hadid,U052,50,Male,2,11,96.2,207,0.2896,1,1,Average
+P0853,85.73,Uniqlo,Footwear,Average,2,3.815,47,Casual,1,"S,XL,XXL,XS,M",5,5.0,Blue,Summer,Daytime,Positive,Mixed,Other,Harper's Bazaar,Multiple,U053,32,Female,2,12,146.5,199,0.2503,0,0,Low
+P0854,103.17,Jigsaw,Outerwear,Average,2,3.973,48,Casual,3,"S,XXL,XS,M",4,1.3333333333333333,Brown,All-season,Weekday,Positive,Neutral,Other,Harper's Bazaar,Gigi Hadid,U054,31,Male,1,10,54.6,209,0.0536,0,0,Low
+P0855,20.98,Nike,Accessories,Average,2,4.437,43,Casual,2,"M,XS",2,1.0,Red,Spring,Weekend,Mixed,Positive,Other,None,Multiple,U055,26,Male,3,4,112.4,201,0.2568,1,2,Above Average
+P0856,17.02,Adidas,Bottoms,Average,2,2.522,53,Streetwear,5,"S,XS,XL,M",4,0.8,Beige,Spring,Nighttime,Positive,Neutral,Return,Harper's Bazaar,Multiple,U056,61,Male,5,19,15.8,219,0.9874,1,2,Above Average
+P0857,48.29,Adidas,Bottoms,Very Good,4,4.907,35,Streetwear,2,XXL,1,0.5,Beige,Summer,Weekend,Positive,Positive,Praise,Harper's Bazaar,Multiple,U057,54,Female,8,7,101.2,204,0.9725,1,1,Above Average
+P0858,21.29,Zara,Outerwear,Not Good,1,3.861,50,Streetwear,6,"XXL,XL",2,0.3333333333333333,Black,Winter,Weekend,Negative,Negative,Other,Elle,Chiara Ferragni,U058,47,Female,2,11,15.0,230,0.5705,1,1,Average
+P0859,54.95,Ralph Lauren,Tops,Average,2,4.108,43,Streetwear,2,"XXL,XL,L,S,XS",5,2.5,Black,All-season,Weekday,Unknown,Neutral,Return,Harper's Bazaar,Gigi Hadid,U059,46,Male,3,13,163.7,185,0.7818,0,0,Above Average
+P0860,38.95,Zara,Bottoms,Average,2,3.279,42,Athleisure,4,"XXL,L",2,0.5,Black,Autumn,Weekend,Positive,Neutral,Complaint,None,Gigi Hadid,U060,40,Male,0,8,24.0,181,0.0189,0,0,Low
+P0861,9.85,Zara,Outerwear,Average,2,2.572,61,Vintage,1,"XS,M,L",3,3.0,Brown,Spring,Weekday,Mixed,Neutral,Other,Elle,Multiple,U061,51,Female,3,10,11.3,200,0.7535,0,0,Above Average
+P0862,114.21,Nike,Accessories,Average,2,3.573,48,Athleisure,6,"XS,S",2,0.3333333333333333,Red,Winter,Nighttime,Positive,Neutral,Other,Elle,Gigi Hadid,U062,24,Male,1,11,9.6,200,0.0388,0,0,Low
+P0863,139.31,Adidas,Outerwear,Not Good,1,3.687,34,Casual,3,"XL,XS,M",3,1.0,Brown,Spring,Daytime,Unknown,Neutral,Other,Vogue,Gigi Hadid,U063,26,Female,1,14,12.4,192,0.014,0,0,Low
+P0864,20.28,Ralph Lauren,Bottoms,Not Good,1,2.115,51,Athleisure,1,"L,XL,XS,XXL,S,M",6,6.0,Gray,Winter,Daytime,Positive,Neutral,Other,Glamour,Multiple,U064,21,Female,2,14,35.6,179,0.4153,1,4,Above Average
+P0865,24.28,H&M,Accessories,Average,2,4.293,53,Formal,1,XS,1,1.0,Green,All-season,Weekday,Negative,Mixed,Other,Elle,None,U065,19,Male,3,11,44.3,207,0.914,1,3,Above Average
+P0866,41.62,Nike,Outerwear,Average,2,4.497,53,Streetwear,2,"XS,XL,S",3,1.5,Red,All-season,Weekday,Positive,Positive,Complaint,Marie Claire,None,U066,44,Male,5,6,147.1,201,0.8928,0,0,Above Average
+P0867,43.27,Zara,Footwear,Not Good,1,2.77,39,Formal,4,"XXL,XS",2,0.5,Red,All-season,Weekend,Negative,Positive,Other,Elle,Multiple,U067,50,Female,2,10,28.8,196,0.0366,0,0,Low
+P0868,56.08,Zara,Accessories,Good,3,2.477,41,Formal,1,"XL,S,XS,L,XXL,M",6,6.0,Gray,Summer,Weekend,Positive,Negative,Other,Marie Claire,Chiara Ferragni,U068,49,Male,3,11,14.7,198,0.088,0,0,Low
+P0869,165.37,H&M,Footwear,Average,2,3.197,49,Casual,5,"XL,L,M",3,0.6,Brown,Winter,Daytime,Positive,Positive,Complaint,Vogue,Gigi Hadid,U069,61,Male,1,8,81.7,206,0.0022,0,0,Low
+P0870,28.74,Zara,Tops,Average,2,3.524,56,Streetwear,5,"XXL,XL",2,0.4,Brown,Autumn,Daytime,Positive,Neutral,Other,Marie Claire,Gigi Hadid,U070,62,Male,1,7,8.7,224,0.107,1,3,Above Average
+P0871,17.49,Zara,Accessories,Good,3,3.236,46,Formal,1,"XXL,XL,S,XS,L,M",6,6.0,Black,Autumn,Daytime,Positive,Mixed,Other,Vogue,None,U071,63,Male,5,9,133.7,178,0.8792,1,1,Above Average
+P0872,10.99,Zara,Footwear,Not Good,1,3.439,59,Casual,2,"L,M,XS,XL,S,XXL",6,3.0,Red,All-season,Weekday,Negative,Negative,Other,Vogue,Multiple,U072,54,Female,0,20,31.6,200,0.9496,1,4,Above Average
+P0873,18.45,Uniqlo,Bottoms,Very Bad,0,3.721,34,Streetwear,2,"S,XL",2,1.0,Black,Autumn,Nighttime,Negative,Negative,Other,Vogue,Chiara Ferragni,U073,44,Female,4,11,57.1,205,0.5802,1,1,Average
+P0874,32.25,Nike,Bottoms,Good,3,2.132,56,Vintage,3,"XS,XL",2,0.6666666666666666,Green,Spring,Nighttime,Mixed,Neutral,Other,Marie Claire,Multiple,U074,45,Female,5,11,12.4,230,0.6867,1,5,Above Average
+P0875,139.16,Ted Baker,Tops,Average,2,2.247,44,Casual,6,"L,XL,M,XXL,S,XS",6,1.0,Blue,Winter,Weekday,Unknown,Positive,Complaint,Marie Claire,None,U075,20,Male,5,6,9.4,221,0.008,0,0,Low
+P0876,21.89,Nike,Accessories,Average,2,1.0,49,Athleisure,6,"XL,S,L",3,0.5,Black,Winter,Weekend,Mixed,Neutral,Other,Vogue,None,U076,53,Male,4,8,96.2,218,0.0446,0,0,Low
+P0877,39.61,H&M,Accessories,Good,3,4.443,47,Streetwear,6,"XL,M,XS,L",4,0.6666666666666666,Brown,Winter,Nighttime,Unknown,Neutral,Other,Vogue,Gigi Hadid,U077,60,Male,4,9,33.7,212,0.8217,0,0,Above Average
+P0878,32.68,Zara,Accessories,Good,3,3.515,54,Formal,4,"XXL,L,XL,M,XS,S",6,1.5,Beige,Spring,Weekend,Positive,Mixed,Other,Glamour,Leandra Medine,U078,25,Female,2,7,259.4,195,0.2786,0,0,Low
+P0879,85.69,Nike,Tops,Very Good,4,4.548,67,Formal,2,"L,XL,XS,M,XXL,S",6,3.0,White,Summer,Daytime,Unknown,Neutral,Praise,Vogue,Chiara Ferragni,U079,61,Male,4,10,44.6,199,0.9721,1,2,Above Average
+P0880,250.02,Uniqlo,Accessories,Average,2,2.362,48,Athleisure,3,"M,L,S",3,1.0,Blue,Spring,Daytime,Positive,Neutral,Return,Harper's Bazaar,Chiara Ferragni,U080,58,Female,1,11,112.1,218,0.0001,0,0,Low
+P0881,21.66,Adidas,Bottoms,Average,2,3.524,53,Athleisure,5,"M,XXL,L,S,XS,XL",6,1.2,Green,Winter,Weekend,Mixed,Mixed,Praise,Glamour,Leandra Medine,U081,54,Male,4,7,234.6,218,0.6594,0,0,Average
+P0882,22.39,H&M,Footwear,Average,2,3.715,47,Formal,6,"L,XL,XS,XXL,M",5,0.8333333333333334,Beige,Winter,Daytime,Mixed,Negative,Other,Glamour,None,U082,62,Female,2,9,19.8,229,0.2395,1,1,Average
+P0883,76.35,Jigsaw,Bottoms,Not Good,1,2.938,49,Streetwear,5,"XL,L,XXL,S,M",5,1.0,Brown,Winter,Weekday,Mixed,Mixed,Complaint,Glamour,Multiple,U083,55,Female,4,13,96.8,204,0.5334,1,4,Above Average
+P0884,57.14,Nike,Bottoms,Average,2,1.947,52,Casual,5,"M,XS",2,0.4,Blue,Autumn,Weekend,Mixed,Negative,Complaint,Harper's Bazaar,Chiara Ferragni,U084,39,Male,7,6,1.3,195,0.5455,0,0,Average
+P0885,145.09,Jigsaw,Footwear,Not Good,1,5.0,48,Athleisure,1,"XS,L,XXL,XL,M,S",6,6.0,Gray,Summer,Weekend,Mixed,Neutral,Return,Glamour,Leandra Medine,U085,31,Female,5,14,68.3,212,0.9052,1,2,Above Average
+P0886,52.83,Zara,Bottoms,Very Good,4,4.899,49,Athleisure,4,"XL,L,S,XXL,M,XS",6,1.5,Brown,Spring,Weekend,Unknown,Negative,Other,Glamour,Gigi Hadid,U086,32,Male,2,6,82.0,200,0.4229,1,3,Above Average
+P0887,24.84,Uniqlo,Tops,Average,2,3.118,58,Athleisure,3,"XL,XS,S,M",4,1.3333333333333333,Black,Winter,Nighttime,Unknown,Neutral,Other,Marie Claire,Gigi Hadid,U087,63,Female,2,5,38.9,171,0.299,0,0,Low
+P0888,53.12,Uniqlo,Footwear,Average,2,4.01,32,Vintage,4,"L,M,XL,XXL,S,XS",6,1.5,Beige,All-season,Weekend,Unknown,Positive,Other,None,None,U088,21,Male,2,12,10.6,187,0.1823,0,0,Low
+P0889,80.4,Nike,Bottoms,Average,2,3.015,51,Streetwear,1,"XL,XS,XXL",3,3.0,Brown,Summer,Weekend,Unknown,Negative,Other,Marie Claire,Chiara Ferragni,U089,35,Male,4,12,57.5,198,0.592,1,1,Average
+P0890,63.84,H&M,Outerwear,Bad,1,2.505,46,Streetwear,3,"XXL,S,L,M,XS,XL",6,2.0,Beige,All-season,Weekend,Negative,Negative,Return,Vogue,Multiple,U090,18,Male,2,8,136.7,185,0.0312,0,0,Low
+P0891,49.69,H&M,Bottoms,Very Bad,0,5.0,49,Streetwear,3,"XL,XS",2,0.6666666666666666,Green,Summer,Nighttime,Unknown,Mixed,Other,Vogue,Chiara Ferragni,U091,29,Female,1,10,160.7,193,0.5332,1,1,Average
+P0892,77.74,Uniqlo,Tops,Average,2,1.845,44,Streetwear,2,"M,L,XS",3,1.5,White,Winter,Daytime,Negative,Mixed,Other,Elle,Gigi Hadid,U092,58,Female,1,10,82.2,188,0.0047,0,0,Low
+P0893,84.39,H&M,Accessories,Bad,1,3.214,52,Streetwear,4,"L,XXL",2,0.5,Black,Summer,Nighttime,Mixed,Mixed,Other,None,Chiara Ferragni,U093,59,Male,1,8,18.4,196,0.0333,0,0,Low
+P0894,100.06,Uniqlo,Bottoms,Average,2,3.584,61,Formal,4,"M,XL,XXL,XS,S,L",6,1.5,Black,Summer,Weekday,Negative,Positive,Other,Harper's Bazaar,Gigi Hadid,U094,34,Female,3,13,122.6,193,0.7992,1,2,Above Average
+P0895,55.64,Nike,Accessories,Good,3,5.0,52,Athleisure,2,"XXL,M,L",3,1.5,Beige,Winter,Weekend,Unknown,Negative,Other,Marie Claire,Leandra Medine,U095,36,Male,3,11,131.8,203,0.9098,0,0,Above Average
+P0896,28.97,Ted Baker,Outerwear,Good,3,4.397,43,Formal,5,"XXL,M",2,0.4,Green,All-season,Weekday,Negative,Negative,Other,Vogue,Leandra Medine,U096,53,Male,2,6,27.5,190,0.2247,0,0,Low
+P0897,37.24,Uniqlo,Bottoms,Average,2,1.828,56,Vintage,1,"M,XL,XXL,L,S",5,5.0,Green,All-season,Nighttime,Mixed,Mixed,Return,Harper's Bazaar,Gigi Hadid,U097,24,Female,6,12,12.1,186,0.9096,1,3,Above Average
+P0898,86.94,Jigsaw,Footwear,Not Good,1,3.497,47,Casual,4,S,1,0.25,Blue,Autumn,Daytime,Positive,Neutral,Other,Glamour,Multiple,U098,26,Male,3,5,124.6,186,0.0615,0,0,Low
+P0899,17.23,H&M,Accessories,Good,3,3.521,43,Athleisure,2,"XL,S,XXL,L,XS,M",6,3.0,White,All-season,Daytime,Negative,Positive,Return,Harper's Bazaar,Multiple,U099,25,Female,2,9,129.8,199,0.2318,0,0,Low
+P0900,44.48,Uniqlo,Outerwear,Good,3,3.272,57,Vintage,3,"XS,M",2,0.6666666666666666,Brown,All-season,Weekend,Unknown,Mixed,Other,Marie Claire,Chiara Ferragni,U100,42,Male,4,8,6.4,212,0.6912,0,0,Average
+P0901,24.18,Uniqlo,Footwear,Not Good,1,4.12,43,Formal,6,XXL,1,0.16666666666666666,Blue,Summer,Daytime,Mixed,Neutral,Complaint,None,Gigi Hadid,U101,24,Male,2,9,204.6,200,0.3584,1,4,Above Average
+P0902,33.89,Nike,Footwear,Good,3,2.091,59,Casual,2,"M,S,XS,L,XL",5,2.5,Brown,Autumn,Nighttime,Positive,Neutral,Other,Elle,None,U102,59,Male,2,15,45.7,195,0.6242,1,4,Above Average
+P0903,92.09,H&M,Footwear,Not Good,1,3.091,38,Vintage,6,"L,XL,M,XXL,XS,S",6,1.0,Brown,Winter,Nighttime,Positive,Neutral,Other,Marie Claire,Multiple,U103,25,Female,4,9,304.3,199,0.0609,0,0,Low
+P0904,38.59,Ted Baker,Footwear,Good,3,3.979,55,Casual,5,"XL,XS,L,XXL",4,0.8,Brown,Winter,Daytime,Mixed,Neutral,Other,None,Multiple,U104,41,Female,2,9,35.3,210,0.5312,1,2,Above Average
+P0905,34.37,Nike,Bottoms,Very Good,4,4.18,57,Vintage,1,M,1,1.0,Blue,Spring,Weekend,Positive,Negative,Other,Vogue,Leandra Medine,U105,34,Male,5,9,45.7,214,0.9736,1,3,Above Average
+P0906,11.16,Ted Baker,Bottoms,Very Bad,0,3.649,50,Formal,6,"XXL,L,M,XS,XL",5,0.8333333333333334,Black,Autumn,Weekend,Negative,Neutral,Other,Vogue,Multiple,U106,29,Female,3,6,18.6,218,0.3765,0,0,Average
+P0907,60.16,Adidas,Bottoms,Good,3,3.212,42,Casual,5,S,1,0.2,Green,Summer,Nighttime,Unknown,Negative,Return,Harper's Bazaar,Multiple,U107,63,Female,4,12,137.5,199,0.4666,1,1,Average
+P0908,55.5,Nike,Outerwear,Average,2,3.38,45,Vintage,6,"M,L,XXL,XL,S",5,0.8333333333333334,Black,Spring,Daytime,Negative,Positive,Other,Marie Claire,Multiple,U108,48,Male,6,9,35.2,200,0.8082,0,0,Above Average
+P0909,186.91,H&M,Outerwear,Very Good,4,4.24,52,Formal,3,XS,1,0.3333333333333333,White,Spring,Nighttime,Mixed,Neutral,Other,Vogue,Gigi Hadid,U109,29,Male,3,7,101.1,206,0.0351,0,0,Low
+P0910,25.89,Ralph Lauren,Outerwear,Average,2,3.534,58,Athleisure,3,"XS,L,M,S,XXL",5,1.6666666666666667,Blue,Winter,Nighttime,Unknown,Neutral,Return,Glamour,Gigi Hadid,U110,19,Male,1,10,5.0,186,0.5564,1,2,Above Average
+P0911,39.46,H&M,Tops,Good,3,2.458,49,Formal,3,M,1,0.3333333333333333,Gray,All-season,Weekday,Mixed,Negative,Other,Glamour,Leandra Medine,U111,29,Male,3,13,93.1,189,0.5056,0,0,Average
+P0912,40.43,H&M,Outerwear,Bad,1,2.267,53,Formal,3,XXL,1,0.3333333333333333,White,Summer,Nighttime,Positive,Neutral,Other,Elle,Chiara Ferragni,U112,44,Female,2,6,40.4,192,0.0429,0,0,Low
+P0913,116.98,Ted Baker,Bottoms,Average,2,2.01,48,Athleisure,2,"XL,S,XXL",3,1.5,Green,Autumn,Weekend,Mixed,Negative,Complaint,Harper's Bazaar,Multiple,U113,63,Male,4,15,0.3,206,0.1698,0,0,Low
+P0914,30.68,Ted Baker,Bottoms,Bad,1,4.956,47,Formal,3,"L,S",2,0.6666666666666666,Green,Spring,Daytime,Negative,Negative,Other,Vogue,Chiara Ferragni,U114,24,Male,0,14,15.4,188,0.7554,1,4,Above Average
+P0915,41.4,H&M,Tops,Very Good,4,4.307,50,Athleisure,3,"XS,L,M,XL,S",5,1.6666666666666667,Red,Summer,Daytime,Negative,Negative,Return,Elle,Gigi Hadid,U115,30,Male,4,13,12.9,206,0.9561,1,2,Above Average
+P0916,53.86,H&M,Tops,Good,3,3.394,50,Athleisure,2,M,1,0.5,White,Winter,Weekday,Unknown,Negative,Return,Glamour,Multiple,U116,53,Male,3,13,83.6,221,0.5663,0,0,Average
+P0917,38.45,H&M,Outerwear,Good,3,3.046,50,Athleisure,3,L,1,0.3333333333333333,Gray,Spring,Weekday,Positive,Neutral,Complaint,Elle,Chiara Ferragni,U117,18,Female,2,10,38.9,182,0.2962,1,1,Average
+P0918,23.17,Ted Baker,Accessories,Very Good,4,2.926,40,Vintage,5,"S,M,XL",3,0.6,Black,Spring,Weekend,Positive,Neutral,Return,Elle,Chiara Ferragni,U118,52,Female,2,15,10.4,190,0.3829,0,0,Average
+P0919,38.68,H&M,Tops,Bad,1,4.593,61,Casual,5,"S,M,XL,XXL,L,XS",6,1.2,Beige,Winter,Weekday,Positive,Neutral,Other,Vogue,None,U119,47,Male,3,14,17.8,190,0.992,1,3,Above Average
+P0920,78.17,H&M,Footwear,Average,2,5.0,50,Vintage,4,"L,S,M,XXL",4,1.0,Gray,Winter,Nighttime,Negative,Positive,Other,Vogue,Gigi Hadid,U120,48,Male,3,4,42.1,202,0.3084,1,2,Above Average
+P0921,14.57,Adidas,Bottoms,Bad,1,2.895,56,Athleisure,5,"L,M,S,XS",4,0.8,White,Winter,Nighttime,Negative,Mixed,Praise,Vogue,Leandra Medine,U121,34,Male,4,10,1.2,202,0.8438,1,2,Above Average
+P0922,36.83,Zara,Footwear,Not Good,1,4.638,52,Casual,1,"XS,M,XXL,XL",4,4.0,Blue,Summer,Weekend,Mixed,Negative,Other,Harper's Bazaar,Leandra Medine,U122,25,Female,4,9,33.1,202,0.9395,1,2,Above Average
+P0923,18.91,Ralph Lauren,Bottoms,Not Good,1,3.528,50,Casual,1,XL,1,1.0,Green,Summer,Daytime,Mixed,Neutral,Other,Elle,None,U123,20,Male,1,9,68.0,177,0.2812,0,0,Low
+P0924,86.15,Jigsaw,Bottoms,Average,2,3.288,43,Athleisure,1,"S,XL,L,M,XXL,XS",6,6.0,Green,Summer,Weekend,Unknown,Neutral,Complaint,Elle,Chiara Ferragni,U124,27,Male,5,11,43.8,208,0.4711,0,0,Average
+P0925,9.79,Ralph Lauren,Tops,Not Good,1,5.0,49,Casual,2,"S,L,XL",3,1.5,White,All-season,Weekday,Unknown,Mixed,Other,Harper's Bazaar,None,U125,51,Male,2,13,54.7,189,0.9596,1,3,Above Average
+P0926,21.18,Zara,Tops,Bad,1,3.49,37,Casual,5,"XXL,S,XL,M,L,XS",6,1.2,Gray,Spring,Daytime,Positive,Neutral,Other,Glamour,None,U126,39,Male,1,12,23.7,196,0.1339,0,0,Low
+P0927,44.78,Jigsaw,Footwear,Not Good,1,3.796,43,Vintage,1,XXL,1,1.0,White,Summer,Daytime,Negative,Negative,Other,Marie Claire,Gigi Hadid,U127,21,Male,3,9,12.1,225,0.2416,0,0,Low
+P0928,115.86,Nike,Bottoms,Bad,1,3.748,53,Casual,4,"S,M,XL",3,0.75,Brown,All-season,Daytime,Negative,Positive,Other,Glamour,Multiple,U128,49,Female,4,16,99.6,227,0.8106,1,3,Above Average
+P0929,31.42,H&M,Footwear,Very Good,4,1.874,55,Athleisure,2,"L,M",2,1.0,White,Spring,Weekday,Positive,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U129,46,Female,0,8,141.6,198,0.0114,0,0,Low
+P0930,21.24,Zara,Accessories,Good,3,3.788,56,Streetwear,4,"L,XXL",2,0.5,Brown,Summer,Nighttime,Mixed,Mixed,Praise,Elle,Leandra Medine,U130,63,Male,4,1,42.9,191,0.4629,1,3,Above Average
+P0931,149.15,Adidas,Footwear,Very Good,4,2.937,50,Streetwear,5,"S,L,XL",3,0.6,Gray,Winter,Nighttime,Positive,Neutral,Return,Elle,Leandra Medine,U131,28,Female,2,9,21.8,193,0.011,0,0,Low
+P0932,10.4,Nike,Outerwear,Average,2,2.079,52,Streetwear,3,"XS,XL,XXL",3,1.0,Blue,Autumn,Weekday,Positive,Negative,Return,Vogue,None,U132,63,Female,5,13,42.9,199,0.8863,1,1,Above Average
+P0933,5.7,H&M,Footwear,Not Good,1,2.983,38,Athleisure,4,"M,XXL,XS,XL",4,1.0,Blue,Summer,Weekday,Negative,Mixed,Other,Vogue,None,U133,30,Male,4,13,126.7,194,0.7428,1,3,Above Average
+P0934,47.09,Ted Baker,Outerwear,Good,3,2.975,62,Streetwear,3,"L,S,XL,XS,M,XXL",6,2.0,Black,Autumn,Weekend,Mixed,Negative,Other,Elle,None,U134,21,Male,3,11,70.5,209,0.7615,0,0,Above Average
+P0935,22.16,Uniqlo,Outerwear,Average,2,4.53,41,Vintage,2,"XS,M",2,1.0,White,Summer,Weekend,Mixed,Negative,Other,Elle,Chiara Ferragni,U135,19,Male,11,8,117.4,203,0.9994,1,4,Above Average
+P0936,14.63,Zara,Outerwear,Not Good,1,2.436,52,Athleisure,4,"L,XL,XXL",3,0.75,Gray,Winter,Nighttime,Mixed,Neutral,Other,None,None,U136,51,Female,1,12,23.9,184,0.2322,0,0,Low
+P0937,58.36,Ted Baker,Accessories,Not Good,1,2.71,33,Athleisure,4,"XS,S,M",3,0.75,Gray,Autumn,Weekday,Positive,Negative,Other,Vogue,None,U137,60,Female,1,10,74.7,191,0.0061,0,0,Low
+P0938,40.25,Zara,Footwear,Bad,1,3.735,60,Athleisure,6,"XS,XL,XXL,S,L,M",6,1.0,Black,All-season,Weekend,Negative,Negative,Other,Vogue,Multiple,U138,39,Male,3,11,63.5,211,0.8848,0,0,Above Average
+P0939,21.09,Adidas,Footwear,Not Good,1,2.174,52,Casual,2,XXL,1,0.5,Beige,Winter,Weekday,Mixed,Mixed,Other,Glamour,Chiara Ferragni,U139,22,Male,2,16,50.9,202,0.5759,1,5,Above Average
+P0940,11.89,Zara,Accessories,Average,2,2.841,37,Casual,2,"XXL,XS,M,L,XL,S",6,3.0,Gray,Autumn,Weekday,Mixed,Negative,Other,Elle,Gigi Hadid,U140,26,Female,5,12,45.1,203,0.6982,1,3,Above Average
+P0941,66.55,Ted Baker,Bottoms,Average,2,1.836,44,Casual,1,"XXL,L,M",3,3.0,Red,Autumn,Nighttime,Unknown,Negative,Praise,Elle,Gigi Hadid,U141,37,Female,1,15,48.0,205,0.0234,0,0,Low
+P0942,55.71,Adidas,Tops,Bad,1,4.42,48,Formal,5,"XXL,M",2,0.4,Blue,Winter,Nighttime,Positive,Positive,Other,Harper's Bazaar,Multiple,U142,38,Female,1,7,113.7,192,0.1267,1,3,Above Average
+P0943,30.59,Jigsaw,Footwear,Not Good,1,3.199,62,Vintage,4,"XS,S,XL,L",4,1.0,Green,Winter,Weekday,Negative,Negative,Return,Glamour,Leandra Medine,U143,34,Male,3,11,148.6,192,0.888,1,3,Above Average
+P0944,145.08,Ralph Lauren,Tops,Good,3,3.484,43,Athleisure,4,"L,S,XS,M,XXL,XL",6,1.5,Brown,Winter,Daytime,Mixed,Negative,Other,Marie Claire,Gigi Hadid,U144,29,Female,2,17,7.2,203,0.122,0,0,Low
+P0945,14.07,H&M,Accessories,Bad,1,4.416,61,Athleisure,2,"S,XL",2,1.0,Red,Spring,Daytime,Negative,Negative,Other,Marie Claire,Chiara Ferragni,U145,45,Female,4,9,50.5,199,0.984,1,2,Above Average
+P0946,9.77,Zara,Bottoms,Average,2,2.778,36,Casual,2,"XL,XXL,L,M",4,2.0,Green,All-season,Weekday,Negative,Neutral,Other,Marie Claire,Leandra Medine,U146,35,Male,2,13,150.4,192,0.1971,0,0,Low
+P0947,19.04,H&M,Bottoms,Good,3,3.188,51,Athleisure,5,"S,XXL,L,M,XL",5,1.0,Red,Summer,Nighttime,Positive,Mixed,Other,None,None,U147,20,Female,2,8,8.7,183,0.3635,0,0,Average
+P0948,31.93,Uniqlo,Bottoms,Not Good,1,2.444,40,Athleisure,2,XXL,1,0.5,Black,Autumn,Daytime,Negative,Positive,Other,Vogue,Chiara Ferragni,U148,22,Male,3,13,31.9,193,0.2502,1,2,Above Average
+P0949,40.23,Ted Baker,Accessories,Bad,1,2.441,60,Streetwear,3,"M,S,XXL",3,1.0,Black,Summer,Nighttime,Positive,Neutral,Other,Marie Claire,Leandra Medine,U149,31,Male,5,8,5.6,247,0.5477,0,0,Average
+P0950,27.3,H&M,Outerwear,Average,2,2.579,50,Athleisure,3,"XL,L,XXL",3,1.0,Brown,Winter,Daytime,Unknown,Negative,Complaint,Harper's Bazaar,Gigi Hadid,U150,43,Female,3,17,7.2,198,0.8482,1,3,Above Average
+P0951,43.89,Ted Baker,Outerwear,Average,2,3.008,45,Formal,6,"XS,XXL",2,0.3333333333333333,Blue,All-season,Weekday,Positive,Negative,Other,Vogue,None,U151,36,Male,5,13,140.7,208,0.8137,1,4,Above Average
+P0952,12.17,H&M,Tops,Average,2,3.115,65,Casual,3,"L,XXL",2,0.6666666666666666,Beige,All-season,Weekend,Negative,Neutral,Other,Vogue,None,U152,58,Female,1,11,35.5,200,0.7279,1,2,Above Average
+P0953,105.11,Ralph Lauren,Outerwear,Good,3,3.789,49,Vintage,3,"XL,S,XS,M",4,1.3333333333333333,Gray,Spring,Weekend,Positive,Negative,Other,Marie Claire,Chiara Ferragni,U153,34,Male,4,9,70.0,214,0.2973,0,0,Low
+P0954,31.01,Ralph Lauren,Outerwear,Bad,1,2.609,42,Vintage,5,"XXL,M,L,XL",4,0.8,Brown,Winter,Nighttime,Negative,Neutral,Other,Vogue,None,U154,56,Female,2,8,9.0,197,0.039,0,0,Low
+P0955,80.95,Adidas,Bottoms,Average,2,3.82,55,Streetwear,4,"S,L,M",3,0.75,Beige,Autumn,Nighttime,Unknown,Positive,Return,Glamour,Leandra Medine,U155,59,Male,3,9,1.3,215,0.4337,1,2,Above Average
+P0956,43.56,Ralph Lauren,Bottoms,Average,2,3.985,53,Vintage,3,"XL,L,S,M",4,1.3333333333333333,Green,Spring,Daytime,Negative,Positive,Other,Glamour,Multiple,U156,21,Female,0,16,132.7,214,0.5806,0,0,Average
+P0957,47.72,Adidas,Tops,Bad,1,3.032,41,Vintage,6,"S,L,XXL,XL",4,0.6666666666666666,Gray,Winter,Weekday,Positive,Mixed,Other,Marie Claire,Gigi Hadid,U157,59,Male,1,13,51.3,189,0.0963,0,0,Low
+P0958,52.24,Ralph Lauren,Footwear,Average,2,2.695,45,Casual,2,"XL,XXL",2,1.0,Red,Spring,Daytime,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U158,52,Male,3,7,1.2,212,0.0463,0,0,Low
+P0959,47.38,Ralph Lauren,Tops,Not Good,1,3.585,55,Casual,3,"M,S",2,0.6666666666666666,Brown,Summer,Weekday,Positive,Positive,Complaint,Vogue,Multiple,U159,41,Male,2,7,292.3,196,0.2512,1,2,Above Average
+P0960,55.38,Ralph Lauren,Tops,Average,2,3.297,44,Formal,6,"XXL,XL,M,S",4,0.6666666666666666,Beige,Winter,Weekday,Mixed,Negative,Other,Elle,Multiple,U160,58,Male,4,7,40.7,201,0.198,0,0,Low
+P0961,95.9,Ted Baker,Accessories,Bad,1,3.72,52,Streetwear,5,XL,1,0.2,White,Autumn,Nighttime,Positive,Neutral,Complaint,Marie Claire,Chiara Ferragni,U161,30,Male,2,5,38.8,208,0.0298,0,0,Low
+P0962,38.75,Zara,Accessories,Average,2,5.0,60,Vintage,2,"XXL,S,M,XL,XS",5,2.5,White,Autumn,Weekend,Positive,Negative,Other,None,Leandra Medine,U162,50,Male,2,13,58.2,184,0.9831,1,1,Above Average
+P0963,58.39,Adidas,Tops,Average,2,3.569,57,Formal,6,"S,XXL",2,0.3333333333333333,Blue,Winter,Weekend,Mixed,Mixed,Return,Vogue,Gigi Hadid,U163,32,Other,3,9,0.5,205,0.5463,1,3,Above Average
+P0964,30.82,H&M,Tops,Good,3,2.861,49,Streetwear,3,"XS,XL,M",3,1.0,Beige,Spring,Nighttime,Positive,Negative,Praise,Marie Claire,Chiara Ferragni,U164,32,Male,4,8,50.5,222,0.279,1,1,Average
+P0965,104.8,Ralph Lauren,Tops,Bad,1,2.609,52,Vintage,4,"XL,L,XXL",3,0.75,Brown,All-season,Weekend,Mixed,Neutral,Return,Marie Claire,Multiple,U165,48,Female,8,8,59.6,181,0.8434,1,2,Above Average
+P0966,19.28,Ted Baker,Outerwear,Average,2,2.648,48,Vintage,2,"XS,S,XL,M,XXL",5,2.5,Green,Winter,Nighttime,Positive,Neutral,Other,Harper's Bazaar,Multiple,U166,60,Female,0,14,21.1,200,0.0992,0,0,Low
+P0967,139.88,Ted Baker,Accessories,Average,2,2.037,54,Casual,2,"XL,M,XS,S",4,2.0,White,Autumn,Daytime,Positive,Negative,Other,Elle,Chiara Ferragni,U167,45,Male,0,8,77.9,159,0.0017,0,0,Low
+P0968,32.07,Ted Baker,Tops,Good,3,4.433,49,Athleisure,4,"M,L,XXL",3,0.75,Blue,Summer,Weekday,Negative,Neutral,Other,Vogue,Multiple,U168,27,Female,2,8,28.4,202,0.5074,0,0,Average
+P0969,10.54,Adidas,Bottoms,Average,2,1.267,44,Streetwear,2,"S,M,L,XXL,XL",5,2.5,Brown,Autumn,Weekend,Positive,Positive,Other,Marie Claire,Chiara Ferragni,U169,24,Female,4,10,75.9,222,0.0862,0,0,Low
+P0970,36.69,Zara,Bottoms,Average,2,3.988,60,Vintage,3,"XXL,L,XL,S,XS",5,1.6666666666666667,Blue,All-season,Weekend,Mixed,Neutral,Other,Marie Claire,Chiara Ferragni,U170,50,Male,1,6,9.3,212,0.227,1,2,Above Average
+P0971,19.2,Adidas,Outerwear,Good,3,2.632,55,Streetwear,2,XS,1,0.5,Green,Autumn,Daytime,Mixed,Positive,Return,Vogue,Gigi Hadid,U171,24,Female,2,12,147.0,202,0.5,0,0,Average
+P0972,64.88,H&M,Outerwear,Good,3,2.988,56,Formal,3,"XXL,M,XS,S,XL",5,1.6666666666666667,White,All-season,Daytime,Mixed,Mixed,Other,Marie Claire,Chiara Ferragni,U172,22,Male,0,12,126.9,203,0.0759,0,0,Low
+P0973,19.65,Zara,Footwear,Average,2,2.602,50,Formal,4,"M,XS,XXL,XL",4,1.0,Gray,Winter,Weekend,Negative,Negative,Other,Marie Claire,Multiple,U173,43,Female,2,8,9.8,198,0.126,0,0,Low
+P0974,23.17,Jigsaw,Footwear,Average,2,4.946,48,Athleisure,1,"XL,XS",2,2.0,White,Autumn,Weekend,Mixed,Positive,Return,Marie Claire,None,U174,33,Male,4,11,167.3,203,0.9694,1,2,Above Average
+P0975,7.3,Nike,Footwear,Good,3,3.516,56,Vintage,4,XL,1,0.25,White,Spring,Nighttime,Positive,Neutral,Other,Glamour,Gigi Hadid,U175,25,Male,4,7,49.0,186,0.8825,1,2,Above Average
+P0976,23.06,Ted Baker,Outerwear,Very Good,4,4.29,62,Casual,3,"XS,M,XXL,L",4,1.3333333333333333,Beige,Spring,Nighttime,Negative,Mixed,Complaint,Glamour,Multiple,U176,39,Female,2,14,72.6,201,0.9763,1,3,Above Average
+P0977,4.76,Adidas,Outerwear,Good,3,4.801,47,Vintage,5,"XL,M,S,XS,L,XXL",6,1.2,Black,Autumn,Weekend,Unknown,Neutral,Complaint,Elle,Multiple,U177,51,Male,6,8,110.1,179,0.9941,1,2,Above Average
+P0978,9.33,Jigsaw,Outerwear,Average,2,3.663,52,Streetwear,4,"XL,M,XS",3,0.75,Beige,Autumn,Nighttime,Positive,Negative,Praise,Harper's Bazaar,Gigi Hadid,U178,57,Male,1,11,5.2,178,0.6507,1,2,Above Average
+P0979,60.85,Uniqlo,Bottoms,Not Good,1,2.304,50,Formal,5,"XXL,L,XL,XS,M,S",6,1.2,White,Summer,Daytime,Mixed,Neutral,Return,Vogue,Gigi Hadid,U179,45,Male,2,10,11.1,210,0.0499,0,0,Low
+P0980,62.09,Adidas,Outerwear,Average,2,3.279,42,Streetwear,5,"XS,L,XL,S,XXL",5,1.0,Red,Autumn,Weekday,Positive,Mixed,Other,Harper's Bazaar,Multiple,U180,63,Female,4,12,20.6,220,0.3366,0,0,Low
+P0981,46.54,Ralph Lauren,Bottoms,Good,3,2.758,51,Athleisure,3,"XL,S",2,0.6666666666666666,Black,Summer,Nighttime,Positive,Negative,Other,Harper's Bazaar,None,U181,53,Female,6,8,38.9,208,0.7594,1,1,Above Average
+P0982,15.28,Nike,Footwear,Average,2,2.996,65,Formal,3,"XXL,XL,M,S",4,1.3333333333333333,Gray,Summer,Weekday,Positive,Positive,Other,Glamour,Leandra Medine,U182,64,Male,3,11,25.5,198,0.9138,1,2,Above Average
+P0983,31.88,Ralph Lauren,Footwear,Average,2,3.405,41,Casual,1,"XL,L,XXL,M,XS",5,5.0,Brown,Summer,Nighttime,Negative,Neutral,Other,Elle,Multiple,U183,24,Male,0,7,42.3,203,0.0121,0,0,Low
+P0984,33.02,Zara,Footwear,Good,3,3.366,43,Formal,6,XXL,1,0.16666666666666666,Beige,Summer,Weekend,Positive,Neutral,Other,Harper's Bazaar,Gigi Hadid,U184,57,Female,2,7,12.3,216,0.0649,0,0,Low
+P0985,13.11,Nike,Tops,Average,2,3.912,48,Vintage,2,"XS,M",2,1.0,Black,Winter,Nighttime,Unknown,Mixed,Return,Harper's Bazaar,Chiara Ferragni,U185,60,Female,1,10,68.8,189,0.4596,1,3,Above Average
+P0986,110.25,Adidas,Tops,Good,3,4.057,57,Vintage,4,"L,XS,XL,XXL",4,1.0,Black,Spring,Weekday,Mixed,Positive,Other,Marie Claire,Chiara Ferragni,U186,45,Male,3,11,3.4,206,0.5551,1,5,Above Average
+P0987,66.81,H&M,Accessories,Average,2,3.366,42,Formal,3,"XS,L,XXL,M,S",5,1.6666666666666667,Beige,Summer,Weekday,Positive,Negative,Other,Vogue,Gigi Hadid,U187,19,Male,3,16,26.9,214,0.4994,0,0,Average
+P0988,27.75,Jigsaw,Accessories,Average,2,3.903,50,Athleisure,4,"M,XL",2,0.5,Beige,Spring,Weekend,Negative,Neutral,Return,Elle,Gigi Hadid,U188,26,Male,3,12,11.8,218,0.7971,1,1,Above Average
+P0989,33.84,H&M,Accessories,Average,2,2.951,52,Vintage,6,S,1,0.16666666666666666,Black,Summer,Weekday,Positive,Mixed,Other,Vogue,Leandra Medine,U189,23,Female,4,9,78.5,181,0.7119,0,0,Above Average
+P0990,39.12,Adidas,Tops,Good,3,4.815,44,Vintage,6,"XS,XXL,S,M,XL,L",6,1.0,Blue,Spring,Weekend,Mixed,Negative,Other,Glamour,Gigi Hadid,U190,18,Female,5,7,129.1,234,0.7865,1,4,Above Average
+P0991,6.47,Zara,Tops,Bad,1,2.934,46,Casual,5,"XXL,L,XS,S,XL,M",6,1.2,Gray,Autumn,Weekend,Mixed,Neutral,Other,Harper's Bazaar,Chiara Ferragni,U191,20,Male,2,10,4.9,209,0.191,0,0,Low
+P0992,27.17,Ralph Lauren,Accessories,Not Good,1,4.697,48,Formal,2,"L,XL,XS",3,1.5,Red,Autumn,Weekday,Positive,Positive,Return,Harper's Bazaar,None,U192,27,Female,1,15,92.2,214,0.8512,1,1,Above Average
+P0993,19.19,Nike,Accessories,Very Good,4,2.024,49,Vintage,1,"L,XS,XXL",3,3.0,Green,Spring,Daytime,Positive,Positive,Return,None,Gigi Hadid,U193,54,Male,1,8,135.6,209,0.0159,0,0,Low
+P0994,14.86,H&M,Outerwear,Not Good,1,3.12,51,Athleisure,4,"M,XXL",2,0.5,White,Summer,Weekday,Positive,Negative,Return,Vogue,Leandra Medine,U194,61,Male,4,8,218.9,200,0.6898,1,1,Average
+P0995,26.45,Adidas,Accessories,Average,2,3.169,49,Streetwear,2,"S,L,XL,XS,XXL,M",6,3.0,Gray,Winter,Weekday,Positive,Neutral,Other,Glamour,None,U195,40,Female,2,13,52.0,208,0.5135,1,2,Above Average
+P0996,139.51,H&M,Outerwear,Average,2,3.779,59,Formal,1,"XXL,XS",2,2.0,Beige,Spring,Nighttime,Positive,Neutral,Return,None,Leandra Medine,U196,50,Female,1,5,23.8,195,0.0151,0,0,Low
+P0997,55.29,Adidas,Bottoms,Average,2,4.362,49,Casual,4,M,1,0.25,Black,All-season,Weekday,Unknown,Mixed,Other,None,None,U197,26,Female,2,8,23.3,194,0.3944,0,0,Average
+P0998,20.97,Ralph Lauren,Tops,Average,2,2.251,61,Vintage,2,"S,M,XS",3,1.5,Green,Winter,Nighttime,Positive,Neutral,Other,Marie Claire,Gigi Hadid,U198,30,Male,6,7,28.6,206,0.8865,0,0,Above Average
+P0999,52.36,Nike,Accessories,Not Good,1,2.392,51,Athleisure,3,"S,M,XS,XXL,L",5,1.6666666666666667,Beige,All-season,Nighttime,Positive,Negative,Other,None,Chiara Ferragni,U199,45,Male,4,8,56.9,226,0.1473,0,0,Low
